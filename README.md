@@ -117,7 +117,7 @@ a contagem, a TV da entrada e o resto começam sozinhos; **sem nenhum dia marcad
 | **Iniciar a live sozinha** | `domingo 10:00` | Põe o OBS na cena do pré-live (com a contagem por cima) e começa a transmitir. Confere se o OBS entrou mesmo no ar. Com a conta do YouTube conectada no OBS (o aviso *"No Broadcast Configured"*), o programa grava a chave da live no OBS e tira a conta de lá (o YouTube do Copilot cuida do título e do chat). |
 | **Visibilidade da live** | `pública` | `pública` ou `não listada`: a live já nasce assim no YouTube. O culto de teste é sempre não listada. |
 | **Cena do pré-live** | `PRE-LIVE` | Onde a live começa (vídeo e música do pré-live, sem o som da mesa). |
-| **Cena do culto** | `CAMERA` | Entra na saudação de abertura: câmera e som da mesa. |
+| **Cena do culto** | `AO VIVO – CULTO` | Entra na saudação de abertura: câmera e som da mesa. É a cena que mantém a live (era `CAMERA`: o programa troca o nome no OBS e no ajuste sozinho, com o OBS aberto). |
 | **Cena do fim** | `FINALIZAR` | Entra na bênção final; a transmissão termina 2 min depois. |
 | **Título da live** | `domingo: 🔴MANHÃ DE GLÓRIA - {data} \| {tema} \| CAMNCL` | O título no YouTube; `{data}` vira 15-11 e `{tema}` o tema da pregação. Uma linha sem dia vale para os outros dias. |
 
@@ -270,7 +270,11 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   estiver na cena do OBS por baixo (a câmera, uma foto de fundo) não aparece no meio dos slides. Faltando 15 min: o
   cartão da contagem. No último minuto, a tela final.
 - Os textos de cada slide ficam nos campos dessa tela; slide vazio não aparece. Fotos e logo na pasta do pré-culto
-  (botão **Pasta**).
+  (botão **Pasta**). Em **Fotos dos slides**, toque no **X** de uma foto para tirá-la dos slides (o arquivo não é
+  apagado; toque no **↺** para ela voltar). As fotos que a mídia manda pelo QR da thumbnail também aparecem ali.
+- O slide **Aviso de imagem** é para quem está na sala: aparece só no telão, nunca na live.
+- Se o Copilot fechar no meio, os slides da live continuam com as fotos e os QR que já tinham carregado (o que nunca
+  carregou fica de fora, em vez de aparecer quebrado).
 - **Testar**: Pré-live, Entrada da contagem, 5 min, Último minuto, Fim (fotos) e Parar teste.
 - **+2 / +5 / +10 min** na Operação empurram o início de hoje.
 - Com a live automática, depois da hora: **"Já vai começar"** até a saudação ([seção 3](#3-domingo-sozinho-tudo-liga-a-live-começa-e-termina-sem-ninguém)).
@@ -483,6 +487,8 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 **mesmo Wi-Fi**:
 
 1. Aponte a câmera do celular: abre o **painel do operador** (aceitar sugestões, aprovar frases, trocar slides).
+   O QR abre pelo número do computador na rede (funciona em qualquer roteador) e o painel passa sozinho para o
+   endereço seguro quando a rede deixa (é ele que liga os avisos e o microfone).
 2. Toque na **bolinha** em cima, na logo: **verde** = avisos ligados neste celular (sistema ligou e desligou, live
    no ar, câmera no ar, erros, arte pronta); **cinza** = desligados; **vermelha** = bloqueados (libere as
    notificações do site nas configurações do celular). Dá para ligar ou desligar a qualquer momento.
