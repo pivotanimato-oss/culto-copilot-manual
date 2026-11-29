@@ -249,7 +249,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - **Ajustes › Transmissão › Letra no OBS**: com o OBS aberto, o programa liga o websocket e cria a fonte **Culto Copilot ·
   Letra** na cena no ar. A letra do telão aparece sozinha na transmissão; também o versículo, a lower third da
   pregação (tema e tópico), a frase aprovada, a **barra da oferta** (IBAN, MB WAY…) e, de vez em quando, o **"Nos
-  siga nas redes"** com QR.
+  siga nas redes"** com QR. O versículo entra também quando é projetado direto no Holyrics.
+- **Lower third da frase**: fica 25 s, entra e sai com desfoque e as letras sobem uma a uma; usa a foto e as cores
+  da arte do tema da pregação.
 - **Faixas pretas** de cinema por cima: a letra e o QR ficam dentro da área visível.
 - **Testar o OBS**: botões mostram cada coisa por 10 s e voltam ao que estava.
 - Datas especiais mudam o visual sozinhas: **ARCA 57** (18 a 20/12/2026), **Natal** (25/12) e **virada** (31/12).
