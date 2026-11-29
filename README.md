@@ -261,8 +261,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 **Ajustes › Contagem e TV**: a fonte **Culto Copilot · Contagem** no OBS. A mesma contagem e os slides aparecem **no telão** sozinhos, pela página do fundo, sempre que o Holyrics está vazio antes do culto (qualquer letra ou versículo fica por cima). Depois da hora, a primeira coisa posta no Holyrics encerra a contagem no telão. Quando o sistema liga sozinho pelo horário, um versículo esquecido no telão de outro culto sai.
 
 - Mais de 15 min antes: slides de pré-culto (boas-vindas, primeira vez, redes, horários, Kids, oferta com QR,
-  oração, avisos…) se revezam com o vídeo do pré-live. Faltando 15 min: o cartão da contagem. No último minuto, a
-  tela final.
+  oração, avisos…) se revezam com a tela **"O culto começa às 10:00"**. A página cobre a tela o tempo todo: o que
+  estiver na cena do OBS por baixo (a câmera, uma foto de fundo) não aparece no meio dos slides. Faltando 15 min: o
+  cartão da contagem. No último minuto, a tela final.
 - Os textos de cada slide ficam nos campos dessa tela; slide vazio não aparece. Fotos e logo na pasta do pré-culto
   (botão **Pasta**).
 - **Testar**: Pré-live, Entrada da contagem, 5 min, Último minuto, Fim (fotos) e Parar teste.
