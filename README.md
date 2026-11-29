@@ -234,6 +234,11 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   o automático espera 8 s antes de agir de novo.
 - **Ajustes › Automático** (Slides das músicas, Versículos, Frases aprovadas) liga ou desliga cada um desde o começo do culto.
 - **PARAR AUTOMAÇÃO** (painel): para tudo na hora; o mesmo botão vira **RETOMAR**.
+- **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
+  (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
+  põe letra, versículo nem frase por cima, mesmo que reconheça a música de fundo que o PC está tocando. A sugestão
+  fica no painel; se a banda começar antes da hora, aceite a sugestão ou ponha a música no Holyrics, e o automático
+  segue a partir daí.
 - **Iniciar culto de teste** (Operação, ao lado de Ligar o sistema): tudo funciona normalmente, mas a live do
   YouTube fica **não listada** (só vê quem tem o link). Enquanto durar, aparece o selo **TESTE** ao lado do título.
 
