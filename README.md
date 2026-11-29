@@ -329,7 +329,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Título** no padrão do canal, com o tema da pregação assim que a IA souber
   ([seção 3](#3-domingo-sozinho-tudo-liga-a-live-começa-e-termina-sem-ninguém)).
 - **Thumbnail**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
-  das artes da igreja.
+  das artes da igreja. Os olhos de quem está na foto ficam na linha de um terço de cima; quem olha para a direita
+  fica do lado esquerdo (olhando para o texto) e vice-versa. O texto nunca passa da margem nem cobre o rosto.
+- **Título da live**: o tema da pregação principal. A palavra da oferta antes dela não vira o tema.
 - **Chat**: a frase aprovada vai ao chat da live uma vez.
 - **Voltar na live (DVR)**: o programa liga o DVR da live antes de ela começar, para quem assiste poder voltar.
   Live que já entrou no ar sem DVR (só o quadradinho do "ao vivo" no player) não muda mais: o programa avisa, e a
