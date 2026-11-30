@@ -471,15 +471,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     primeiros segundos, compartilhamentos, salvamentos e comentários, e as views do mesmo corte no Shorts) e refaz
     `data/reels/relatorio.md`: os testes A/B, a lista do melhor para o pior e as médias por gancho, música,
     estilo, tipo, tamanho e horário. Para conectar: a conta do Instagram precisa ser **profissional** (Criador ou
-    Empresa) e estar ligada à página da igreja no Facebook. No **developers.facebook.com**, crie um app com o caso de
-    uso **Gerenciar mensagens e conteúdo no Instagram** e, em Personalizar › **Configuração da API com login do
-    Facebook**, adicione as permissões de conteúdo (e a **instagram_manage_insights** em Permissões e recursos). Em
-    **Ferramentas › Explorador da Graph API**, marque instagram_basic, instagram_content_publish,
-    instagram_manage_insights, pages_show_list, pages_read_engagement e business_management, clique em **Generate
-    Access Token** e marque a página e o Instagram da igreja. No **Depurador de token de acesso**, clique em
-    **Estender token de acesso** e cole o token novo na página que o botão do programa abre (ele troca pelo token da
-    página, que não vence). Com portfólio empresarial, o token da "Configuração da API com login unificado" também
-    serve. A Meta corta o acesso 90 dias depois de gerar o token: duas semanas antes, o celular
+    Empresa). No **developers.facebook.com**, no app com o caso de uso **Gerenciar mensagens e conteúdo no
+    Instagram**, vá em Personalizar › **Configuração da API com login do Instagram**, clique em **Adicionar conta**
+    (entre com o Instagram da igreja) e em **Gerar token**, e cole o token na página que o botão do programa abre
+    (o programa renova sozinho). **Use o login do Instagram:** pelo login do Facebook a Meta ignora o reel de teste
+    e o corte sai no perfil (29 e 30/11/2026); com ele conectado o programa não posta e avisa. O login do Facebook
+    ainda serve para postar fora do teste. A Meta corta o acesso 90 dias depois de gerar o token: duas semanas antes, o celular
     avisa e o botão em Ajustes vira **Reconectar** (gere um token novo e cole de novo). Pré-culto: **"Postar os cortes no
     Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** e **"Teste A/B no Instagram"**
     (padrão sim nos três). **Pregador como colaborador:** em **Contagem e pré-culto › "Instagram dos pregadores"**, um por linha
