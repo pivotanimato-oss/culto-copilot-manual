@@ -176,7 +176,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   quando o canto chega à última linha. Slide repetido: ele volta e espera o próximo começar.
 - Se **você** puser a música pelo Holyrics, ele acompanha dali na hora.
 - Na Operação, a letra aparece em **blocos** (um por slide). O bloco que o Copilot quer exibir ganha uma **linha
-  laranja completando a volta** enquanto ele decide; quando ela fecha sem troca, a sugestão vence. Toque duas vezes
+  laranja completando a volta** enquanto ele decide; se a linha fechar sem troca, a sugestão expira. Toque duas vezes
   num bloco para exibir. A lupa busca outra música.
 - **"Está tocando tal música?"** com **Sim** e **Não**: o Não faz ele procurar outra, inclusive na internet. A
   pergunta some sozinha quando o canto volta para a música confirmada.
