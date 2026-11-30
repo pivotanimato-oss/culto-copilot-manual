@@ -253,6 +253,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - **Lower third da frase**: fica 25 s, entra e sai com desfoque e as letras sobem uma a uma; usa a foto e as cores
   da arte do tema da pregação.
 - **Faixas pretas** de cinema por cima: a letra e o QR ficam dentro da área visível.
+- **Som da mesa atrasado** (Ajustes › Transmissão): o programa já atrasa o som o mesmo que a imagem das câmeras;
+  se ainda não bater, bata uma palma na frente da câmera e mexa no ajuste até o som cair junto com as mãos.
+- **LUT**: o LUT aplicado na câmera no OBS (filtro "Aplicar LUT") vai também no B-roll dos cortes, sozinho.
 - **Testar o OBS**: botões mostram cada coisa por 10 s e voltam ao que estava.
 - Datas especiais mudam o visual sozinhas: **ARCA 57** (18 a 20/12/2026), **Natal** (25/12) e **virada** (31/12).
   O painel do versículo também: nos outros dias ele é **branco e liso**; nas datas, no visual do tema (Natal: a gota
@@ -314,12 +317,16 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   fica desligado.
 - **Halation e bloom**: brilho de cinema nas luzes, ajustável em Ajustes.
 - **Fundo com câmera no telão**: o fundo das músicas vira uma página por trás do Holyrics, com a câmera entrando
-  misturada em alguns momentos.
+  misturada em alguns momentos. A imagem vem da câmera no ar sem o atraso da live, com no máximo 1,8x de zoom; com
+  uma câmera só, quando ela já está fechada (zoom no pregador) aparece inteira.
+- **QR da oferta com música**: com a arte do QR da oferta no telão, se começar uma música, a arte sobe e diminui e a
+  letra vai embaixo, sobre o fundo da própria arte (precisa do Fundo com câmera ligado).
 - **Telão vazio na palavra** (ligado de fábrica, precisa de duas telas): quando a pregação tem tema (dado em Frases
   ou percebido pela IA), o programa monta uma **arte com o tema**, sobre uma foto buscada para ele (fotos de licença
   livre). Sempre que não há nada no telão, aparece essa arte em vez da área de trabalho. Trocou o nome da pregação:
   a arte é refeita. Antes da arte ficar pronta (e se o vídeo de uma música não tocar), vai uma foto escura de culto, nunca o preto.
-  Na palavra, com o telão vazio, a **câmera** entra em alguns momentos por cima da arte, devagar e presa no mesmo rosto. As fotos
+  Na palavra, com o telão vazio, a **câmera** entra em alguns momentos **por trás da arte** (a arte por cima, a
+  pessoa aparecendo nas partes escuras dela), devagar e presa no mesmo rosto. As fotos
   achadas também aparecem com mais frequência no fundo das artes das frases.
 
 ---
