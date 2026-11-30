@@ -437,11 +437,23 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - Ajustes › **Cortes**: cada corte com o vídeo, o formato, quando vai ao ar, **Baixar**, **Copiar
     legenda** (texto do post) e **Não postar** (tira da agenda; se já subiu, fica privado no
     YouTube). Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
+    **"Cortes do louvor"** (padrão não: o som do louvor na gravação vem direto da mesa e fica ruim),
     **"Estilo dos reels"** (tela cheia, faixa ou os dois), **"Postar os cortes no YouTube ao longo da semana"**
     (padrão sim), **"Horários das postagens"**, **"Também cortes horizontais no YouTube"** (padrão não),
     **"Cortes da palavra planejados pelo Claude"** (padrão não), **"Música de fundo em parte dos cortes da
     palavra"** (padrão sim), **"Pasta das músicas de fundo dos cortes"** e
     **"B-roll do Pexels nos cortes da palavra"** (padrão sim). Arquivos em `data/reels/AAAA-MM-DD/`.
+  - **Imagem rasgada:** quando a câmera e a captura estão em taxas de quadros diferentes, uma faixa da imagem chega
+    um quadro antes do resto e a imagem "rasga" no movimento (na live de 29/11, 20 a 35% dos quadros). Os cortes saem
+    consertados: a faixa adiantada é refeita no meio do caminho entre os quadros. Durante a live, com o OBS gravando,
+    o programa mede a gravação a cada 5 minutos e avisa no celular se passar de 5% ("Imagem rasgando na live"). O
+    conserto de verdade é deixar a câmera e a placa de captura na mesma taxa de quadros do OBS.
+  - **Efeitos dos cortes:** os efeitos da "Pasta dos efeitos sonoros dos cortes" somam com os do programa, por tipo.
+    Só entram os impacts com bastante grave e os risers de ruído (prato, uplifter): efeito com nota musical
+    brigava com o tom da música de fundo. O riser ficou 3 dB mais baixo.
+  - **Palavra fora do texto:** a palavra que a correção tira do texto (um "Porque" no começo do gancho, um nome, um
+    gaguejo) sai também do áudio. Duas frases iguais que mudam só no fim ("precisa ser anunciado" / "precisa ser
+    alcançado") não contam mais como repetição.
   - **Som da mix do REAPER:** quando existe a mix do culto feita no REAPER (MixCopilot), os cortes usam o som dela no
     lugar do som cru da gravação do OBS. O programa acha cada corte dentro da mix pela forma do som (não precisa
     começar junto com a gravação) e acompanha o escorregar do relógio entre os dois. Procura na pasta de
@@ -458,8 +470,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     ficarem públicos (projeto não verificado: o YouTube trava como privado). Se o corte da palavra já aparece
     público no canal, está verificado.
   - **Instagram** (**Ajustes › Transmissão › Instagram dos cortes**): com a conta conectada, os cortes verticais
-    sobem no Instagram **no mesmo horário do Shorts**, com o programa aberto (a API do Instagram não agenda: horário
-    que passou com o PC desligado sobe quando ele abrir). Saem como **reel de teste**: primeiro só para quem não
+    sobem no Instagram com o programa aberto (a API do Instagram não agenda: o que passou com o PC desligado sobe
+    quando ele abrir). Como **reel de teste**, não esperam o horário do Shorts: saem no ritmo do Instagram, até
+    **4 por dia com 3 h entre um e outro** (Pré-culto › "Reels de teste por dia no Instagram" e "Horas entre um reel
+    de teste e outro"; o Instagram não diz o limite, e passar dele trava os testes da conta por mais de um dia). O
+    YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
     segue, e **nunca vão sozinhos para os seguidores**: para levar um que foi bem, abra o reel no app do Instagram e
     toque em **Compartilhar com seguidores**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
