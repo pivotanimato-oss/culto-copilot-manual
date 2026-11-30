@@ -470,8 +470,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     depois, o programa guarda os números de cada reel (views, alcance, quanto do vídeo assistem, quantos pulam nos 3
     primeiros segundos, compartilhamentos, salvamentos e comentários, e as views do mesmo corte no Shorts) e refaz
     `data/reels/relatorio.md`: os testes A/B, a lista do melhor para o pior e as médias por gancho, música,
-    estilo, tipo, tamanho e horário. **Reel de teste:** em 29 e 30/11/2026 a Meta ignorou o modo teste e os cortes saíram no perfil; até um reel
-    de teste ser confirmado nesta conta, o programa não posta no Instagram (avisa na página do Instagram dos cortes).
+    estilo, tipo, tamanho e horário. **Reel de teste:** o vídeo vai para o Instagram por um link do servidor da igreja, apagado depois de
+    publicar; enviado direto, a Meta ignora o modo teste e o corte sai no perfil (30/11/2026). Corte que já
+    está na conta (postado por outro PC) não sobe de novo.
     Para conectar: a conta do Instagram precisa ser **profissional** (Criador ou
     Empresa) e estar ligada à página da igreja no Facebook. No **developers.facebook.com**, crie um app com o caso de
     uso **Gerenciar mensagens e conteúdo no Instagram** e, em Personalizar › **Configuração da API com login do
