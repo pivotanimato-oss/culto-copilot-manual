@@ -455,7 +455,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     de ênfase; toda transição (troca de take e de B-roll) tem um whoosh grave, com sub e sem agudo (os whooshes são
     escolhidos pelo grave e passam por um filtro); o B-roll vem sempre em par (dois vídeos seguidos da mesma busca,
     nunca um sozinho), puxado só um pouco para a cor da live; o LUT da live entra bem fraco no B-roll (25%: inteiro,
-    estragava a imagem). Regras do B-roll: nunca cachorro, gato nem inseto; um zoom in leve em cada vídeo; o par entra e sai junto com a
+    estragava a imagem). Regras do B-roll: nunca cachorro, gato, inseto, igreja ou imagem de COVID; vídeo que começa escuro fica de fora; um zoom in leve em cada vídeo; o par entra e sai junto com a
     troca de take mais perto (sem dois cortes seguidos); e o vídeo achado precisa ter o assunto da busca
     e mais uma palavra dela (senão vem coisa nada a ver, como um ônibus para "pessoas de mãos dadas"); a palavra gigante da legenda
     fica com margem das bordas.
