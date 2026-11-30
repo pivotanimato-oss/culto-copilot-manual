@@ -460,11 +460,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Instagram** (**Ajustes › Transmissão › Instagram dos cortes**): com a conta conectada, os cortes verticais
     sobem no Instagram **no mesmo horário do Shorts**, com o programa aberto (a API do Instagram não agenda: horário
     que passou com o PC desligado sobe quando ele abrir). Saem como **reel de teste**: primeiro só para quem não
-    segue; se for bem em até 72 h, o Instagram mostra para os seguidores sozinho. Se um reel sair para os seguidores em vez de
+    segue, e **nunca vão sozinhos para os seguidores**: para levar um que foi bem, abra o reel no app do Instagram e
+    toque em **Compartilhar com seguidores**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
     Instagram dos cortes, **Voltar a postar** retoma. **Teste A/B:** um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
-    como teste e só a A pode ir para os seguidores (a B só aparece no Instagram, não no Shorts). Os cortes em **faixa** vão **deitados** para o Instagram (só a faixa, sem o preto em
+    como teste (a B só aparece no Instagram, não no Shorts). Os cortes em **faixa** vão **deitados** para o Instagram (só a faixa, sem o preto em
     cima e embaixo; a legenda fica ao lado da pessoa); no Shorts continuam em pé. **3 e 7 dias**
     depois, o programa guarda os números de cada reel (views, alcance, quanto do vídeo assistem, quantos pulam nos 3
     primeiros segundos, compartilhamentos, salvamentos e comentários, e as views do mesmo corte no Shorts) e refaz
@@ -483,7 +484,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** e **"Teste A/B no Instagram"**
     (padrão sim nos três). **Pregador como colaborador:** em **Contagem e pré-culto › "Instagram dos pregadores"**, um por linha
     `Nome do pregador: @usuario` (o nome igual ao do pregador do culto; maiúsculas e acentos não importam). O corte da
-    palavra sai com o pregador convidado como **colaborador**, marcado no vídeo e com `Palavra: @usuario` na legenda.
+    palavra sai com `Palavra: @usuario` na legenda; fora do reel de teste, também com o pregador convidado como
+    **colaborador** e marcado no vídeo (o Instagram não aceita colaborador em reel de teste: o Collab mostraria o
+    reel para os seguidores do pregador).
     O pregador precisa **aceitar o convite** no app do Instagram para o reel aparecer no perfil dele, e a conta dele
     precisa ser **pública**. Se o Instagram recusar (conta privada, @ errado), o reel sai sem o colaborador e o aviso
     fica no registro do programa.
