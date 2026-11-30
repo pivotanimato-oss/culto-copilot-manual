@@ -451,6 +451,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Efeitos dos cortes:** os efeitos da "Pasta dos efeitos sonoros dos cortes" somam com os do programa, por tipo.
     Só entram os impacts com bastante grave e os risers de ruído (prato, uplifter): efeito com nota musical
     brigava com o tom da música de fundo. O riser ficou 3 dB mais baixo.
+  - **Edição (30/11):** cada take parado ganha um zoom leve (entrando ou saindo) e a última frase do vídeo um zoom in
+    de ênfase; toda transição (troca de take e de B-roll) tem um whoosh grave, com sub e sem agudo (os whooshes são
+    escolhidos pelo grave e passam por um filtro); o B-roll vem sempre em par (dois vídeos seguidos da mesma busca,
+    nunca um sozinho), puxado só um pouco para a cor da live; o LUT da live entra bem fraco no B-roll (25%: inteiro,
+    estragava a imagem); a palavra gigante da legenda
+    fica com margem das bordas.
   - **Palavra fora do texto:** a palavra que a correção tira do texto (um "Porque" no começo do gancho, um nome, um
     gaguejo) sai também do áudio. Duas frases iguais que mudam só no fim ("precisa ser anunciado" / "precisa ser
     alcançado") não contam mais como repetição.
