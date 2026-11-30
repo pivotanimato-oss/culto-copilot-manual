@@ -486,7 +486,13 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     `Nome do pregador: @usuario` (o nome igual ao do pregador do culto; maiúsculas e acentos não importam). O corte da
     palavra sai com `Palavra: @usuario` na legenda; fora do reel de teste, também com o pregador convidado como
     **colaborador** e marcado no vídeo (o Instagram não aceita colaborador em reel de teste: o Collab mostraria o
-    reel para os seguidores do pregador).
+    reel para os seguidores do pregador). **Depois de liberar:** quando você leva um reel de teste aos seguidores
+    (**Compartilhar com seguidores** no app), o Copilot percebe em até 1 hora e avisa no celular qual @ convidar:
+    no app do Instagram, abra o reel › **⋯ › Editar › Marcar pessoas › Convidar colaborador**. (A API do Instagram
+    não deixa o programa pôr o colaborador num reel já publicado.) **Pregador pelo rosto:** com a live automática
+    olhando a câmera do púlpito, o rosto do pregador do dia fica guardado junto do @ que você escolheu no culto; nos
+    próximos cultos o @ vem pelo rosto, mesmo sem escolher o pregador (ou se a escolha ficou errada). Sem rosto
+    conhecido, vale o pregador escolhido, como antes.
     O pregador precisa **aceitar o convite** no app do Instagram para o reel aparecer no perfil dele, e a conta dele
     precisa ser **pública**. Se o Instagram recusar (conta privada, @ errado), o reel sai sem o colaborador e o aviso
     fica no registro do programa.
