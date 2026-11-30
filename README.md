@@ -175,6 +175,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Quando a banda canta a letra, o Copilot reconhece a música em poucos segundos e acompanha os slides; a troca vem
   quando o canto chega à última linha. Slide repetido: ele volta e espera o próximo começar.
 - Se **você** puser a música pelo Holyrics, ele acompanha dali na hora.
+- Na Operação, a letra aparece em **blocos** (um por slide). O bloco que o Copilot quer exibir ganha uma **linha
+  laranja completando a volta** enquanto ele decide; quando ela fecha sem troca, a sugestão vence. Toque duas vezes
+  num bloco para exibir. A lupa busca outra música.
 - **"Está tocando tal música?"** com **Sim** e **Não**: o Não faz ele procurar outra, inclusive na internet. A
   pergunta some sozinha quando o canto volta para a música confirmada.
 - Oração, fala do ministro ou improviso no meio: ele espera a letra voltar. Ninguém canta há 20 s com a letra no
@@ -340,6 +343,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Thumbnail**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
   das artes da igreja. Os olhos de quem está na foto ficam na linha de um terço de cima; quem olha para a direita
   fica do lado esquerdo (olhando para o texto) e vice-versa. O texto nunca passa da margem nem cobre o rosto.
+  Na página do QR **"Foto da thumbnail"**: **Tirar foto com guia** abre a câmera com os terços e o círculo onde
+  ficam os olhos (⇄ troca o lado); **Modo retrato** deixa o fundo desfocado e a pessoa nítida. A foto ganha um
+  leve RGB split e um canto com efeito de prisma (igual às artes com fotos da igreja).
 - **Título da live**: o tema da pregação principal. A palavra da oferta antes dela não vira o tema.
 - **Chat**: a frase aprovada vai ao chat da live uma vez.
 - **Voltar na live (DVR)**: o programa liga o DVR da live antes de ela começar, para quem assiste poder voltar.
