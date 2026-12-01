@@ -459,6 +459,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     troca de take mais perto (sem dois cortes seguidos); e o vídeo achado precisa ter o assunto da busca
     e mais uma palavra dela (senão vem coisa nada a ver, como um ônibus para "pessoas de mãos dadas"); a palavra gigante da legenda
     fica com margem das bordas.
+  - **Pausas e fim (30/11):** as pausas são medidas também pelo som (a escuta esticava as palavras por cima delas e
+    sobrava 1-1,5 s de silêncio); o fim tem meio segundo de imagem com a voz já calada (a última palavra não corta) e
+    a música fecha num low-pass nos 2 s finais. Cada transição tem o whoosh com o sub de um boom por baixo. O gancho pode
+    ser a frase em preto e branco com eco. B-roll que precisaria ser ampliado demais (um 720p deitado num reel em pé)
+    fica de fora; o B-roll entra e sai no mesmo quadro do corte da câmera.
   - **Palavra fora do texto:** a palavra que a correção tira do texto (um "Porque" no começo do gancho, um nome, um
     gaguejo) sai também do áudio. Duas frases iguais que mudam só no fim ("precisa ser anunciado" / "precisa ser
     alcançado") não contam mais como repetição.
