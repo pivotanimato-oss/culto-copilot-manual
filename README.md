@@ -464,6 +464,13 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     a música fecha num low-pass nos 2 s finais. Cada transição tem o whoosh com o sub de um boom por baixo. O gancho pode
     ser a frase em preto e branco com eco. B-roll que precisaria ser ampliado demais (um 720p deitado num reel em pé)
     fica de fora; o B-roll entra e sai no mesmo quadro do corte da câmera.
+  - **Transições e intro (01/12):** em todo corte dos reels e da intro entra o *timeshift*: só as altas luzes ganham
+    um rastro vertical (para cima num corte, para baixo no seguinte) por uns 4 quadros. O flash é o do DaVinci do
+    operador: a imagem lava (sombras e meios sobem, o branco não estoura) a ~30%, de ~0,3 s antes do corte a ~1 s
+    depois; não há mais quadro branco. Na intro da pregação, o flash, o B-roll (com zoom in) e a legenda respeitam
+    as barras pretas da live; frase que é só pedido ao povo ("se coloque de pé", "fechem os olhos") não entra; a
+    leitura do texto logo antes da pregação entra no vídeo; e programa fechado com a live no ar não perde mais a
+    pregação (ela sai quando o programa abrir, sem repetir a que já está no canal).
   - **Palavra fora do texto:** a palavra que a correção tira do texto (um "Porque" no começo do gancho, um nome, um
     gaguejo) sai também do áudio. Duas frases iguais que mudam só no fim ("precisa ser anunciado" / "precisa ser
     alcançado") não contam mais como repetição.
