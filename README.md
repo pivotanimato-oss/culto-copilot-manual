@@ -398,8 +398,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **Na hora, sem colar** (0.3.195): com a chave do Claude em Ajustes › Transcrição › Chaves próprias › **Claude**
     (crie em console.anthropic.com › API Keys; cada culto gasta uns centavos), o pedido vai pela API assim que o
     culto termina e os cortes saem em minutos. Se a API falhar, tenta de novo de hora em hora (até 3 vezes). Os
-    cortes da palavra incluem pelo menos um **momento** quando a pregação tiver: humor, emoção (testemunho) ou
-    chamada para agora ("é hoje").
+    cortes da palavra incluem pelo menos um **momento** quando a pregação tiver: humor ou emoção
+    (testemunho).
   - **Palavra, edição**: as pausas da fala são cortadas (corte seco, com um crossfade curto no som; cada palavra
     guarda 0,18 s antes e 0,22 s depois, para não comer o começo nem o "s" final; palavra cortada pela metade, como "Cri..." antes de "Cristo", sai da
     legenda e do áudio). O áudio de cada corte é **ouvido de novo** pelo Whisper local (no processador, se o modelo
