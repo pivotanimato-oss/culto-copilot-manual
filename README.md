@@ -395,6 +395,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     domingos, depois do culto, lê os pedidos pendentes e grava o plano; o programa confere de meia em meia hora e faz
     os vídeos), ou
     em Ajustes › Cortes, **"Copiar pedido para o Claude"**, colar no Claude e **"Colar o plano do Claude"**.
+    **Na hora, sem colar** (0.3.195): com a chave do Claude em Ajustes › Transcrição › Chaves próprias › **Claude**
+    (crie em console.anthropic.com › API Keys; cada culto gasta uns centavos), o pedido vai pela API assim que o
+    culto termina e os cortes saem em minutos. Se a API falhar, tenta de novo de hora em hora (até 3 vezes). Os
+    cortes da palavra incluem pelo menos um **momento** quando a pregação tiver: humor, emoção (testemunho) ou
+    chamada para agora ("é hoje").
   - **Palavra, edição**: as pausas da fala são cortadas (corte seco, com um crossfade curto no som; cada palavra
     guarda 0,18 s antes e 0,22 s depois, para não comer o começo nem o "s" final; palavra cortada pela metade, como "Cri..." antes de "Cristo", sai da
     legenda e do áudio). O áudio de cada corte é **ouvido de novo** pelo Whisper local (no processador, se o modelo
@@ -495,12 +500,19 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **4 por dia com 3 h entre um e outro** (Pré-culto › "Reels de teste por dia no Instagram" e "Horas entre um reel
     de teste e outro"; o Instagram não diz o limite, e passar dele trava os testes da conta por mais de um dia). O
     YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
-    segue, e **nunca vão sozinhos para os seguidores**: para levar um que foi bem, abra o reel no app do Instagram e
-    toque em **Compartilhar com seguidores**. Se um reel sair para os seguidores em vez de
+    segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Pré-culto
+    **"Reel de teste que for bem vai sozinho para os seguidores"** = `manual` volta ao antigo: abrir o reel no app e tocar em **Compartilhar com
+    seguidores**). Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
     Instagram dos cortes, **Voltar a postar** retoma. **Teste A/B:** um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
-    como teste (a B só aparece no Instagram, não no Shorts). Os cortes em **faixa** vão **deitados** para o Instagram (só a faixa, sem o preto em
+    como teste (a B só aparece no Instagram, não no Shorts). Ganha quem perde menos gente nos 3 primeiros segundos;
+    com 3 testes medidos e o gancho perdendo em 2 de cada 3, os outros cortes da palavra passam a **começar direto**
+    sozinhos (o par A/B continua, para medir). **Resumo da semana:** segunda-feira depois das 10 h chega no celular
+    o melhor e o pior reel medido na semana, quantos pulam nos 3 primeiros segundos (contra a semana anterior) e o
+    resultado do A/B. **Com o programa fechado** a fila continua: o Windows roda a tarefa **"Culto Copilot -
+    cortes"** a cada 15 min (sobe os reels, pede as métricas, manda os avisos); ela é criada ao abrir o programa e
+    apagada se os cortes forem desligados. O programa também não fecha sozinho no meio de um corte. Os cortes em **faixa** vão **deitados** para o Instagram (só a faixa, sem o preto em
     cima e embaixo; a legenda fica ao lado da pessoa); no Shorts continuam em pé. **3 e 7 dias**
     depois, o programa guarda os números de cada reel (views, alcance, quanto do vídeo assistem, quantos pulam nos 3
     primeiros segundos, compartilhamentos, salvamentos e comentários, e as views do mesmo corte no Shorts) e refaz
