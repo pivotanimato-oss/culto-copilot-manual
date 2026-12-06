@@ -347,6 +347,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Thumbnail**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
   das artes da igreja. Os olhos de quem está na foto ficam na linha de um terço de cima; quem olha para a direita
   fica do lado esquerdo (olhando para o texto) e vice-versa. O texto nunca passa da margem nem cobre o rosto.
+  **Sem foto da mídia** (8 min de pregação sem ela), a thumbnail sai com um **quadro da live** em que o rosto do
+  pregador aparece bem; se a foto chegar depois, ela substitui.
   Na página do QR **"Foto da thumbnail"**: **Tirar foto com guia** abre a câmera com os terços e o círculo onde
   ficam os olhos (⇄ troca o lado); **Modo retrato** deixa o fundo desfocado e a pessoa nítida. A foto ganha um
   leve RGB split e um canto com efeito de prisma (igual às artes com fotos da igreja).
@@ -393,7 +395,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     primeira, entra antes, e depois o trecho começa; no meio, essa frase não se repete).
   - **Palavra, pelo Claude** (Pré-culto **"Cortes da palavra planejados pelo Claude"** = sim): no fim da live o
     programa escreve um pedido (a pregação em frases numeradas e as instruções) em `data/reels/AAAA-MM-DD/claude/` e
-    os cortes esperam o plano do Claude por até 48 h (depois, saem pelo LLM do programa). O Claude escolhe os cortes,
+    os cortes esperam o plano do Claude por até 2 h (depois, saem pelo LLM do programa: Groq ou IA local). O Claude escolhe os cortes,
     o gancho, a frase de efeito, o telefone e o B-roll, e **corrige a transcrição** das frases usadas (a legenda sai
     com o texto certo, no tempo da voz). Dois jeitos de chegar ao Claude: um **agendamento do Claude** no PC (aos
     domingos, depois do culto, lê os pedidos pendentes e grava o plano; o programa confere de meia em meia hora e faz
