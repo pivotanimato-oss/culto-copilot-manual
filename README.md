@@ -253,6 +253,10 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   Letra** na cena no ar. A letra do telão aparece sozinha na transmissão; também o versículo, a lower third da
   pregação (tema e tópico), a frase aprovada, a **barra da oferta** (IBAN, MB WAY…) e, de vez em quando, o **"Nos
   siga nas redes"** com QR. O versículo entra também quando é projetado direto no Holyrics.
+- **Versículo na live**: o painel com o texto entra pela esquerda e a câmera desliza para a direita. Ela **acompanha
+  quem está pregando**: se a pessoa está num dos lados ou anda, a câmera desliza devagar (e aproxima no máximo 1,2x)
+  para deixá-la no meio do lado direito, sem mostrar a borda da imagem. Quando o versículo sai, a câmera volta
+  exatamente para onde estava. Usa o reconhecimento de rosto das Fotos (baixa um arquivo pequeno na primeira vez).
 - **Lower third da frase**: fica 25 s, entra e sai com desfoque e as letras sobem uma a uma; usa a foto e as cores
   da arte do tema da pregação.
 - **Faixas pretas** de cinema por cima: a letra e o QR ficam dentro da área visível.
