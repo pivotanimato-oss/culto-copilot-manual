@@ -262,6 +262,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - **Faixas pretas** de cinema por cima: a letra e o QR ficam dentro da área visível.
 - **Som da mesa atrasado** (Ajustes › Transmissão): o programa já atrasa o som o mesmo que a imagem das câmeras;
   se ainda não bater, bata uma palma na frente da câmera e mexa no ajuste até o som cair junto com as mãos.
+  **Direto no OBS**: Ferramentas › Scripts › **+** › `tools\obs\som_atrasado.lua` (na pasta do programa). Escolha a
+  fonte do som (ou "Todas"), arraste o atraso em ms; atalhos **+10 / −10 ms** em Configurações › Atalhos para acertar
+  com a live rodando. Com o script ligado, o valor dele vale (o ajuste do programa não mexe mais nessa fonte).
 - **LUT**: o LUT aplicado na câmera no OBS (filtro "Aplicar LUT") vai também no B-roll dos cortes, sozinho.
 - **Testar o OBS**: botões mostram cada coisa por 10 s e voltam ao que estava.
 - Datas especiais mudam o visual sozinhas: **ARCA 57** (18 a 20/12/2026), **Natal** (25/12) e **virada** (31/12).
