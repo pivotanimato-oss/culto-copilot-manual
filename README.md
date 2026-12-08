@@ -451,12 +451,35 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - Ajustes › **Cortes**: cada corte com o vídeo, o formato, quando vai ao ar, **Baixar**, **Copiar
     legenda** (texto do post) e **Não postar** (tira da agenda; se já subiu, fica privado no
     YouTube). Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
-    **"Cortes do louvor"** (padrão não: o som do louvor na gravação vem direto da mesa e fica ruim),
+    **"Cortes do louvor"** (padrão não: o som do louvor na gravação vem direto da mesa e fica ruim; até 4, fora
+    do máximo), **"Cortes do louvor esperam a mix ser aprovada"** (padrão sim),
     **"Estilo dos reels"** (tela cheia, faixa ou os dois), **"Postar os cortes no YouTube ao longo da semana"**
     (padrão sim), **"Horários das postagens"**, **"Também cortes horizontais no YouTube"** (padrão não),
     **"Cortes da palavra planejados pelo Claude"** (padrão não), **"Música de fundo em parte dos cortes da
     palavra"** (padrão sim), **"Pasta das músicas de fundo dos cortes"** e
     **"B-roll do Pexels nos cortes da palavra"** (padrão sim). Arquivos em `data/reels/AAAA-MM-DD/`.
+  - **Temas dos cortes da palavra** (Pré-culto › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
+    ou escreva só os que quer, ex. `lab, película`; `clássico` deixa como antes):
+    **clássico** (o de sempre, faixa ou tela cheia); **lab** (preto e branco, legenda condensada em caixa alta ao
+    lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, um
+    cartão de pontos com o título e a ficha do pregador); **película** (legenda amarela embaixo, sublinhada nas
+    palavras fortes, um trecho dentro de um quadro de filme Super 8 e film burns nas transições); **editorial**
+    (claro, legenda branca em minúsculas justificada, letra a letra, traço verde-limão sob a palavra forte, B-roll
+    num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça).
+  - **Film burns:** se o PC tiver a pasta **"Film Burns"** (na Área de trabalho ou em Downloads, com os
+    `Filmburn N (Screen).mov` e o `Filmgate ... (Multiply).mov`), o programa prepara tudo sozinho em
+    `data/overlays/` na primeira vez e usa os film burns nas transições (no lugar do flash) e o quadro de película.
+    Outra pasta: `python -m culto_copilot.reels_temas preparar "C:\caminho\da\pasta"`.
+  - **Versículo no telão e pregador fora da imagem:** quando o versículo está no ar (painel da Bíblia na metade
+    esquerda da live), o corte vertical fica em tela cheia e o enquadramento não usa aquela parte. Se o pregador
+    sai da imagem por 1,2 s ou mais, entra B-roll por cima desse trecho (as buscas do plano do corte e, depois,
+    imagens genéricas: luz entre árvores, Bíblia aberta, céu, mãos orando...).
+  - **Mix do louvor:** o corte do louvor fica pronto mas mostra **"esperando você aprovar a mix"** e não vai ao
+    YouTube nem ao Instagram. Ouça na lista e clique **Aprovar mix** para ele entrar na fila. Para mudar o som
+    antes (mais voz, menos banda, menos grave, mais brilho, a mix nova do REAPER...), peça ao Claude no PC: a voz
+    e a banda de cada corte ficam guardadas em `data/reels/AAAA-MM-DD/_mix/` e só o som do corte é refeito
+    (`python -m culto_copilot.mix_louvor remixar ...`; `gerar AAAA-MM-DD` faz os cortes do louvor de um culto
+    que já foi cortado sem eles).
   - **Imagem rasgada:** quando a câmera e a captura estão em taxas de quadros diferentes, uma faixa da imagem chega
     um quadro antes do resto e a imagem "rasga" no movimento (na live de 29/11, 20 a 35% dos quadros). Os cortes saem
     consertados: a faixa adiantada é refeita no meio do caminho entre os quadros. Durante a live, com o OBS gravando,
