@@ -66,12 +66,13 @@ Se a igreja já tem um computador com o cabo da mesa de som, outro com o Holyric
 o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copilot em todos.
 
 1. No computador que vai **emprestar** o que tem (o ajudante): no tour, ou em **Ajustes › Computadores**, escolha
-   **Este computador ajuda o principal**. Aparece um **código de 6 números**. Deixe o Copilot aberto ali (pode
-   minimizar; ele abre sozinho quando o Windows liga). Se o Windows perguntar sobre a rede, clique em
-   **Permitir acesso**.
+   **Este computador ajuda o principal**. Deixe o Copilot aberto ali (pode minimizar; ele abre sozinho quando o
+   Windows liga). Se o Windows perguntar sobre a rede, clique em **Permitir acesso**.
 2. No computador **principal** (onde o Copilot ouve, transcreve e decide): escolha **Este é o principal; outros
-   computadores ajudam**, toque em **Procurar computadores** e digite o código do ajudante. Se ele não aparecer,
-   digite o endereço dele (aparece embaixo do código) e procure de novo.
+   computadores ajudam** e toque em **Procurar computadores**. Os dois se pareiam sozinhos, sem código: só
+   computadores com o Culto Copilot instalado conseguem parear. Se o ajudante não aparecer, digite o endereço dele
+   (aparece na tela do ajudante) e procure de novo. O código de 6 números da tela do ajudante só é pedido se o
+   Copilot de um dos dois estiver desatualizado.
 3. Em **Quem faz o quê**, diga onde fica cada função:
    - **Som da mesa**: o computador com o cabo da mesa e a entrada de lá. O som chega pela rede e aparece na
      Operação como **Outro computador: nome**.
