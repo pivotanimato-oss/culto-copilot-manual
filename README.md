@@ -75,9 +75,13 @@ o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copi
 3. Em **Quem faz o quê**, diga onde fica cada função:
    - **Som da mesa**: o computador com o cabo da mesa e a entrada de lá. O som chega pela rede e aparece na
      Operação como **Outro computador: nome**.
-   - **Projeção (Holyrics e telão)**: o Holyrics de lá mostra letras, versículos e frases. As artes, fotos e fundos
-     são copiados para lá sozinhos, e a página do fundo do telão abre na tela do telão de lá. Ligue a API no Holyrics
-     de lá e cole o token no principal (**Ajustes › Holyrics**).
+   - **Projeção (Holyrics e telão)**: o Holyrics de lá mostra letras, versículos e frases, com o mesmo visual do
+     principal. Ao escolher o ajudante, os vídeos e imagens de fundo, as fontes, as artes e as fotos do Holyrics do
+     principal vão para lá sozinhos (só o que falta lá), e a página do fundo do telão abre na tela do telão de lá.
+     Cada Holyrics tem o seu token da API: o principal pega sozinho o token que o Copilot do ajudante já usa. Se o
+     Copilot de lá nunca conectou no Holyrics de lá, o quadro avisa: ligue a API no Holyrics de lá e cole o token no
+     principal (**Ajustes › Holyrics**), uma vez só. O tema do versículo precisa ser importado uma vez no Holyrics de
+     lá (menu **Tema › Importação em lote**, arquivo `arte\temas\versiculo.thf` da pasta do Copilot de lá).
    - **Live (OBS)**: o OBS de lá recebe a letra, a contagem, as câmeras e o início e fim da live. Toque de novo em
      **Letra no OBS** e **Contagem no OBS** depois de mudar.
 4. Vale a partir do próximo culto ligado.
