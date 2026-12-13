@@ -55,6 +55,11 @@ Copilot parar.
      (multitrack) e o REAPER aberto com o projeto do MixCopilot, escolha **REAPER (multitrack)**: o REAPER manda pela
      rede do próprio computador (ReaStream, faixa "Culto Copilot") a voz limpa dos cantores para as letras e o mic do
      pregador para a Bíblia e as frases, cada um no seu canal, sem a banda por cima.
+     Se o REAPER ficar sem mandar som (fechado, ou aberto em outro projeto) por 20 segundos, o Copilot passa sozinho
+     a ouvir a última entrada direta da mesa que você usou e volta para o REAPER quando ele mandar som de novo.
+   - **Todo culto fica gravado** para análise depois: o som que o Copilot ouve vai para `recordings\cultos` (ou, se o
+     disco estiver sem espaço, para `Culto Copilot\gravacoes` no pendrive) e, no fim do culto, vira FLAC
+     (~90 MB por hora por canal). Ficam as 12 gravações mais novas.
    - **Conectar o Holyrics**: o token da API (no Holyrics: *Arquivo › Configurações › API Server › Gerenciar permissões*: adicione um acesso, selecione e clique no **lápis** para marcar as permissões; o token aparece ao lado do nome).
    - Se você já vê as letras de perto, quanto da projeção o Copilot assume (100% automático ou só sugestões) e se
      vai controlar também pelo celular.
