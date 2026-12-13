@@ -55,7 +55,8 @@ Copilot parar.
      (multitrack) e o REAPER aberto com o projeto do MixCopilot, escolha **REAPER (multitrack)**: o REAPER manda pela
      rede do próprio computador (ReaStream, faixa "Culto Copilot") a voz limpa dos cantores para as letras e o mic do
      pregador para a Bíblia e as frases, cada um no seu canal, sem a banda por cima.
-     Se o REAPER ficar sem mandar som (fechado, ou aberto em outro projeto) por 20 segundos, o Copilot passa sozinho
+     Se o REAPER não mandar som, o Copilot primeiro pede a ele para armar as faixas da mesa (o botão vermelho de
+     gravação desligado corta o som). Se em 20 segundos continuar sem som (REAPER fechado, por exemplo), passa sozinho
      a ouvir a última entrada direta da mesa que você usou e volta para o REAPER quando ele mandar som de novo.
    - **Todo culto fica gravado** para análise depois: o som que o Copilot ouve vai para `recordings\cultos` (ou, se o
      disco estiver sem espaço, para `Culto Copilot\gravacoes` no pendrive) e, no fim do culto, vira FLAC
