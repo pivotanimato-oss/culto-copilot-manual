@@ -459,6 +459,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **"Horários das postagens"**, padrão `12:00, 19:00`), por 7 dias. A cota da API de cada igreja dá uns 5 envios
     por dia (o corte da palavra é um): o que não couber sobe no dia seguinte em que o programa estiver aberto (ele
     confere a fila de meia em meia hora). Horário que passou com o PC desligado vai para o próximo livre.
+  - **Conferência ARCA 57** (18, 19 e 20/12): os 2 primeiros cortes de cada culto da conferência saem **no mesmo
+    dia**, meia hora depois de prontos e com meia hora entre eles, no YouTube e no teste do Instagram (que nesses
+    dias vai até meia-noite, com 1 h entre um reel e outro); os outros seguem nos horários de sempre. Com
+    "Cortes planejados pelo Claude", o plano é esperado só 40 min (fora da Arca, 2 h).
   - Ajustes › **Cortes**: cada corte com o vídeo, o formato, quando vai ao ar, **Baixar**, **Copiar
     legenda** (texto do post) e **Não postar** (tira da agenda; se já subiu, fica privado no
     YouTube). Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
