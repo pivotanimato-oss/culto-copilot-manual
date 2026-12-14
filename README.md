@@ -95,7 +95,7 @@ o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copi
 
 A transcrição (a parte pesada) roda no principal. O quadro mostra a placa de vídeo de cada computador; se um ajudante
 for bem mais forte, ele sugere trocar (o mais forte como principal). Os computadores precisam estar na mesma rede.
-O ajudante não se atualiza enquanto o principal usa o som, o Holyrics ou o OBS dele.
+O ajudante não se atualiza enquanto o principal usa o som, o Holyrics ou o OBS dele. Fora do culto, o principal aberto confere a versão do ajudante de meia em meia hora e, se ela for mais velha, pede que ele se atualize e reabra sozinho.
 
 Notebook: deixe **no carregador** e num modo de energia **equilibrado** (com bateria gasta, o modo desempenho pode
 desligar o computador).
