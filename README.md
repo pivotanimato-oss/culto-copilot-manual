@@ -480,7 +480,16 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     cartão de pontos com o título e a ficha do pregador); **película** (legenda amarela embaixo, sublinhada nas
     palavras fortes, um trecho dentro de um quadro de filme Super 8 e film burns nas transições); **editorial**
     (claro, legenda branca em minúsculas justificada, letra a letra, traço verde-limão sob a palavra forte, B-roll
-    num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça).
+    num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça);
+    **dividido** (como o @deniolarajr: legenda branca pequena no meio da tela, 1 a 3 palavras como foram ditas;
+    o B-roll entra na metade de cima e o pregador desce para a de baixo, em preto e branco com brilho; num trecho o
+    vídeo vira um cartão de cantos redondos no preto); **monocromo** (como o @nohnohman: preto e branco de
+    contraste alto, legenda em CAIXA ALTA no meio, as palavras entrando uma a uma, empilhadas, a forte maior);
+    **colunas** (como o @gustavocpaiva: cor natural, as palavras entram uma a uma alternando nas duas laterais,
+    em volta do pregador).
+  - **Música de cada tema:** dentro da "Pasta das músicas de fundo dos cortes" (ou de `arte/musicas`), uma
+    subpasta com o nome do tema (`monocromo`, `dividido`, `colunas`, `lab`...) vale só para os cortes daquele tema;
+    sem ela, o tema usa as músicas de sempre. Use só músicas que a igreja pode usar (compradas ou livres).
   - **Film burns:** se o PC tiver a pasta **"Film Burns"** (na Área de trabalho ou em Downloads, com os
     `Filmburn N (Screen).mov` e o `Filmgate ... (Multiply).mov`), o programa prepara tudo sozinho em
     `data/overlays/` na primeira vez e usa os film burns nas transições (no lugar do flash) e o quadro de película.
