@@ -144,7 +144,7 @@ Como fica o domingo:
    chegue atrasada.
 3. Passada a hora, a contagem mostra **"Já vai começar"** revezando com os slides.
 4. **Saudação de abertura**: quando alguém sobe no altar e cumprimenta a igreja (*"Shalom, shalom"*, *"bom dia,
-   igreja"*, *"vamos ficar de pé"*), a contagem cobre a tela com uma cortina com a logo, o OBS troca para a **cena do
+   igreja"*, *"vamos ficar de pé"*) ou chama para a oração inicial (*"vamos orar"*, *"feche os seus olhos"*), a contagem cobre a tela com uma cortina com a logo, o OBS troca para a **cena do
    culto** por baixo e a cortina sobe revelando a câmera, já com o som da mesa. Se ninguém for reconhecido, corta
    sozinho 25 min depois da hora (mais os minutos dados no +2/+5/+10).
 5. **Fim da live**: a despedida (*"a graça do Senhor Jesus Cristo… comunhão"*, *"Deus abençoe, abraça a pessoa do
@@ -339,7 +339,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   `srt://` (desmarque "Arquivo local"); o Copilot a trata como câmera, e como ela chega um pouco depois das câmeras
   com cabo, as outras câmeras e o som esperam esse tanto. O quanto é ajustado em **Ajustes › Transmissão › Câmera
   sem fio** (de fábrica 300 ms): bata uma palma na frente dela e de outra câmera e ajuste até as mãos baterem juntas.
-  Sem imagem dela (notebook desligado), o corte não vai nela.
+  Sem imagem dela (notebook desligado), o corte não vai nela. No mesmo lugar, **A câmera sem fio mostra**: *Descobrir
+  pela imagem* (padrão), *O público* (ela só entra nas músicas, nunca na palavra) ou *O palco*.
 - **Placa de corte** (ATEM, Blackmagic, DeckLink, Roland…): o corte é feito nela, então o corte automático do Copilot
   fica desligado.
 - **Halation e bloom**: brilho de cinema nas luzes, ajustável em Ajustes.
