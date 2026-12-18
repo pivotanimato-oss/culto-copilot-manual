@@ -134,7 +134,7 @@ a contagem, a TV da entrada e o resto começam sozinhos; **sem nenhum dia marcad
 
 Vários horários: separe com `;` (ex.: `domingo 10:00; quarta 19h30`). Vazio = não faz.
 
-Datas com horário próprio ligam sozinhas também fora do dia da semana: **ARCA 57** sexta 18/12 e sábado 19/12 às 20h (tudo liga às 18h) e domingo 20/12 às 10h. O Windows abre o programa nessas datas sozinho.
+Datas com horário próprio ligam sozinhas também fora do dia da semana: **ARCA 57** sexta 18/12 às 20h30, sábado 19/12 às 19h (tudo liga 2 h antes) e domingo 20/12 às 10h. O Windows abre o programa nessas datas sozinho.
 
 Como fica o domingo:
 
