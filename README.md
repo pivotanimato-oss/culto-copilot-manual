@@ -240,6 +240,29 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
 - O telão precisa da página do fundo aberta na segunda tela (abre sozinha com o culto).
 
+### Exibição: vídeos do Holyrics no telão e na live
+
+- Na aba **Arte**, **embaixo das artes**: **Exibição de vídeo** fica fechada; um clique abre. Dentro, a lista dos
+  vídeos da pasta de vídeos do Holyrics, o mais novo em cima. Com a projeção no computador ajudante, vale a pasta do
+  ajudante (o Copilot copia para lá o que cai na pasta dele).
+- **Exibir no telão** pergunta antes ("Exibir no telão agora?") e, com **um botão só**, toca o vídeo **uma vez**:
+  - no **telão**, pelo Holyrics do computador da projeção, do arquivo que já está lá;
+  - na **live**, por cima da cena que está no ar, pelo OBS deste computador, da cópia que está aqui;
+  - o **som** pela placa escolhida em **Som sai por**.
+  Nenhum vídeo passa pela rede, só os comandos: o som e a live partem do ponto em que o telão está, para ficarem juntos.
+- **Pausar**, **Continuar** e **Parar** valem para os três (Parar tira o vídeo da live). A **barra de tempo** e os
+  botões **−10 s** e **+10 s** avançam e voltam os três juntos. **Volume** (0 a 100) muda na hora e vale para o
+  próximo vídeo. No título aparece o que está tocando, o tempo que passou e quanto falta.
+- **Som sai por**: com a projeção no ajudante (longe da mesa), escolha a placa **deste** computador que vai para a
+  mesa (a Behringer, **USB Audio CODEC**, já vem escolhida quando está ligada). Aí o vídeo vai **mudo** ao telão e o
+  som do mesmo arquivo sai aqui pela placa. Se a placa cair no meio, o som volta sozinho do ponto em que estava.
+  **Holyrics (PC da projeção)** volta ao jeito antigo (o som sai no computador do Holyrics).
+- O Copilot não mexe no som: o arquivo sai como está. Se a música sair alta e a voz baixa, confira o cabo da placa
+  até a mesa: uma saída estéreo num canal mono balanceado (cabo P10 estéreo/TRS) cancela o que está no meio (a voz).
+- A arte da data (ARCA) sai do telão antes do vídeo entrar; o que o operador pôs (letra, versículo, imagem) fica.
+- Enquanto o vídeo toca o Copilot fica em **manual** (o som do vídeo volta pela mesa e ele não deve "ouvir" o vídeo).
+  Quando o vídeo acaba ou você aperta **Parar**, ele volta sozinho ao automático, se foi a Exibição que pôs em manual.
+
 ---
 
 ## 8. Automático, Sugerir e culto de teste
@@ -344,6 +367,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Placa de corte** (ATEM, Blackmagic, DeckLink, Roland…): o corte é feito nela, então o corte automático do Copilot
   fica desligado.
 - **Halation e bloom**: brilho de cinema nas luzes, ajustável em Ajustes.
+- **Enquadramento da cabeça**: com as **barras pretas** de cinema na cena da live (uma imagem com "barra" no nome), nas
+  câmeras de perto (fechada e móvel) o Copilot olha o rosto maior a cada 1,5 s. Se a cabeça encosta na barra de cima,
+  a câmera **desce** devagar; se a cabeça fica baixa, perto do meio da tela, ela **sobe**. Nunca passa da altura das
+  barras (a borda da imagem fica escondida atrás delas) e anda sem tranco, em uns 5 segundos.
 - **Fundo com câmera no telão**: o fundo das músicas vira uma página por trás do Holyrics, com a câmera entrando
   misturada em alguns momentos. A imagem vem da câmera no ar sem o atraso da live, com no máximo 1,8x de zoom; com
   uma câmera só, quando ela já está fechada (zoom no pregador) aparece inteira.
@@ -365,7 +392,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 
 - **Título** no padrão do canal, com o tema da pregação assim que a IA souber
   ([seção 3](#3-domingo-sozinho-tudo-liga-a-live-começa-e-termina-sem-ninguém)).
-- **Thumbnail**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
+- **Thumbnail da live**: o **nome do evento** (a linha do dia no modelo do título da live: *Manhã de Glória*, a
+  conferência...) com a foto, assim que a foto existir. Na **ARCA 57** é o mesmo texto do título da live. A **frase de efeito da pregação** fica para a thumbnail do
+  **corte da palavra**. A foto tirada da live perde as faixas pretas de cinema (não vira uma caixa).
+- **Thumbnail do corte**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
   das artes da igreja. Os olhos de quem está na foto ficam na linha de um terço de cima; quem olha para a direita
   fica do lado esquerdo (olhando para o texto) e vice-versa. O texto nunca passa da margem nem cobre o rosto.
   **Sem foto da mídia** (8 min de pregação sem ela), a thumbnail sai com um **quadro da live** em que o rosto do
@@ -383,11 +413,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   no dia, só usa a live.
 - **Lives da ARCA 57** (título com "Arca", como "Manancial PMW - Arca 57", ou nas datas da conferência): a mídia
   manda a foto da palavra pelo QR **"Foto da thumbnail"** e a thumbnail sai no **design da ARCA** (pessoa recortada
-  à esquerda com luz vermelha, ARCA57, a frase grande, a linha vermelha e o nome do pregador). Ela vai para a live,
-  mesmo a preparada antes (o título dela continua o mesmo), e para o corte da palavra.
+  à esquerda com luz vermelha, ARCA57, a frase grande, a linha vermelha e o nome do pregador). A live, mesmo a
+  preparada antes (o título dela continua o mesmo), leva a do evento; o corte da palavra, a da frase da pregação.
 - **Corte da palavra**: com a live no ar, o OBS grava (se ninguém já estava gravando). Quando a live acaba, a
-  **pregação principal** (a mais longa, com 10 min ou mais; uma por live) vira um vídeo no canal, com a **mesma
-  thumbnail da live**, título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
+  **pregação principal** (a mais longa, com 10 min ou mais; uma por live) vira um vídeo no canal, com a
+  **thumbnail com a frase da pregação** (sem ela, a da live), uma **intro** de ~25 s com as frases fortes da
+  pregação (refeita se a palavra for cortada de novo), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
   tópicos. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
   palavra no YouTube"** (sim/não) e **"Título do corte"** (padrão `{tema} | {pregador}`; também `{data}`). Na
   primeira vez o programa baixa o ffmpeg (~140 MB). A gravação inteira fica na pasta de gravação do OBS.
