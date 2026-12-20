@@ -162,7 +162,9 @@ Como fica o domingo:
    janeiro a abril de 2026 a despedida veio por volta das **12:30** (de 12:21 a 12:55).
 
 O operador sempre manda: se trocar de cena antes, parar a live ou desligar o sistema, o programa não desfaz e não
-repete no mesmo dia. Se a live já estava no ar (ligada à mão), o programa não mexe nas cenas.
+repete no mesmo dia. Se a live já estava no ar (ligada à mão), o programa não mexe nas cenas. Live ligada à mão no OBS perto
+da hora do culto: o programa conta o culto como aberto desde que ela começou, e o **fim pela despedida continua
+valendo**.
 
 Para funcionar: o computador ligado e com a sessão do Windows aberta. O programa cria sozinho a tarefa no
 Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
@@ -416,7 +418,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   à esquerda com luz vermelha, ARCA57, a frase grande, a linha vermelha e o nome do pregador). A live, mesmo a
   preparada antes (o título dela continua o mesmo), leva a do evento; o corte da palavra, a da frase da pregação.
 - **Corte da palavra**: com a live no ar, o OBS grava (se ninguém já estava gravando). Quando a live acaba, a
-  **pregação principal** (a mais longa, com 10 min ou mais; uma por live) vira um vídeo no canal, com a
+  **pregação principal** (a mais longa, com 10 min ou mais; uma por live; se o programa foi reiniciado no meio
+  dela, o tempo fechado não a parte em duas) vira um vídeo no canal. A **IA lê a transcrição** e marca só a
+  palavra: a oferta, o louvor, os avisos, as cerimônias (comissionamento, ordenação, batismo, ceia), o apelo e a
+  ministração ficam de fora (sem IA, vale o trecho mais longo). O vídeo sai com a
   **thumbnail com a frase da pregação** (sem ela, a da live), uma **intro** de ~25 s com as frases fortes da
   pregação (refeita se a palavra for cortada de novo), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
   tópicos. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
@@ -533,9 +538,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     `data/overlays/` na primeira vez e usa os film burns nas transições (no lugar do flash) e o quadro de película.
     Outra pasta: `python -m culto_copilot.reels_temas preparar "C:\caminho\da\pasta"`.
   - **Versículo no telão e pregador fora da imagem:** quando o versículo está no ar (painel da Bíblia na metade
-    esquerda da live), o corte vertical fica em tela cheia e o enquadramento não usa aquela parte. Se o pregador
-    sai da imagem por 1,2 s ou mais, entra B-roll por cima desse trecho (as buscas do plano do corte e, depois,
-    imagens genéricas: luz entre árvores, Bíblia aberta, céu, mãos orando...).
+    esquerda da live), o corte vertical fica em tela cheia e o enquadramento não usa aquela parte. O enquadramento
+    segue o rosto e, no plano aberto (pregador de costas, de perfil, longe), o corpo de quem está em pé no palco
+    (modelo de pessoas, baixado uma vez, ~170 MB). Plano aberto sem ninguém confiável (a câmera de trás, só a
+    plateia): a imagem inteira numa faixa, sem zoom. Se ninguém aparece por 1,2 s ou mais, entra B-roll por cima
+    desse trecho, só quando se fala ali de algo com imagem clara (mar, céu, semente...).
   - **Mix do louvor:** o corte do louvor fica pronto mas mostra **"esperando você aprovar a mix"** e não vai ao
     YouTube nem ao Instagram. Ouça na lista e clique **Aprovar mix** para ele entrar na fila. Para mudar o som
     antes (mais voz, menos banda, menos grave, mais brilho, a mix nova do REAPER...), peça ao Claude no PC: a voz
