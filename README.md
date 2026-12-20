@@ -674,6 +674,24 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 
 Os avisos chegam mesmo com o painel fechado.
 
+### PA automático (mesa Soundcraft Ui24R)
+
+Na palavra, a **banda baixa no PA** e volta sozinha no louvor, pela rede, direto na mesa (sem outro programa).
+Ajustes › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0.50`) e **"Quanto a banda baixa"**
+(padrão 6 dB). Vale a partir do próximo culto aberto.
+
+- Quem decide é o Copilot: com **30 s de palavra firme** (pregação ou leitura, sem música) a banda desce em 2 s;
+  assim que volta a ter música, ela sobe em 3 s. No replay do culto de 20/12 a banda ficou baixa em 85% da palavra
+  e **nunca** com letra de música no telão.
+- Só os **faders dos instrumentos**, pelo nome do canal na mesa (bumbo, caixa, HH, tons, pratos, baixo, guitarra,
+  violão, teclado/keys). Nunca voz, microfone, pad/FX, ambiência, master, mute, EQ ou fones (os fones da Ui24R
+  saem antes do fader, não mudam).
+- **Só abaixa** e nunca passa da mix do operador. No louvor, o que o operador mexe vira a mix de base.
+- **O operador manda**: mexeu num fader com a banda baixa, aquele canal fica com ele. Trocou o snapshot, nada
+  volta e o automático só age de novo depois de uma música.
+- O programa fecha com a banda baixa: devolve a mix antes de sair. Se ele cair, devolve ao abrir de novo.
+- Para desligar na hora: Ajustes › "PA automático" = não (ou fechar o programa: a banda volta).
+
 ### Celular como microfone (reserva se o som der problema)
 
 1. No painel do celular, toque no **microfone** (ao lado da bolinha) e permita o microfone. Ele fica **verde**:
