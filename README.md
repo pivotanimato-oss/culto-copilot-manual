@@ -434,6 +434,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   flash nos cortes, B-roll (com a chave do Pexels ou da Pixabay) e um cartão final com o tema e o nome do pregador
   sobre a textura do tema. Ajustes › OBS: **"Intro no corte da palavra"** (sim/não). Sem a IA, usa as frases
   fortes do telão (precisa de 2 ou mais); sem elas, o corte vai sem intro.
+  Se a intro falhar, o corte é feito de novo e tenta mais tarde; só sobe sem intro na última tentativa.
+  Quando um corte é refeito, o vídeo que tinha subido antes fica **não listado** no canal (não é apagado).
 - **Cortes do culto** (Shorts e Reels: o mesmo vídeo vai para os dois): depois do corte da palavra, da mesma
   gravação do OBS, sai o **máximo de cortes bons** do louvor e da palavra principal, todos **verticais**, intercalados:
   - **Verticais** (20 a 60 s): os trechos mais fortes da palavra (as frases de efeito do culto e, com a chave do LLM,
