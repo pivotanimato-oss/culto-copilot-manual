@@ -443,7 +443,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   palavra: a oferta, o louvor, os avisos, as cerimônias (comissionamento, ordenação, batismo, ceia), o apelo e a
   ministração ficam de fora (sem IA, vale o trecho mais longo). O vídeo sai com a
   **thumbnail com a frase da pregação** (sem ela, a da live), uma **intro** de ~25 s com as frases fortes da
-  pregação (refeita se a palavra for cortada de novo), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
+  pregação (se a palavra for cortada de novo, a intro é refeita com **o mesmo texto**: só o visual muda), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
   tópicos com os mini tópicos. O fim do vídeo some no preto com o som abaixando (2,5 s), sem cortar seco. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
   palavra no YouTube"** (sim/não) e **"Título do corte"** (padrão `{tema} | {pregador}`; também `{data}`). Na
   primeira vez o programa baixa o ffmpeg (~140 MB). A gravação inteira fica na pasta de gravação do OBS.
