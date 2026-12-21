@@ -306,9 +306,18 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Datas especiais mudam o visual sozinhas: **ARCA 57** (18 a 20/12/2026), **Natal** (25/12) e **virada** (31/12).
   O painel do versículo também: nos outros dias ele é **branco e liso**; nas datas, no visual do tema (Natal: a gota
   da logo grande, metade para fora à esquerda, e o granulado; ARCA 57: o palco do cartaz com a logo da conferência).
-- **Virada do ano** (31/12): às 23:59:30 o **telão** mostra sozinho a contagem de 30 s no visual da virada e, à
-  meia-noite, fogos com "Feliz ano novo". Só no telão (a live não muda); precisa da segunda tela. Depois, é só seguir
-  com a próxima letra ou versículo.
+- **Virada do ano** (31/12), em **Ajustes › Transmissão › Virada do ano** (ligada; a chave desliga tudo). Tudo conta
+  para a mesma meia-noite, pelo relógio do computador principal, então telão, live e som batem juntos:
+  - **Telão**: às 23:59:30 aparece sozinha a contagem de 30 s no visual da virada e, à meia-noite, fogos com "Feliz
+    ano novo" por 1 min. Precisa da segunda tela; depois é só seguir com a próxima letra ou versículo.
+  - **Som**: às 00:00:00 em ponto, fogos de artifício (26 s) pela mesma saída da **Exibição** (**Som sai por**, a
+    placa que vai para a mesa; em "Holyrics", pela saída padrão do Windows deste computador). Funciona com o
+    programa aberto, mesmo sem o culto iniciado.
+  - **Live**: **Pôr no OBS** cria a fonte **Culto Copilot · Virada** (lower third transparente). 5 min antes ela entra
+    embaixo com a contagem; à meia-noite vira "Feliz <ano>", os fogos saem dela por 15 s e ela sai. Com o OBS no
+    computador ajudante, o endereço vai pela rede (porta 8074), como a contagem.
+  - **Testar**: em **Ajustes › Transmissão › Testar**, **Virada em 15 s** finge a meia-noite no telão, na live e no
+    som (os fogos tocam de verdade na mesa); **Parar virada** cancela. Só a página: `?teste=15` no endereço.
 
 ---
 
