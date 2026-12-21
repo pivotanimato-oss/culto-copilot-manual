@@ -480,7 +480,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     mediana de 27 s). Começa onde a ideia começa (nunca em "e", "então", "mas", "isso" ou num resto de frase) e
     termina quando ela conclui: nunca logo depois de "olha como termina", "vou te explicar", numa pergunta sem a
     resposta ou num "E se...". O vídeo abre com um **gancho**: a frase mais forte ou polêmica (se ela não for a
-    primeira, entra antes, e depois o trecho começa; no meio, essa frase não se repete).
+    primeira, entra antes, e depois o trecho começa; no meio, essa frase não se repete). Se a frase de antes é só
+    um pedaço que leva a ela ("Cristãos..." + "de um ano de convertido..."), o gancho começa nesse pedaço.
   - **O que nunca vira corte**: **oração** (o pregador falando com Deus: só a palavra vira corte), o **momento da
     oferta** (da chamada para ofertar até o fim da música que vem
     depois dela, quando a palavra começa), qualquer trecho que fale de oferta, dízimo ou semente, e **falas sobre
@@ -554,6 +555,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **"Cortes da palavra planejados pelo Claude"** (padrão não), **"Música de fundo em parte dos cortes da
     palavra"** (padrão sim), **"Pasta das músicas de fundo dos cortes"** e
     **"B-roll do Pexels nos cortes da palavra"** (padrão sim). Arquivos em `data/reels/AAAA-MM-DD/`.
+  - **Palavra que troca de fonte:** em todos os temas, quando a palavra de destaque do corte aparece, ela troca
+    de fonte bem rápido (a cada 2 quadros, por ~0,8 s, passando pelas 9 fontes dos cortes, do mesmo tamanho) e
+    depois assenta no estilo do tema.
   - **Temas dos cortes da palavra** (Pré-culto › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
     ou escreva só os que quer, ex. `lab, película`; `clássico` deixa como antes):
     **clássico** (o de sempre, faixa ou tela cheia); **lab** (preto e branco, legenda condensada em caixa alta ao
@@ -578,7 +582,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Versículo no telão e pregador fora da imagem:** quando o versículo está no ar (painel da Bíblia na metade
     esquerda da live), o corte vertical fica em tela cheia e o enquadramento não usa aquela parte. O enquadramento
     segue o rosto e, no plano aberto (pregador de costas, de perfil, longe), o corpo de quem está em pé no palco
-    (modelo de pessoas, baixado uma vez, ~170 MB). Plano aberto sem ninguém confiável (a câmera de trás, só a
+    (modelo de pessoas, baixado uma vez, ~170 MB). Pregador colado na borda da imagem da câmera: o recorte passa
+    um pouco da borda (o que sobra fica preto, em degradê) para ele não ficar cortado no canto; e se o rosto some
+    ali (de perfil), o corte segue o movimento perto de onde ele estava (não pula para a mesa ou outra coisa no
+    meio do palco). Plano aberto sem ninguém confiável (a câmera de trás, só a
     plateia): a imagem inteira numa faixa, sem zoom. Se ninguém aparece por 1,2 s ou mais, entra B-roll por cima
     desse trecho, só quando se fala ali de algo com imagem clara (mar, céu, semente...).
   - **Mix do louvor:** o corte do louvor fica pronto mas mostra **"esperando você aprovar a mix"** e não vai ao
