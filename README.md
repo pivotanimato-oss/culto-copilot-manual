@@ -437,6 +437,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   sobre a textura do tema. Ajustes › OBS: **"Intro no corte da palavra"** (sim/não). Sem a IA, usa as frases
   fortes do telão (precisa de 2 ou mais); sem elas, o corte vai sem intro.
   Se a intro falhar, o corte é feito de novo e tenta mais tarde; só sobe sem intro na última tentativa.
+  Desde 21/12: uma música só na intro inteira (o cartão do título volta na mesma música, sem trocar de faixa);
+  o recorte do pregador atrás do texto segue a borda dele na imagem (sem contorno em degrau nem halo) e acompanha
+  a mão e o microfone; os zooms (B-roll, fundo do cartão) não tremem; e uma cena nunca termina numa palavra
+  como "uma", "de", "para" (a pausa dramática do pregador não corta a palavra seguinte).
   Quando um corte é refeito, o vídeo que tinha subido antes fica **não listado** no canal (não é apagado).
 - **Cortes do culto** (Shorts e Reels: o mesmo vídeo vai para os dois): depois do corte da palavra, da mesma
   gravação do OBS, sai o **máximo de cortes bons** do louvor e da palavra principal, todos **verticais**, intercalados:
