@@ -712,6 +712,11 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 
 Os avisos chegam mesmo com o painel fechado.
 
+**Oferta na mão** (aba **Arte** do painel, cartão **Oferta**): **Mostrar arte da oferta** põe a arte no telão e a
+barra da oferta na live (OBS); com ela no ar o botão vira **Tirar arte da oferta**, que tira dos dois na hora. O
+cartão mostra o estado real ("No ar · entrou pela fala", "No ar · manual até 20:45"…). Depois do toque, o botão
+manda por **10 min**: nesse tempo a detecção pela fala não põe nem tira a arte; depois, volta a valer.
+
 ### PA automático (mesa Soundcraft Ui24R)
 
 Na palavra, a **banda baixa no PA** e volta sozinha no louvor, pela rede, direto na mesa (sem outro programa).
