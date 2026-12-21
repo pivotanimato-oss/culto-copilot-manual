@@ -441,6 +441,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   o recorte do pregador atrás do texto segue a borda dele na imagem (sem contorno em degrau nem halo) e acompanha
   a mão e o microfone; os zooms (B-roll, fundo do cartão) não tremem; e uma cena nunca termina numa palavra
   como "uma", "de", "para" (a pausa dramática do pregador não corta a palavra seguinte).
+  Repertório da intro (21/12, no estilo da intro da Dunamis CON 26): cada intro sorteia, pelo rodízio (o que está
+  há mais tempo sem sair; o novo primeiro), a letra de uma cena do meio (Anton, máquina de escrever pixelada em
+  verde, máquina de escrever ou serifada itálica), a transição dos cortes (lavado, flash branco de 1 quadro ou
+  mergulho no preto), o zoom de salto dentro da frase (12% ou 30%) e a cor (normal ou fria com granulação). O fundo
+  do cartão do título chega mais perto sem tremer nada.
   Quando um corte é refeito, o vídeo que tinha subido antes fica **não listado** no canal (não é apagado).
 - **Cortes do culto** (Shorts e Reels: o mesmo vídeo vai para os dois): depois do corte da palavra, da mesma
   gravação do OBS, sai o **máximo de cortes bons** do louvor e da palavra principal, todos **verticais**, intercalados:
