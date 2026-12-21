@@ -411,6 +411,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   Live que já entrou no ar sem DVR (só o quadradinho do "ao vivo" no player) não muda mais: o programa avisa, e a
   igreja liga em YouTube Studio › Transmitir › Configurações › **DVR** para as próximas.
 - **Momentos**: os capítulos do culto na descrição, por tipo de momento: *Momento de adoração* (com a música), *Palavra* (com o tema), cada **leitura** com a referência (*"Leitura: Atos 16:21-26"*), cada **tópico** com os versículos citados nele, oferta, *Chamamento*, *Novos filhos*, *Oração da família* e outros que a IA reconhecer.
+  O momento só entra se durar 3 min ou mais (a fala de segundos no meio da música não vira *Palavra*), a leitura
+  no meio da palavra não abre outra *Palavra* e o culto inteiro vai para a IA (o *Pré-live* é só o antes do culto).
 - **Lives preparadas antes** (com título e thumbnail próprios): o programa não troca o título nem a thumbnail delas
   no dia, só usa a live.
 - **Lives da ARCA 57** (título com "Arca", como "Manancial PMW - Arca 57", ou nas datas da conferência): a mídia
@@ -452,10 +454,13 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     termina quando ela conclui: nunca logo depois de "olha como termina", "vou te explicar", numa pergunta sem a
     resposta ou num "E se...". O vídeo abre com um **gancho**: a frase mais forte ou polêmica (se ela não for a
     primeira, entra antes, e depois o trecho começa; no meio, essa frase não se repete).
-  - **O que nunca vira corte**: o **momento da oferta** (da chamada para ofertar até o fim da música que vem
+  - **O que nunca vira corte**: **oração** (o pregador falando com Deus: só a palavra vira corte), o **momento da
+    oferta** (da chamada para ofertar até o fim da música que vem
     depois dela, quando a palavra começa), qualquer trecho que fale de oferta, dízimo ou semente, e **falas sobre
     o sistema, o som ou o telão** ("a IA nem sempre funciona", "cadê o banner"). A fila confere de novo cada
     corte antes de postar: o que cair nisso é cancelado (no YouTube fica privado e sem data).
+  - Corte que dá erro ao ser feito é pulado e os outros do culto continuam. Corte **sem vaga** na semana volta
+    para a agenda quando abrir um horário.
   - **Palavra, pelo Claude** (Pré-culto **"Cortes da palavra planejados pelo Claude"** = sim): no fim da live o
     programa escreve um pedido (a pregação em frases numeradas e as instruções) em `data/reels/AAAA-MM-DD/claude/` e
     os cortes esperam o plano do Claude por até 2 h (depois, saem pelo LLM do programa: Groq ou IA local). O Claude escolhe os cortes,
