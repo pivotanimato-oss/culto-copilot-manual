@@ -452,6 +452,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     termina quando ela conclui: nunca logo depois de "olha como termina", "vou te explicar", numa pergunta sem a
     resposta ou num "E se...". O vídeo abre com um **gancho**: a frase mais forte ou polêmica (se ela não for a
     primeira, entra antes, e depois o trecho começa; no meio, essa frase não se repete).
+  - **O que nunca vira corte**: o **momento da oferta** (da chamada para ofertar até o fim da música que vem
+    depois dela, quando a palavra começa), qualquer trecho que fale de oferta, dízimo ou semente, e **falas sobre
+    o sistema, o som ou o telão** ("a IA nem sempre funciona", "cadê o banner"). A fila confere de novo cada
+    corte antes de postar: o que cair nisso é cancelado (no YouTube fica privado e sem data).
   - **Palavra, pelo Claude** (Pré-culto **"Cortes da palavra planejados pelo Claude"** = sim): no fim da live o
     programa escreve um pedido (a pregação em frases numeradas e as instruções) em `data/reels/AAAA-MM-DD/claude/` e
     os cortes esperam o plano do Claude por até 2 h (depois, saem pelo LLM do programa: Groq ou IA local). O Claude escolhe os cortes,
