@@ -405,6 +405,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   Na página do QR **"Foto da thumbnail"**: **Tirar foto com guia** abre a câmera com os terços e o círculo onde
   ficam os olhos (⇄ troca o lado); **Modo retrato** deixa o fundo desfocado e a pessoa nítida. A foto ganha um
   leve RGB split e um canto com efeito de prisma (igual às artes com fotos da igreja).
+  A foto é **enquadrada no pregador** (sem as faixas pretas; plano aberto aproxima até 2x, com ele à esquerda,
+  olhando para o texto) e **clareada pela curva**: o preto continua preto, o branco não estoura e só o terço de
+  cima sobe, na medida do rosto. Na ARCA, a luz vermelha e verde do palco da arte cai sobre a pessoa.
 - **Título da live**: o tema da pregação principal. A palavra da oferta antes dela não vira o tema.
 - **Chat**: a frase aprovada vai ao chat da live uma vez.
 - **Voltar na live (DVR)**: o programa liga o DVR da live antes de ela começar, para quem assiste poder voltar.
@@ -413,12 +416,18 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Momentos**: os capítulos do culto na descrição, por tipo de momento: *Momento de adoração* (com a música), *Palavra* (com o tema), cada **leitura** com a referência (*"Leitura: Atos 16:21-26"*), cada **tópico** com os versículos citados nele, oferta, *Chamamento*, *Novos filhos*, *Oração da família* e outros que a IA reconhecer.
   O momento só entra se durar 3 min ou mais (a fala de segundos no meio da música não vira *Palavra*), a leitura
   no meio da palavra não abre outra *Palavra* e o culto inteiro vai para a IA (o *Pré-live* é só o antes do culto).
+  A leitura acaba 20 s depois do último versículo lido: dali vem **Palavra (continuação)** (ou o mini tópico que
+  começa ali), e não fica "Leitura" no resto da pregação.
+  **Mini tópicos**: dentro da pregação, a IA lê o que está sendo dito e marca onde começa cada assunto, com um
+  título curto (*"Testemunho e poder do Espírito"*, *"Ofício versus título na liderança"*), de 4 a 10, com 2 min
+  ou mais entre eles. Também vão na descrição do corte da palavra.
 - **Lives preparadas antes** (com título e thumbnail próprios): o programa não troca o título nem a thumbnail delas
   no dia, só usa a live.
 - **Lives da ARCA 57** (título com "Arca", como "Manancial PMW - Arca 57", ou nas datas da conferência): a mídia
   manda a foto da palavra pelo QR **"Foto da thumbnail"** e a thumbnail sai no **design da ARCA** (pessoa recortada
-  à esquerda com luz vermelha, ARCA57, a frase grande, a linha vermelha e o nome do pregador). A live, mesmo a
-  preparada antes (o título dela continua o mesmo), leva a do evento; o corte da palavra, a da frase da pregação.
+  à esquerda com luz vermelha, ARCA57, o texto grande, a linha vermelha e o nome do pregador). A live, mesmo a
+  preparada antes (o título dela continua o mesmo), leva a do evento; o corte da palavra leva o **mesmo texto do
+  título do corte** (o tema: *"DEUS DERRUBA / PARA LEVANTAR"*), e acompanha se o tema mudar no meio da pregação.
 - **Corte da palavra**: com a live no ar, o OBS grava (se ninguém já estava gravando). Quando a live acaba, a
   **pregação principal** (a mais longa, com 10 min ou mais; uma por live; se o programa foi reiniciado no meio
   dela, o tempo fechado não a parte em duas) vira um vídeo no canal. A **IA lê a transcrição** e marca só a
@@ -426,7 +435,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   ministração ficam de fora (sem IA, vale o trecho mais longo). O vídeo sai com a
   **thumbnail com a frase da pregação** (sem ela, a da live), uma **intro** de ~25 s com as frases fortes da
   pregação (refeita se a palavra for cortada de novo), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
-  tópicos. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
+  tópicos com os mini tópicos. O fim do vídeo some no preto com o som abaixando (2,5 s), sem cortar seco. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
   palavra no YouTube"** (sim/não) e **"Título do corte"** (padrão `{tema} | {pregador}`; também `{data}`). Na
   primeira vez o programa baixa o ffmpeg (~140 MB). A gravação inteira fica na pasta de gravação do OBS.
 - **Intro do corte da palavra**: o corte começa com uns 25 s no estilo trailer. A IA lê a pregação e monta o
