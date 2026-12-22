@@ -136,6 +136,10 @@ Vários horários: separe com `;` (ex.: `domingo 10:00; quarta 19h30`). Vazio = 
 
 Datas com horário próprio ligam sozinhas também fora do dia da semana: **ARCA 57** sexta 18/12 às 20h30, sábado 19/12 às 19h (tudo liga 2 h antes) e domingo 20/12 às 10h. O Windows abre o programa nessas datas sozinho.
 
+**Outra igreja com conferência própria**: crie `config/igreja.yaml` na pasta do programa, no mesmo formato de
+`src/culto_copilot/igrejas/manancial.yaml` (nome, dias e horários da conferência, textos da contagem e da TV, título
+da live). As atualizações não mexem nesse arquivo.
+
 Como fica o domingo:
 
 1. **8:00**: programa aberto, sistema ligado, OBS aberto, telões com imagem.
@@ -228,9 +232,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - **Fotos da igreja nas artes**: algumas artes (3 em cada 10) usam uma foto da igreja de fundo, só fotos da galera adorando. Na pasta das fotos da igreja (**Ajustes › Contagem e TV › Pasta das fotos**), dê a essas fotos um nome começando por **adoracao** (ex.: `adoracao-01.jpg`). Retratos e fotos de família ficam com outro nome: aparecem só nos slides da contagem e na TV da entrada.
 - **ARCA 57**: quando alguém chama para se inscrever na ARCA durante o culto ("já fez a sua inscrição na ARCA?") ou
   fala da ARCA junto com a data ("dia 18, 19 e 20 de dezembro"), o QR Code do link de inscrição vai ao telão por 40 s
-  (não cobre letra de música; depois, 10 min sem repetir). Na Manancial o link já vem preenchido
-  (arca57-conference.vercel.app); muda em **Ajustes › Contagem e TV › Link de inscrição da ARCA 57** (vazio = não mostra). Para mostrar na hora:
-  **Ajustes › Transmissão › Testar › QR da ARCA 57 no telão**.
+  (não cobre letra de música; depois, 10 min sem repetir). O nome e as datas vêm da configuração da igreja. Na Manancial o link já vem preenchido
+  (arca57-conference.vercel.app); muda em **Ajustes › Contagem e TV › Link de inscrição da conferência** (vazio = não mostra). Para mostrar na hora:
+  **Ajustes › Transmissão › Testar › QR da conferência**.
 - Ao **Aprovar** ou **Descartar**, a decisão vale na hora; depois aparece "por quê?" (opcional: **Enviar** ou **Pular**).
 
 ### Galeria do telão e da live
@@ -271,7 +275,13 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 - **Sugerir**: o Copilot sugere e você aceita. **Automático**: ele faz sozinho. Depois de uma ação sua no telão,
   o automático espera 8 s antes de agir de novo.
-- **Ajustes › Automático** (Slides das músicas, Versículos, Frases aprovadas) liga ou desliga cada um desde o começo do culto.
+- **Ajustes › Automático** (Slides das músicas, Versículos, Frases aprovadas) liga ou desliga cada um. Músicas e versículos
+  só começam o culto em Automático quando os 3 últimos cultos avaliados atingiram a meta; até lá o Copilot sugere.
+- **Nota do culto**: sai sozinha quando o culto termina (com mais de 20 min) e aparece embaixo de cada chave: trocas
+  certas, atraso, versículos errados e quantas vezes você corrigiu. A meta: músicas com 95% das trocas certas, atraso
+  médio de até meio segundo e nenhuma troca errada; versículos com 95% certos e nenhum errado no telão.
+- **Ligar mesmo assim**: na Operação (ou no painel), toque em **Automático**. O programa avisa que falta a meta e liga só
+  naquele culto.
 - **PARAR AUTOMAÇÃO** (painel): para tudo na hora; o mesmo botão vira **RETOMAR**.
 - **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
   (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
@@ -701,6 +711,14 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 sozinhas, as tremidas ficam de fora, e no fim do culto aparece o QR **"Ache suas fotos"**: a pessoa manda uma
 selfie e recebe as fotos em que aparece.
 
+- **Edição igual à do Lightroom**: o Copilot aprendeu o estilo da igreja (luz, contraste, cores, nitidez e grão) com fotos
+  editadas no Lightroom. Um **rosto que ficou no escuro** (boné, cabeça baixa) ganha uma máscara só dele, que clareia de leve.
+- **Fotos com efeito**: 1 em cada 8 fotos boas com uma pessoa em destaque ganha também uma versão extra na pasta
+  **"Com efeito"**, dentro da pasta do dia: **lente vintage** (o fundo desfoca e gira em volta da pessoa, como na Helios 44)
+  quando há luzes ou cores atrás, ou **prisma**: anéis de luz em volta da pessoa, ou só num canto da foto,
+  que entorta de leve e abre as cores (nunca em cima de um rosto). A foto normal continua lá, e essas não vão para a
+  galeria do QR.
+
 ---
 
 ## 15. Celular e tablet
@@ -799,6 +817,7 @@ Botão **Relatar** (barra lateral ou **Ajustes › Geral › Problema ou ideia**
 | A live não começou sozinha | Veja o aviso no celular: sem sinal de câmera, OBS fechado ou o programa não estava aberto às 8h. Comece pelo OBS normalmente. |
 | A câmera não entrou na saudação | Troque a cena no OBS à mão; o programa não desfaz. |
 | A contagem está na hora errada | **Ajustes › Contagem e TV › Início do culto** e os **dias**; para hoje, use +2/+5/+10. |
+| A versão nova não chegou neste computador | A versão pode estar em teste em outro computador antes de ser liberada. De sábado à noite até o fim do culto de domingo nada novo é liberado. |
 | TV da entrada com barras coloridas | Câmera sem sinal fica fora da TV (ficam as fotos). Se aparecer, confira a versão em Ajustes › Atualizações. |
 | Painel não abre no tablet | Mesmo Wi-Fi e sistema ligado. |
 | Som da mesa parou | Microfone no celular ligado (verde) e, no programa, entrada **Celular (microfone remoto)** ([seção 15](#15-celular-e-tablet)). |
