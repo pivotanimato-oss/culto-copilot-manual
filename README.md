@@ -699,6 +699,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     olhando a câmera do púlpito, o rosto do pregador do dia fica guardado junto do @ que você escolheu no culto; nos
     próximos cultos o @ vem pelo rosto, mesmo sem escolher o pregador (ou se a escolha ficou errada). Sem rosto
     conhecido, vale o pregador escolhido, como antes.
+    **O nome também vem pelo rosto:** durante a pregação, com o campo **Pregador** (aba Arte) vazio, o programa olha a
+    câmera do púlpito e escreve sozinho o nome de quem já conhece (o que você escreve vale sempre). Não conhece? Chega
+    no celular *"Quem está pregando?"*: escreva o nome uma vez e no próximo culto ele reconhece. Corte que ficou sem o
+    nome recebe o do rosto antes de ser postado, e no Instagram, sem o @ na lista, sai `Palavra: Nome`.
     O pregador precisa **aceitar o convite** no app do Instagram para o reel aparecer no perfil dele, e a conta dele
     precisa ser **pública**. Se o Instagram recusar (conta privada, @ errado), o reel sai sem o colaborador e o aviso
     fica no registro do programa.
