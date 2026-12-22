@@ -461,13 +461,18 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   tópicos com os mini tópicos. O fim do vídeo some no preto com o som abaixando (2,5 s), sem cortar seco. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
   palavra no YouTube"** (sim/não) e **"Título do corte"** (padrão `{tema} | {pregador}`; também `{data}`). Na
   primeira vez o programa baixa o ffmpeg (~140 MB). A gravação inteira fica na pasta de gravação do OBS.
-- **Intro do corte da palavra**: o corte começa com uns 25 s no estilo trailer. A IA lê a pregação e monta o
-  roteiro com as frases do próprio pregador: gancho, tensão, virada e, por último, a frase mais forte. As pausas
-  saem (só fica a fala), o texto grande aparece palavra por palavra (atrás do pregador quando ele está perto da
-  câmera, ao lado dele, e a última em vermelho; preto no telão branco), com música épica e a voz separada, riser,
-  flash nos cortes, B-roll (com a chave do Pexels ou da Pixabay) e um cartão final com o tema e o nome do pregador
-  sobre a textura do tema. Ajustes › OBS: **"Intro no corte da palavra"** (sim/não). Sem a IA, usa as frases
-  fortes do telão (precisa de 2 ou mais); sem elas, o corte vai sem intro.
+- **Intro do corte da palavra**: o corte começa com uns 20 s no estilo trailer. A IA lê a pregação e monta o
+  roteiro com as frases do próprio pregador: gancho, tensão, virada e, por último, a frase mais forte. Um **revisor**
+  lê o roteiro como quem abriu o vídeo sem ter ouvido a pregação: a fala que não se entende sozinha ou é fraca sai e o
+  roteiro é refeito (só com o que foi dito). Só entram falas do pregador do
+  cartão: o rosto é conferido, e a fala de outra pessoa sai. Sem nenhum roteiro bom, o corte vai sem intro; se a IA não responder, tenta
+  mais tarde. As pausas saem (só fica a fala). A legenda **muda de estilo de uma fala para outra** (2 ou 3 estilos por
+  intro): atrás do pregador, uma palavra por vez, a frase inteira ou somando palavras. Tem música épica com a voz separada, riser, as transições dos cortes (film burn só com luz colorida, sem véu branco, rastro de luz e whoosh, também no B-roll), câmera que chega
+  devagar, B-roll em toda intro, só do que ele está dizendo e escurecido quando é claro, para o texto
+  branco se ler (com a chave do Pexels ou da Pixabay), e um cartão final com o tema e o nome
+  do pregador sobre a textura do tema. Antes de entrar no vídeo, o programa confere a intro pronta (duração, som, imagem
+  preta ou congelada). Ajustes › OBS: **"Intro no corte da palavra"** (sim/não). Sem nenhuma IA configurada, usa as
+  frases fortes do telão (precisa de 2 ou mais inteiras).
   Se a intro falhar, o corte é feito de novo e tenta mais tarde; só sobe sem intro na última tentativa.
   Desde 21/12: uma música só na intro inteira (o cartão do título volta na mesma música, sem trocar de faixa);
   o recorte do pregador atrás do texto segue a borda dele na imagem (sem contorno em degrau nem halo) e acompanha
@@ -475,8 +480,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   como "uma", "de", "para" (a pausa dramática do pregador não corta a palavra seguinte).
   Repertório da intro (21/12, no estilo da intro da Dunamis CON 26): cada intro sorteia, pelo rodízio (o que está
   há mais tempo sem sair; o novo primeiro), a letra de uma cena do meio (Anton, máquina de escrever pixelada em
-  verde, máquina de escrever ou serifada itálica), a transição dos cortes (lavado, flash branco de 1 quadro ou
-  mergulho no preto), o zoom de salto dentro da frase (12% ou 30%) e a cor (normal ou fria com granulação). O fundo
+  verde, máquina de escrever ou a geométrica dos reels), o zoom de salto dentro da frase (12% ou 30%) e a cor (normal, fria com
+  granulação, película ou preto e branco que volta à cor na última frase). O fundo
   do cartão do título chega mais perto sem tremer nada.
   Quando um corte é refeito, o vídeo que tinha subido antes fica **não listado** no canal (não é apagado).
 - **Cortes do culto** (Shorts e Reels: o mesmo vídeo vai para os dois): depois do corte da palavra, da mesma
@@ -561,10 +566,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     própria live.
   - **Horizontais** (só com **"Também cortes horizontais no YouTube"** = sim no Pré-culto; padrão não): trechos de 1
     a 5 min da palavra e as músicas inteiras (até 5 min), com thumbnail no modelo da live.
-  - **Semana**: os cortes sobem **agendados** e o YouTube publica sozinho, 2 por dia a partir do dia seguinte (campo
+  - **Semana**: os cortes sobem **agendados** e o YouTube publica sozinho, um em cada horário a partir do dia seguinte (campo
     **"Horários das postagens"**, padrão `12:00, 19:00`), por 7 dias. A cota da API de cada igreja dá uns 5 envios
     por dia (o corte da palavra é um): o que não couber sobe no dia seguinte em que o programa estiver aberto (ele
-    confere a fila de meia em meia hora). Horário que passou com o PC desligado vai para o próximo livre.
+    confere a fila de meia em meia hora). Mudou os horários (ex.: `12:00, 16:00, 19:00` para 3 por dia)? O que ainda
+    não subiu é remarcado sozinho, na mesma ordem. Horário que passou com o PC desligado vai para o próximo livre.
   - **Conferência ARCA 57** (18, 19 e 20/12): os 2 primeiros cortes de cada culto da conferência saem **no mesmo
     dia**, meia hora depois de prontos e com meia hora entre eles, no YouTube e no teste do Instagram (que nesses
     dias vai até meia-noite, com 1 h entre um reel e outro); os outros seguem nos horários de sempre. Com
@@ -606,8 +612,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Versículo no telão e pregador fora da imagem:** quando o versículo está no ar (painel da Bíblia na metade
     esquerda da live), o corte vertical fica em tela cheia e o enquadramento não usa aquela parte. O enquadramento
     segue o rosto e, no plano aberto (pregador de costas, de perfil, longe), o corpo de quem está em pé no palco
-    (modelo de pessoas, baixado uma vez, ~170 MB). Pregador colado na borda da imagem da câmera: o recorte passa
-    um pouco da borda (o que sobra fica preto, em degradê) para ele não ficar cortado no canto; e se o rosto some
+    (modelo de pessoas, baixado uma vez, ~170 MB). Pregador colado na borda da imagem da câmera: o recorte
+    nunca sai da imagem (não sobra faixa preta) e, enquanto ele fica ali, entra B-roll por cima; se o rosto some
     ali (de perfil), o corte segue o movimento perto de onde ele estava (não pula para a mesa ou outra coisa no
     meio do palco). Plano aberto sem ninguém confiável (a câmera de trás, só a
     plateia): a imagem inteira numa faixa, sem zoom. Se ninguém aparece por 1,2 s ou mais, entra B-roll por cima
@@ -623,7 +629,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     consertados: a faixa adiantada é refeita no meio do caminho entre os quadros. Durante a live, com o OBS gravando,
     o programa mede a gravação a cada 5 minutos e avisa no celular se passar de 5% ("Imagem rasgando na live"). O
     conserto de verdade é deixar a câmera e a placa de captura na mesma taxa de quadros do OBS.
-  - **Efeitos dos cortes:** os efeitos da "Pasta dos efeitos sonoros dos cortes" somam com os do programa, por tipo.
+  - **Efeitos da igreja, nos cortes e na intro (22/12):** ponha a sua biblioteca em `data\efeitos` (ou na "Pasta dos
+    efeitos sonoros dos cortes"), com as pastas como vieram (Hits, Whooshes, Risers...). O programa ouve cada arquivo
+    uma vez e guarda na `ficha.json` onde o som começa, **onde é o impacto**, onde acaba, o grave e o brilho. Na
+    montagem a subida toca antes e o **impacto cai no quadro do corte**; nenhum som repete no mesmo vídeo. Com sons
+    de todos os tipos, os do programa não entram.
+  - **Efeitos dos cortes:** com poucos efeitos na pasta, eles somam com os do programa, por tipo.
     Só entram os impacts com bastante grave e os risers de ruído (prato, uplifter): efeito com nota musical
     brigava com o tom da música de fundo. O riser ficou 3 dB mais baixo.
   - **Edição (30/11):** cada take parado ganha um zoom leve (entrando ou saindo) e a última frase do vídeo um zoom in
@@ -704,9 +715,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** e **"Teste A/B no Instagram"**
     (padrão sim nos três). **Pregador como colaborador:** em **Contagem e pré-culto › "Instagram dos pregadores"**, um por linha
     `Nome do pregador: @usuario` (o nome igual ao do pregador do culto; maiúsculas e acentos não importam). O corte da
-    palavra sai com `Palavra: @usuario` na legenda; fora do reel de teste, também com o pregador convidado como
-    **colaborador** e marcado no vídeo (o Instagram não aceita colaborador em reel de teste: o Collab mostraria o
-    reel para os seguidores do pregador). **Depois de liberar:** quando você leva um reel de teste aos seguidores
+    palavra sai com `Palavra: @usuario` na legenda e o pregador **marcado no vídeo** (também no reel de teste); o que
+    vai direto para o feed leva também o **pedido de colaboração** (no teste não: o reel apareceria para os
+    seguidores do pregador). Corte de outra pessoa (um convidado, um missionário) marca **ela**, se o nome estiver na
+    lista. **Depois de liberar:** quando você leva um reel de teste aos seguidores
     (**Compartilhar com seguidores** no app), o Copilot percebe em até 1 hora e avisa no celular qual @ convidar:
     no app do Instagram, abra o reel › **⋯ › Editar › Marcar pessoas › Convidar colaborador**. (A API do Instagram
     não deixa o programa pôr o colaborador num reel já publicado.) **Pregador pelo rosto:** com a live automática
