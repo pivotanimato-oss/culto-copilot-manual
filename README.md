@@ -717,9 +717,13 @@ selfie e recebe as fotos em que aparece.
 
 - **Edição igual à do Lightroom**: o Copilot aprendeu o estilo da igreja (luz, contraste, cores, nitidez e grão) com fotos
   editadas no Lightroom. Um **rosto que ficou no escuro** (boné, cabeça baixa) ganha uma máscara só dele, que clareia de leve.
+- **Parede sempre preta**: quando a luz deixa a parede preta cinza, só ela escurece; pele, roupas claras e letreiros
+  ficam como estão.
+- **Foto borrada fica de fora**: vale a pessoa do **centro** da foto, no rosto e no corpo. Se só quem está ao lado ou no
+  fundo saiu borrado, a foto fica. As que saem continuam guardadas nos originais.
 - **Fotos com efeito**: 1 em cada 8 fotos boas com uma pessoa em destaque ganha também uma versão extra na pasta
   **"Com efeito"**, dentro da pasta do dia: **lente vintage** (o fundo desfoca e gira em volta da pessoa, como na Helios 44)
-  quando há luzes ou cores atrás, ou **prisma**: anéis de luz em volta da pessoa, ou só num canto da foto,
+  quando há luzes ou cores atrás (ele mede a **distância** de cada coisa: quem está atrás da pessoa principal também desfoca), ou **prisma**: anéis de luz em volta da pessoa, ou só num canto da foto,
   que entorta de leve e abre as cores (nunca em cima de um rosto). A foto normal continua lá, e essas não vão para a
   galeria do QR.
 
