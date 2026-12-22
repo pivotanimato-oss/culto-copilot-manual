@@ -387,7 +387,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   pela imagem* (padrão), *O público* (ela só entra nas músicas, nunca na palavra) ou *O palco*.
 - **Placa de corte** (ATEM, Blackmagic, DeckLink, Roland…): o corte é feito nela, então o corte automático do Copilot
   fica desligado.
-- **Halation e bloom**: brilho de cinema nas luzes, ajustável em Ajustes.
+- **Halation e bloom**: brilho de cinema nas luzes, ajustável em Ajustes. O **halation** é a franja vermelho-alaranjada
+  na borda das luzes fortes, como no filme; o branco do letreiro e da roupa continua branco. O **bloom** é o brilho em
+  volta, na cor da própria luz (luz azul brilha azul), forte perto dela e sumindo aos poucos, como um filtro Pro-Mist.
+  Cada controle vai de 0 (desligado) a 100. Câmeras já montadas recebem o efeito novo sozinhas quando o Copilot
+  conecta no OBS.
 - **Enquadramento da cabeça**: com as **barras pretas** de cinema na cena da live (uma imagem com "barra" no nome), nas
   câmeras de perto (fechada e móvel) o Copilot olha o rosto maior a cada 1,5 s. Se a cabeça encosta na barra de cima,
   a câmera **desce** devagar; se a cabeça fica baixa, perto do meio da tela, ela **sobe**. Nunca passa da altura das
