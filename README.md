@@ -719,12 +719,16 @@ selfie e recebe as fotos em que aparece.
   editadas no Lightroom. Um **rosto que ficou no escuro** (boné, cabeça baixa) ganha uma máscara só dele, que clareia de leve.
 - **Parede sempre preta**: quando a luz deixa a parede preta cinza, só ela escurece; pele, roupas claras e letreiros
   ficam como estão.
+- **Pele natural**: quando a luz quente do palco deixa a pele alaranjada demais, só a pele perde o excesso de cor; as
+  bandeiras, as roupas e a luz do palco ficam como estão. No fim ele confere o rosto principal: se a pele continuar com
+  cor de luz (azul, verde, roxa), a foto sai em preto e branco.
 - **Foto borrada fica de fora**: vale a pessoa do **centro** da foto, no rosto e no corpo. Se só quem está ao lado ou no
   fundo saiu borrado, a foto fica. As que saem continuam guardadas nos originais.
-- **Fotos com efeito**: 1 em cada 8 fotos boas com uma pessoa em destaque ganha também uma versão extra na pasta
+- **Fotos com efeito**: o Copilot escolhe sozinho as fotos que combinam (no máximo 1 em cada 3, sem repetir a mesma cena).
+  A foto escolhida ganha também uma versão extra na pasta
   **"Com efeito"**, dentro da pasta do dia: **lente vintage** (o fundo desfoca e gira em volta da pessoa, como na Helios 44)
   quando há luzes ou cores atrás (ele mede a **distância** de cada coisa: quem está atrás da pessoa principal também desfoca), ou **prisma**: anéis de luz em volta da pessoa, ou só num canto da foto,
-  que entorta de leve e abre as cores (nunca em cima de um rosto). A foto normal continua lá, e essas não vão para a
+  que entorta de leve e abre as cores (só em canto escuro e vazio, nunca em cima de gente). A foto normal continua lá, e essas não vão para a
   galeria do QR.
 
 ---
