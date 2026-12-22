@@ -526,6 +526,16 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     cortes, a **frase de efeito** sai com **voz de telefone** ou com **reverb** (a voz ecoa, como num auditório, no
     silêncio da música); nunca numa frase qualquer. O louvor fica sem cortes,
     só a imagem do louvor.
+  - **Palavra, roteiro**: cada corte tem abertura, meio e fim. Abre numa frase que vale sozinha (nunca no meio de um
+    exemplo nem em "Quantos estão entendendo?"), pula o que só enche e acaba na conclusão. O "Amém?" e o "Vocês estão
+    entendendo?" saem sozinhos do vídeo. A IA lê a pregação inteira, monta o roteiro só com o que o
+    pregador disse e depois relê cada um como quem nunca ouviu a mensagem: o que não fecha é refeito uma vez ou não sai.
+    Por isso os cortes levam alguns minutos a mais para ficar prontos, e num culto fraco podem sair menos.
+  - **Palavra, câmera**: de perto, a imagem acompanha o rosto com mais força, e a cabeça fica inteira no quadro (também
+    na tela dividida). Quem fala sem pausa por mais de 6 s ganha uma troca de zoom. A plateia fica coberta por
+    **B-roll do que está sendo dito**, um vídeo para cada coisa citada. Com o fundo escuro, a moldura é branca.
+  - **Nome no corte**: o programa confere o rosto de quem fala em cada corte. Se não é o pregador do dia, o corte sai
+    com o nome da outra pessoa (se for conhecida) ou sem nome.
   - **Palavra, legenda**: anda no tempo da voz (cada palavra aparece quando é dita, inteira em até 0,17 s) e cada
     bloco fecha no fim da frase. Como nos cortes da Zion e da Poiema, o formato **muda ao longo do vídeo** (nunca 3
     vezes o mesmo seguido): a palavra forte **gigante** em caixa alta condensada (bege), a **pilha** pequena/grande/
@@ -576,7 +586,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     ou escreva só os que quer, ex. `lab, película`; `clássico` deixa como antes):
     **clássico** (o de sempre, faixa ou tela cheia); **lab** (preto e branco, legenda condensada em caixa alta ao
     lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, um
-    cartão de pontos com o título e a ficha do pregador); **película** (legenda amarela embaixo, sublinhada nas
+    cartão de pontos com o título e a ficha do pregador); **película** (legenda creme embaixo, em serifa nas
     palavras fortes, um trecho dentro de um quadro de filme Super 8 e film burns nas transições); **editorial**
     (claro, legenda branca em minúsculas justificada, letra a letra, traço verde-limão sob a palavra forte, B-roll
     num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça);
