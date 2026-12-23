@@ -228,6 +228,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Preencha **Pregador** para o nome sair na arte. A arte é montada no estilo da igreja (telão 16:9 e redes 9:16) e
   fica em **Ajustes › Instalação › Artes das frases**.
 - Frase aprovada pode ir ao chat da live no YouTube ([seção 13](#13-youtube)) e ao app do celular.
+- O estilo muda de uma frase para outra. Um deles tem duas mãos quase se tocando, com a palavra principal da frase
+  enorme.
 - A arte já é feita enquanto a frase espera na fila: ao aprovar, ela vai ao telão na hora.
 - A arte se ajusta ao tamanho da frase: frase longa ganha mais linhas e letra maior para ler de longe, o texto nunca fica
   coberto pela foto, e o fundo escurece quando uma linha cai sobre uma parte clara da imagem.
