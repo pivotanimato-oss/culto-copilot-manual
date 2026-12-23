@@ -574,7 +574,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     Pixabay cobre o que ele não achar. Sem nenhuma, sai sem B-roll.
   - **Louvor**: a legenda é a letra do telão **conferida com o que foi cantado** (a transcrição): se o detector errou
     o slide ou a música na hora, aquele trecho não vira corte. Aparece **só a linha que está sendo cantada**, na
-    hora em que foi cantada. O enquadramento do louvor nunca pega o canto de baixo à esquerda, onde fica a letra da
+    hora em que foi cantada. De perto, o louvor segue uma pessoa só até a
+    câmera trocar; no plano aberto, fica parado no palco. O enquadramento do louvor nunca pega o canto de baixo à esquerda, onde fica a letra da
     própria live.
   - **Horizontais** (só com **"Também cortes horizontais no YouTube"** = sim no Pré-culto; padrão não): trechos de 1
     a 5 min da palavra e as músicas inteiras (até 5 min), com thumbnail no modelo da live.
