@@ -322,14 +322,22 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   para a mesma meia-noite, pelo relógio do computador principal, então telão, live e som batem juntos:
   - **Telão**: às 23:59:30 aparece sozinha a contagem de 30 s no visual da virada e, à meia-noite, fogos com "Feliz
     ano novo" por 1 min. Precisa da segunda tela; depois é só seguir com a próxima letra ou versículo.
-  - **Som**: às 00:00:00 em ponto, fogos de artifício (26 s) pela mesma saída da **Exibição** (**Som sai por**, a
+  - **Som**: às 00:00:00 em ponto, fogos de artifício (26 s), baixinho ao fundo, pela mesma saída da **Exibição** (**Som sai por**, a
     placa que vai para a mesa; em "Holyrics", pela saída padrão do Windows deste computador). Funciona com o
     programa aberto, mesmo sem o culto iniciado.
   - **Live**: **Pôr no OBS** cria a fonte **Culto Copilot · Virada** (lower third transparente). 5 min antes ela entra
     embaixo com a contagem; à meia-noite vira "Feliz <ano>", os fogos saem dela por 15 s e ela sai. Com o OBS no
     computador ajudante, o endereço vai pela rede (porta 8074), como a contagem.
+  - **Câmera aberta e drones** (live, com as **Câmeras no OBS** montadas e o sistema ligado): no 3, 2, 1 a live
+    corta para a câmera aberta, que fica até 12 s depois da meia-noite. Daí o corte automático segue sozinho e as tomadas aéreas entram duas vezes, até 8 s cada, até 1 min depois. Os
+    vídeos ficam mudos e não aparecem no telão. Sem vídeos da sua igreja, sem câmera aberta ou em MANUAL, a live fica só
+    com a contagem.
+  - **Trocou à mão, vale a sua**: se você trocar a câmera ou a cena no OBS nesses minutos, nada muda sozinho por 1 min.
+    Se havia um drone no ar, ele sai e não volta mais nessa virada (esconder a fonte **Culto Copilot · Drone**
+    faz o mesmo).
   - **Testar**: em **Ajustes › Transmissão › Testar**, **Virada em 15 s** finge a meia-noite no telão, na live e no
-    som (os fogos tocam de verdade na mesa); **Parar virada** cancela. Só a página: `?teste=15` no endereço.
+    som (os fogos tocam de verdade na mesa), com a câmera aberta e os drones numa sequência curta; **Parar virada**
+    cancela. Só a página: `?teste=15` no endereço.
 
 ---
 
