@@ -229,6 +229,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   fica em **Ajustes › Instalação › Artes das frases**.
 - Frase aprovada pode ir ao chat da live no YouTube ([seção 13](#13-youtube)) e ao app do celular.
 - A arte já é feita enquanto a frase espera na fila: ao aprovar, ela vai ao telão na hora.
+- A arte se ajusta ao tamanho da frase: frase longa ganha mais linhas e letra maior para ler de longe, o texto nunca fica
+  coberto pela foto, e o fundo escurece quando uma linha cai sobre uma parte clara da imagem.
 - **Fotos da igreja nas artes**: algumas artes (3 em cada 10) usam uma foto da igreja de fundo, só fotos da galera adorando. Na pasta das fotos da igreja (**Ajustes › Contagem e TV › Pasta das fotos**), dê a essas fotos um nome começando por **adoracao** (ex.: `adoracao-01.jpg`). Retratos e fotos de família ficam com outro nome: aparecem só nos slides da contagem e na TV da entrada.
 - **ARCA 57**: quando alguém chama para se inscrever na ARCA durante o culto ("já fez a sua inscrição na ARCA?") ou
   fala da ARCA junto com a data ("dia 18, 19 e 20 de dezembro"), o QR Code do link de inscrição vai ao telão por 40 s
