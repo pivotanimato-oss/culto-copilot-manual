@@ -332,7 +332,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
     computador ajudante, o endereço vai pela rede (porta 8074), como a contagem.
   - **Câmera aberta e drones** (live, com as **Câmeras no OBS** montadas e o sistema ligado): no 3, 2, 1 a live
     corta para a câmera aberta, que fica até 12 s depois da meia-noite. Daí o corte automático segue sozinho e as tomadas aéreas entram duas vezes, até 8 s cada, até 1 min depois. Os
-    vídeos ficam mudos e não aparecem no telão. Sem vídeos da sua igreja, sem câmera aberta ou em MANUAL, a live fica só
+    vídeos ficam mudos e não aparecem no telão. Sem câmera aberta, vale a do público, ou outra com imagem. Sem vídeos da sua igreja, sem nenhuma câmera ou em MANUAL, a live fica só
     com a contagem.
   - **Trocou à mão, vale a sua**: se você trocar a câmera ou a cena no OBS nesses minutos, nada muda sozinho por 1 min.
     Se havia um drone no ar, ele sai e não volta mais nessa virada (esconder a fonte **Culto Copilot · Drone**
