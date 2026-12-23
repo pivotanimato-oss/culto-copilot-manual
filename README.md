@@ -587,9 +587,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     dia**, meia hora depois de prontos e com meia hora entre eles, no YouTube e no teste do Instagram (que nesses
     dias vai até meia-noite, com 1 h entre um reel e outro); os outros seguem nos horários de sempre. Com
     "Cortes planejados pelo Claude", o plano é esperado só 40 min (fora da Arca, 2 h).
-  - Ajustes › **Cortes**: cada corte com o vídeo, o formato, quando vai ao ar, **Baixar**, **Copiar
-    legenda** (texto do post) e **Não postar** (tira da agenda; se já subiu, fica privado no
-    YouTube). Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
+  - Ajustes › **Cortes** › **Vão sair**: a agenda dos posts, por dia e em ordem, com a hora do YouTube e a situação em
+    cada rede. Clique num post para ver o vídeo e o texto; **Anterior** e **Próximo** passam a agenda inteira. Ali também:
+    **Copiar texto**, **Baixar vídeo** e **Não postar** (tira da agenda; se já subiu, fica privado no YouTube). Embaixo
+    ficam os **Sem data**, os que **Já saíram** e os que **Não vão ao ar**. No Instagram, o @ do pregador entra no texto
+    na hora do envio. Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
     **"Cortes do louvor"** (padrão não: o som do louvor na gravação vem direto da mesa e fica ruim; até 4, fora
     do máximo), **"Cortes do louvor esperam a mix ser aprovada"** (padrão sim),
     **"Estilo dos reels"** (tela cheia, faixa ou os dois), **"Postar os cortes no YouTube ao longo da semana"**
