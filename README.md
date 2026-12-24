@@ -251,7 +251,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 ### Galeria do telão e da live
 
 - Abaixo das frases (no celular, na aba **Arte**): **Enviar fotos ou vídeos** e a galeria com tudo o que foi enviado.
-- **Exibir** põe o arquivo no telão e na live na hora; **Parar** (ou **Parar de exibir**) tira. O vídeo toca uma vez e
+- O primeiro quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
+- **Mostrar** põe o arquivo no telão e na live na hora; **Parar** (ou **Parar de exibir**) tira. O vídeo toca uma vez e
   fica no último quadro até parar. **✕** apaga da galeria.
 - No telão o vídeo sai com som pela **Saída de som da projeção** (Início, embaixo do áudio que o sistema ouve, e no
   tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
@@ -369,7 +370,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Se o Copilot fechar no meio, os slides da live continuam com as fotos e os QR que já tinham carregado (o que nunca
   carregou fica de fora, em vez de aparecer quebrado).
 - **Testar**: Pré-live, Entrada da contagem, 5 min, Último minuto, Fim (fotos) e Parar teste.
-- **+2 / +5 / +10 min** na Operação empurram o início de hoje.
+- **+2 / +5 / +10 min** na Operação empurram o início de hoje. No celular, toque na faixa com o tempo.
+- **Iniciar a live na mão**: se a hora passou e a live continua na contagem, aparece *"A live ainda mostra a contagem.
+  O culto já começou?"* no PC e no celular. Segure o botão por 1 segundo e a câmera entra.
 - Com a live automática, depois da hora: **"Já vai começar"** até a saudação ([seção 3](#3-domingo-sozinho-tudo-liga-a-live-começa-e-termina-sem-ninguém)).
 - Depois do culto, o QR **"Ache suas fotos"** por 15 min, se houver fotos ([seção 14](#14-fotos-do-culto)).
 
@@ -810,9 +813,28 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 
 Os avisos chegam mesmo com o painel fechado.
 
-**Oferta na mão** (aba **Arte** do painel, cartão **Oferta**): o botão com o coração põe a arte da oferta no telão
-e a barra na live (OBS). Com ela no ar, o ponto ao lado de "Oferta" pisca vermelho e o botão vira o ícone de tirar
-do telão, que tira dos dois na hora. Ela **sai sozinha**, como na automática, depois de 5 min sem ninguém falar de
+**O que dá para fazer pelo celular durante o culto:**
+
+- **Contagem**: a faixa em cima mostra quanto falta. Toque nela para **+2**, **+5**, **+10** ou voltar ao horário.
+- **Esconder a letra** (ou o versículo): fica só o fundo no telão. O botão vira **Mostrar a letra**, que traz de volta.
+  O mesmo botão está no PC, em Louvor e em Bíblia.
+- **Vídeo no telão**: com um vídeo tocando, aparecem o tempo e os botões de voltar 10 s, pausar, avançar 10 s e parar
+  (o de parar é de segurar).
+- **Buscar frases agora** (aba **Arte**): procura frases na pregação sem esperar.
+- **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
+  fotos e dos stories. O código que controla o culto só aparece no PC.
+- **Lupa** (buscar outra música): fica ao lado de **Próximo**. Escreva o título ou **um trecho da letra**; erro de
+  escrita não atrapalha. Se a música não estiver aí, o programa **pesquisa na internet** sozinho (rodinha
+  “Pesquisando essa música…”); para ver mais opções, arraste a lista até o fim. Pode fechar a busca: quando achar, a
+  lupa ganha um **!**. As que têm a **setinha de baixar** no canto ainda não estão aí: toque para baixar, e ela fica
+  guardada. No PC a lupa faz o mesmo.
+
+**Aparelhos conectados**: na janela do QR Code, no PC, a lista mostra cada aparelho e a última coisa que ele fez.
+**Desconectar** tira o aparelho na hora; ele só volta lendo o QR Code de novo.
+
+**Oferta na mão** (na galeria da aba **Arte**, no celular e no PC): o primeiro quadro é a arte da oferta, e o botão
+**Oferta** a põe no telão e a barra na live (OBS). No ar, o quadro fica com a borda vermelha e o botão vira **Tirar
+oferta**, que tira dos dois na hora. Ela **sai sozinha**, como na automática, depois de 5 min sem ninguém falar de
 oferta. Tirada no botão, a fala não põe de volta por 10 min.
 
 ### PA automático (mesa Soundcraft Ui24R)
@@ -838,9 +860,11 @@ Ajustes › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0
 1. No painel do celular, toque no **microfone** (ao lado da bolinha) e permita o microfone. Ele fica **verde**:
    o celular já está mandando o áudio ao computador, pronto para a troca. Fica ligado até tocar de novo e volta
    sozinho ao reabrir o painel.
-2. Se o som da mesa der problema: no programa, **Início › entrada de áudio › Celular (microfone remoto)** (grupo
-   "Reserva"). A troca é na hora, sem parar o culto. No celular o microfone fica **vermelho** = é a entrada do culto.
-3. Som da mesa de volta: escolha a entrada de antes no mesmo seletor.
+2. Se o som da mesa der problema: no próprio celular, **segure para usar este celular como som** (ou, no programa,
+   **Início › entrada de áudio › Celular (microfone remoto)**). A troca é na hora, sem parar o culto. No celular o
+   microfone fica **vermelho** = é a entrada do culto.
+3. Som da mesa de volta: **Voltar para a mesa de som**, no celular, ou a entrada de antes no programa. O próximo culto
+   sempre começa na mesa.
 
 Cuidados: deixe a **tela do celular acesa com o painel na frente** (o celular corta o microfone de apps em
 segundo plano); carregador ligado; perto de quem fala ou da caixa de som. Abra pelo QR (endereço seguro): pelo
@@ -881,11 +905,34 @@ Botão **Relatar** (barra lateral ou **Ajustes › Geral › Problema ou ideia**
 
 ## 18. Quando algo dá errado
 
+### Autoconserto
+
+Durante o culto o programa tenta consertar sozinho o que parou. O que ele está fazendo aparece no PC, em cima da
+**Operação**; no celular não aparece nada. Se não der certo, ele para de tentar e avisa ali mesmo o que conferir.
+
+| O que parou | O que ele faz |
+|---|---|
+| Câmera sem imagem por 10 s | Desliga e liga a fonte no OBS, até 3 vezes; depois tenta a cada 2 min. |
+| Som mudo por 1 min (no louvor ou na palavra) | Abre a entrada de novo, depois a última que funcionou; depois tenta a cada 5 min. Nunca passa para o celular sozinho. |
+| Fala há 90 s e nada escrito | Religa a transcrição, depois troca de serviço; depois tenta a cada 5 min. |
+| Holyrics fechou | Abre de novo, até 2 vezes. |
+| OBS fechou antes da live | Abre de novo, até 2 vezes. |
+| O sistema parou sozinho | Liga de novo no mesmo culto, até 2 vezes em 10 min. |
+| Internet caiu | Só avisa. |
+
+Três consertos interrompem alguma coisa, então avisam **30 segundos antes**, com um botão para não fazer:
+
+| O que parou | O que ele faz | Botão |
+|---|---|---|
+| Holyrics aberto, mas travado há 1 min | Fecha pelo X (nunca à força) e abre de novo, 1 vez por culto. | **Esperar** |
+| A live caiu | Espera 20 s e religa na câmera, até 2 vezes. Live parada de propósito não volta. | **Deixar parada** |
+| O sistema não responde há 1 min | Reinicia e continua o mesmo culto, 1 vez por culto. | **Esperar** |
+
 | Situação | O que fazer |
 |---|---|
 | Sugestão errada | **Recusar**. Se insistir, ponha o módulo em **Desligado** ou use **PARAR AUTOMAÇÃO**. |
 | Transcrição "lenta" ou "manual" | As sugestões atrasam ou param; siga pelo Holyrics. Volta sozinho. |
-| Holyrics fechou ou travou | Reabra o Holyrics; o Copilot reconecta. |
+| Holyrics fechou ou travou | O programa tenta reabrir sozinho. Se avisar que não deu, reabra na mão; o Copilot reconecta. |
 | A letra não aparece no OBS | **Ajustes › Transmissão › Letra no OBS** com o OBS aberto (o programa liga o websocket; se pedir, feche e abra o OBS). |
 | A live não começou sozinha | Veja o aviso no celular: sem sinal de câmera, OBS fechado ou o programa não estava aberto às 8h. Comece pelo OBS normalmente. |
 | A câmera não entrou na saudação | Troque a cena no OBS à mão; o programa não desfaz. |
@@ -893,7 +940,7 @@ Botão **Relatar** (barra lateral ou **Ajustes › Geral › Problema ou ideia**
 | A versão nova não chegou neste computador | A versão pode estar em teste em outro computador antes de ser liberada. De sábado à noite até o fim do culto de domingo nada novo é liberado. |
 | TV da entrada com barras coloridas | Câmera sem sinal fica fora da TV (ficam as fotos). Se aparecer, confira a versão em Ajustes › Atualizações. |
 | Painel não abre no tablet | Mesmo Wi-Fi e sistema ligado. |
-| Som da mesa parou | Microfone no celular ligado (verde) e, no programa, entrada **Celular (microfone remoto)** ([seção 15](#15-celular-e-tablet)). |
+| Som da mesa parou | Microfone no celular ligado (verde) e segure **para usar este celular como som** ([seção 15](#15-celular-e-tablet)). |
 | O programa não abre | Menu Iniciar › Culto Copilot › **Reparar instalação**. |
 | O notebook desligou | Religue, abra o programa e **Ligar o sistema**. |
 | Qualquer dúvida no meio do culto | **PARAR AUTOMAÇÃO** e siga pelo Holyrics. O culto não depende do Copilot. |
