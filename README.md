@@ -719,7 +719,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     com 3 testes medidos e o gancho perdendo em 2 de cada 3, os outros cortes da palavra passam a **começar direto**
     sozinhos (o par A/B continua, para medir). **Resumo da semana:** segunda-feira depois das 10 h chega no celular
     o melhor e o pior reel medido na semana, quantos pulam nos 3 primeiros segundos (contra a semana anterior) e o
-    resultado do A/B. **Com o programa fechado** a fila continua: o Windows roda a tarefa **"Culto Copilot -
+    resultado do A/B. **O que os reels ensinam:** o programa guarda a primeira frase de cada corte e mostra ao gerador as
+    que mais seguraram e as que mais perderam gente nos 3 primeiros segundos; cena do dia a dia segura mais que frase
+    abstrata. **Com o programa fechado** a fila continua: o Windows roda a tarefa **"Culto Copilot -
     cortes"** a cada 15 min (sobe os reels, pede as métricas, manda os avisos); ela é criada ao abrir o programa e
     apagada se os cortes forem desligados. O programa também não fecha sozinho no meio de um corte. Os cortes em **faixa** vão **deitados** para o Instagram (só a faixa, sem o preto em
     cima e embaixo; a legenda fica ao lado da pessoa); no Shorts continuam em pé. **3 e 7 dias**
