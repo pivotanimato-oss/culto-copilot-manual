@@ -876,7 +876,7 @@ Os avisos chegam mesmo com o painel fechado.
 - **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
   fotos e dos stories. O código que controla o culto só aparece no PC.
 - **Lupa** (buscar outra música): fica ao lado de **Próximo**. Escreva o título ou **um trecho da letra**; erro de
-  escrita não atrapalha. Se a música não estiver aí, o programa **pesquisa na internet** sozinho (rodinha
+  escrita não atrapalha, e também dá para descrever a música. Se a música não estiver aí, o programa **pesquisa na internet** sozinho (rodinha
   “Pesquisando essa música…”); para ver mais opções, arraste a lista até o fim. Pode fechar a busca: quando achar, a
   lupa ganha um **!**. As que têm a **setinha de baixar** no canto ainda não estão aí: toque para baixar, e ela fica
   guardada. No PC a lupa faz o mesmo.
