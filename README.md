@@ -591,10 +591,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - Ajustes › **Cortes** › **Vão sair**: a agenda dos posts, por dia e em ordem, com a hora do YouTube e a situação em
     cada rede. Clique num post para ver o vídeo e o texto; **Anterior** e **Próximo** passam a agenda inteira. Ali também:
     **Copiar texto**, **Baixar vídeo** e **Não postar** (tira da agenda; se já subiu, fica privado no YouTube). Embaixo
-    ficam os **Sem data**, os que **Já saíram** e os que **Não vão ao ar**. No Instagram, o @ do pregador entra no texto
+    ficam os que estão **Sem data**, os que **Já saíram** e os que **Não vão ao ar**. No Instagram, o @ do pregador entra no texto
     na hora do envio. Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
-    **"Cortes do louvor"** (padrão não: o som do louvor na gravação vem direto da mesa e fica ruim; até 4, fora
-    do máximo), **"Cortes do louvor esperam a mix ser aprovada"** (padrão sim),
+    **"Cortes do louvor"** (padrão não; até 6 momentos, 2 por música, fora do máximo;
+    só vão ao ar os que você aprovar),
     **"Estilo dos reels"** (tela cheia, faixa ou os dois), **"Postar os cortes no YouTube ao longo da semana"**
     (padrão sim), **"Horários das postagens"**, **"Também cortes horizontais no YouTube"** (padrão não),
     **"Cortes da palavra planejados pelo Claude"** (padrão não), **"Música de fundo em parte dos cortes da
@@ -633,8 +633,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     meio do palco). Plano aberto sem ninguém confiável (a câmera de trás, só a
     plateia): a imagem inteira numa faixa, sem zoom. Se ninguém aparece por 1,2 s ou mais, entra B-roll por cima
     desse trecho, só quando se fala ali de algo com imagem clara (mar, céu, semente...).
-  - **Mix do louvor:** o corte do louvor fica pronto mas mostra **"esperando você aprovar a mix"** e não vai ao
-    YouTube nem ao Instagram. Ouça na lista e clique **Aprovar mix** para ele entrar na fila. Para mudar o som
+  - **Louvor, você escolhe:** o programa não sabe dizer se um momento cantado foi bom. Ele sugere até 6, e nenhum vai
+    ao YouTube nem ao Instagram sem o seu sim. Em Ajustes › **Cortes** › **Louvor: escolha os bons**, abra o vídeo e
+    toque em **Aprovar** (entra no próximo horário livre) ou **Não é bom**; o seguinte já abre. Para mudar o som
     antes (mais voz, menos banda, menos grave, mais brilho, a mix nova do REAPER...), peça ao Claude no PC: a voz
     e a banda de cada corte ficam guardadas em `data/reels/AAAA-MM-DD/_mix/` e só o som do corte é refeito
     (`python -m culto_copilot.mix_louvor remixar ...`; `gerar AAAA-MM-DD` faz os cortes do louvor de um culto
