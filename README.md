@@ -588,6 +588,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     hora em que foi cantada. De perto, o louvor segue uma pessoa só até a
     câmera trocar; no plano aberto, fica parado no palco. O enquadramento do louvor nunca pega o canto de baixo à esquerda, onde fica a letra da
     própria live.
+  - **Louvor quadrado:** com o estilo dos reels em "os dois", o louvor sai em 1080x1080: o som da música corrido, só
+    **planos de perto** daquele momento do culto (oração, abraço, cabeça baixa) e **uma frase fixa** no meio, sem animação.
+    Onde a câmera estava no plano aberto, entra um plano de perto de outro minuto da mesma ministração. A frase é escrita
+    pela IA (ou vem de uma lista) e não precisa ser da letra. Se não houver planos de perto que cheguem, o corte
+    sai na faixa, com a letra. Como todo louvor, só vai ao ar com o seu sim.
   - **Horizontais** (só com **"Também cortes horizontais no YouTube"** = sim no Pré-culto; padrão não): trechos de 1
     a 5 min da palavra e as músicas inteiras (até 5 min), com thumbnail no modelo da live.
   - **Semana**: os cortes sobem **agendados** e o YouTube publica sozinho, um em cada horário a partir do dia seguinte (campo
