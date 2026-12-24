@@ -331,6 +331,10 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   - **Live**: **Pôr no OBS** cria a fonte **Culto Copilot · Virada** (lower third transparente). 5 min antes ela entra
     embaixo com a contagem; à meia-noite vira "Feliz <ano>", os fogos saem dela por 15 s e ela sai. Com o OBS no
     computador ajudante, o endereço vai pela rede (porta 8074), como a contagem.
+  - **Na live nada se cobre**: com a contagem no ar, a letra e a oferta sobem para cima dela e o versículo fica na
+    parte alta do painel. Os fogos da contagem não passam por cima das barras pretas.
+  - **A live não acaba no abraço**: das 21h de 31/12 até 00:15 a despedida ("Deus abençoe...") não encerra a live
+    sozinha. Depois da meia-noite, encerre a live à mão.
   - **Câmera aberta e drones** (live, com as **Câmeras no OBS** montadas e o sistema ligado): no 3, 2, 1 a live
     corta para a câmera aberta, que fica até 12 s depois da meia-noite. Daí o corte automático segue sozinho e as tomadas aéreas entram duas vezes, até 8 s cada, até 1 min depois. Os
     vídeos ficam mudos e não aparecem no telão. Sem câmera aberta, vale a do público, ou outra com imagem. Sem vídeos da sua igreja, sem nenhuma câmera ou em MANUAL, a live fica só
