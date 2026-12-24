@@ -323,6 +323,46 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   **Direto no OBS**: Ferramentas › Scripts › **+** › `tools\obs\som_atrasado.lua` (na pasta do programa). Escolha a
   fonte do som (ou "Todas"), arraste o atraso em ms; atalhos **+10 / −10 ms** em Configurações › Atalhos para acertar
   com a live rodando. Com o script ligado, o valor dele vale (o ajuste do programa não mexe mais nessa fonte).
+- **Painéis do Copilot dentro do OBS** (só mostram, não mudam nada). **Entram sozinhos**: depois da atualização, com o
+  **OBS fechado** e o Copilot aberto, o programa cadastra os painéis. Na próxima vez que o OBS abrir, o painel
+  **Copilot** aparece encaixado à direita, já numa largura boa.
+
+  | Painel | O que mostra | Como aparece |
+  |---|---|---|
+  | Copilot | Tudo junto | Encaixado à direita |
+  | Copilot · Câmeras | Todas as câmeras ao mesmo tempo | Escondido, no menu **Painéis** |
+  | Copilot · Versículo e frase | Só o que ainda vai entrar | Escondido, no menu **Painéis** |
+  | Copilot · Saúde | Avisos e falhas do sistema | Escondido, no menu **Painéis** |
+
+  - **Mudou de lugar, de tamanho ou fechou?** Fica do seu jeito: o programa só coloca uma vez. Para trazer de volta:
+    menu **Painéis**, ou **Ajustes › Transmissão › Painéis dentro do OBS › Colocar de novo** (feche e abra o OBS).
+  - **Se o OBS já estava aberto** na atualização, nada muda na hora: feche o OBS, espere uns segundos e abra.
+  - Os painéis de outros programas ficam como estavam. Antes de mexer, o programa guarda cópia em `data\obs_backup`.
+  - **Versículo e frase** só ocupam espaço quando há algo na fila. O momento do culto e a música ficam no programa.
+  - **Bolinha de cada câmera** (atraso e sinal, medidos na imagem que chega ao OBS):
+    **verde**: chegando bem; **amarela**: *Travando* ou *Atrasada*; **vermelha**: *Sem sinal da rede*, *Sem imagem*,
+    *Imagem parada* ou *Imagem preta*; **cinza**: ainda medindo, ou o painel está lento e não dá para saber.
+    O atraso em segundos só dá para medir na câmera sem fio (SRT/RTMP); na câmera por cabo a bolinha vê se a
+    imagem chega, para ou apaga. Ela não mede a internet que sai para o YouTube.
+  - **Moldura vermelha**: a câmera **no ar**. Tracejada (**No corte**): a live está em outra cena (contagem, vinheta).
+  - **Fluidez**: a câmera no ar vai a 30 quadros por segundo e as outras a 15; painel muito largo mostra menos. Se o
+    OBS começar a perder quadros, o painel alivia sozinho (primeiro as câmeras fora do ar) e volta depois.
+  - **OBS no computador ajudante**: igual, pelo ajudante. Os dois computadores precisam da versão nova.
+  - Copilot fechado ou reiniciando: o painel avisa e volta sozinho. Os painéis funcionam com o **sistema ligado**.
+  - **Câmera preta ou "Sem imagem" fora do ar**: nas propriedades dela no OBS, desmarque "Desativar quando não estiver
+    visível" (ou, na câmera sem fio, "Fechar arquivo quando inativo").
+  - **À mão**, num OBS que o programa não alcança: **Painéis › Painéis personalizáveis com URL…** e o endereço do
+    arquivo `tools\obs\painel.html` da pasta do programa, com `#tudo`, `#multicam`, `#versiculo` ou `#saude` no fim
+    e, em outro computador, `?pc=IP-DO-COPILOT` antes do `#`. Ele pede o código do painel (`data\painel_chave.txt`).
+- **Nomes e cores das fontes no OBS**: uma vez, com o sistema desligado e **sem live nem gravação**, o programa
+  encurta os nomes das fontes e cenas que ele mesmo criou (*Culto Copilot · Letra* vira *Copilot · Letra*) e pinta
+  as linhas: **laranja** câmeras, **amarelo** letra e avisos, **verde** exibição. As suas fontes não mudam de nome. As
+  cores aparecem ao trocar de cena ou reabrir o OBS. Mudou um nome ou uma cor depois? Fica o seu.
+  - **Câmeras com o nome certo**: quando a imagem prova qual é a **aberta**, a **fechada**, a do **público** ou a
+    **móvel**, a fonte passa a se chamar *Câmera Aberta*, *Câmera Fechada*... Na dúvida, o nome fica como está, e isso
+    é comum: ele precisa ver bastante culto. O papel usado nos cortes acompanha a imagem mesmo com o nome trocado.
+  - **Desfazer**: **Ajustes › Transmissão › Nomes e cores no OBS › Desfazer**. Voltam os nomes e as cores de antes, e o
+    programa não muda mais sozinho. A coleção de cenas de antes também fica guardada em `data\obs_backup`.
 - **LUT**: o LUT aplicado na câmera no OBS (filtro "Aplicar LUT") vai também no B-roll dos cortes, sozinho.
 - **Testar o OBS**: botões mostram cada coisa por 10 s e voltam ao que estava.
 - Datas especiais mudam o visual sozinhas: **ARCA 57** (18 a 20/12/2026), **Natal** (25/12) e **virada** (31/12).
@@ -632,7 +672,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça);
     **dividido** (como o @deniolarajr: legenda branca pequena no meio da tela, 1 a 3 palavras como foram ditas;
     o B-roll entra na metade de cima e o pregador desce para a de baixo, em preto e branco com brilho; num trecho o
-    vídeo vira um cartão de cantos redondos no preto); **monocromo** (como o @nohnohman: preto e branco de
+    vídeo vira um cartão de cantos redondos, com a câmera seguindo o rosto para a borda não cortar a cabeça; em metade desses cortes o pregador sobe um pouco e **a cabeça
+    dele passa por cima do B-roll**, recortada do fundo, com a legenda no peito); **monocromo** (como o @nohnohman: preto e branco de
     contraste alto, legenda em CAIXA ALTA no meio, as palavras entrando uma a uma, empilhadas, a forte maior);
     **colunas** (como o @gustavocpaiva: cor natural, as palavras entram uma a uma alternando nas duas laterais,
     em volta do pregador).
