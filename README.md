@@ -372,11 +372,11 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   para a mesma meia-noite, pelo relógio do computador principal, então telão, live e som batem juntos:
   - **Telão**: às 23:59:30 aparece sozinha a contagem de 30 s no visual da virada e, à meia-noite, fogos com "Feliz
     ano novo" por 1 min. Precisa da segunda tela; depois é só seguir com a próxima letra ou versículo.
-  - **Som**: às 00:00:00 em ponto, fogos de artifício (26 s), baixinho ao fundo, pela mesma saída da **Exibição** (**Som sai por**, a
+  - **Som**: às 00:00:00 em ponto, fogos de artifício de verdade (gravados, 72 s), baixinho ao fundo, pela mesma saída da **Exibição** (**Som sai por**, a
     placa que vai para a mesa; em "Holyrics", pela saída padrão do Windows deste computador). Funciona com o
     programa aberto, mesmo sem o culto iniciado.
   - **Live**: **Pôr no OBS** cria a fonte **Culto Copilot · Virada** (lower third transparente). 5 min antes ela entra
-    embaixo com a contagem; à meia-noite vira "Feliz <ano>", os fogos saem dela por 15 s e ela sai. Com o OBS no
+    embaixo com a contagem; à meia-noite vira "Feliz <ano>", fica 1 min no ar e sai. Os fogos sobem de trás dela e abrem para os lados, no máximo até o meio da tela, até ela sair. Com o OBS no
     computador ajudante, o endereço vai pela rede (porta 8074), como a contagem.
   - **Na live nada se cobre**: com a contagem no ar, a letra e a oferta sobem para cima dela e o versículo fica na
     parte alta do painel. Os fogos da contagem não passam por cima das barras pretas.
@@ -402,6 +402,11 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   - Com um decreto no telão, letra, versículo, frase, arte da oferta e QR não entram sozinhos por cima. Quem opera manda:
     pôs outra coisa, o automático volta ao normal até o decreto seguinte. Em **MANUAL** nenhum decreto entra sozinho.
   - Na tela do culto, embaixo do telão, aparecem **Anterior** e **Próximo** para pôr o slide na mão; o automático segue dali.
+  - **Tema do ano**: mais um slide na mesma pasta, `tema.jpg`, e o nome numa linha do `textos.txt` (`tema: Profundidade`).
+    Entra uma vez, no anúncio ("tem por tema o ano da Profundidade"). O nome dito solto, ou antes de falarem em "tema",
+    não abre o slide, para não estragar a surpresa. Sem o nome no `textos.txt`, ele só entra pelo botão **Tema do ano**,
+    ao lado de **Anterior** e **Próximo**, que serve também para mostrar de novo.
+  - Se a noite atrasar, tudo isto volta a valer das 0h03 às 3h, do decreto em que parou.
   - **Testar decretos** liga por 30 min, com o sistema ligado, em qualquer dia: diga "primeiro decreto" no microfone.
 
 ---
@@ -875,7 +880,8 @@ Os avisos chegam mesmo com o painel fechado.
 - **Buscar frases agora** (aba **Arte**): procura frases na pregação sem esperar.
 - **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
   fotos e dos stories. O código que controla o culto só aparece no PC.
-- **Lupa** (buscar outra música): fica ao lado de **Próximo**. Escreva o título ou **um trecho da letra**; erro de
+- **Lupa** (buscar outra música): fica ao lado de **Próximo**, mesmo sem nenhuma letra no telão
+  (sem nada no telão, **Anterior** e **Próximo** somem). Escreva o título ou **um trecho da letra**; erro de
   escrita não atrapalha, e também dá para descrever a música. Se a música não estiver aí, o programa **pesquisa na internet** sozinho (rodinha
   “Pesquisando essa música…”); para ver mais opções, arraste a lista até o fim. Pode fechar a busca: quando achar, a
   lupa ganha um **!**. As que têm a **setinha de baixar** no canto ainda não estão aí: toque para baixar, e ela fica
