@@ -210,9 +210,13 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 ## 6. Leitura bíblica
 
-- O pregador **cita** ("abram em João 3.16"): aparece em **Bíblia**; quando ele **começa a ler**, o versículo vai ao
-  telão (Automático) ou fica pronto para **Aceitar** (Sugerir). Conforme ele lê, vêm os seguintes.
-- Menção solta ("como diz Romanos 8.28…") só vai para a lista: clique em **Exibir** se quiser mostrar.
+- O pregador fala **livro, capítulo e versículo** ("João 3.16"): no **Automático** o versículo vai ao telão na hora, cerca
+  de 1 segundo depois, mesmo sem "abram em" e antes de começar a leitura. Em **Sugerir** aparece em **Bíblia** e fica
+  pronto para **Aceitar** quando ele começa a ler. Conforme ele lê, vêm os seguintes.
+- Quem ouve é uma segunda escuta, só para os versículos, em paralelo à transcrição. Precisa da placa de vídeo no
+  principal; sem ela, o versículo vem pela transcrição normal, uns 2 a 3 segundos depois.
+- Só o capítulo ("abram no Salmo 23"): espera o versículo ou uma pausa e abre no 1. Com a letra de uma música no telão,
+  citar um versículo cantando não a cobre.
 - O Copilot percebe a **versão** que o pregador lê e acha os versículos dela. A versão do telão: **Ajustes ›
   Bíblia**.
 - Com uma passagem no telão, o pregador anda nela sem repetir livro e capítulo: *"próximo versículo"*, *"volta um
