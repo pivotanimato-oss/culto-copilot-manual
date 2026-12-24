@@ -229,7 +229,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   fica em **Ajustes › Instalação › Artes das frases**.
 - Frase aprovada pode ir ao chat da live no YouTube ([seção 13](#13-youtube)) e ao app do celular.
 - O estilo muda de uma frase para outra. Um deles tem duas mãos quase se tocando, com a palavra principal da frase
-  enorme. Se a frase fala de oração, a cena é a de duas mãos orando.
+  enorme. A cena acompanha o assunto: oração, a Palavra, o pão e o caminho têm
+  cada um a sua.
 - A arte já é feita enquanto a frase espera na fila: ao aprovar, ela vai ao telão na hora.
 - A arte se ajusta ao tamanho da frase: frase longa ganha mais linhas e letra maior para ler de longe, o texto nunca fica
   coberto pela foto, e o fundo escurece quando uma linha cai sobre uma parte clara da imagem.
