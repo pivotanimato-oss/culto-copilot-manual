@@ -392,6 +392,17 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   - **Testar**: em **Ajustes › Transmissão › Testar**, **Virada em 15 s** finge a meia-noite no telão, na live e no
     som (os fogos tocam de verdade na mesa), com a câmera aberta e os drones numa sequência curta; **Parar virada**
     cancela. Só a página: `?teste=15` no endereço.
+- **Decretos da virada** (31/12, das 18h até a contagem da meia-noite): cada decreto tem o seu slide, e ele entra no
+  telão sozinho quando é anunciado ("vamos ao quarto decreto") ou quando o título dele é dito ("decreto que você terá...").
+  - Os slides ficam numa pasta (**Ajustes › Transmissão › Testar › Abrir pasta dos slides**): uma imagem por decreto com o
+    número no nome (`01.jpg` a `12.jpg`, 1920×1080) e `textos.txt` com o título de cada um, um por linha. Trocou uma
+    imagem, vale na hora, mesmo com o sistema ligado. Uma pasta `data/decretos` neste computador vale por cima da da igreja.
+  - Se a primeira linha do `textos.txt` for `# exemplo`, os slides são de exemplo e só aparecem no teste, nunca no culto.
+  - Só anda para a frente. "São 12 decretos" ou "receba esse decreto" não trocam nada, e pular um número pede ouvir duas vezes.
+  - Com um decreto no telão, letra, versículo, frase, arte da oferta e QR não entram sozinhos por cima. Quem opera manda:
+    pôs outra coisa, o automático volta ao normal até o decreto seguinte. Em **MANUAL** nenhum decreto entra sozinho.
+  - Na tela do culto, embaixo do telão, aparecem **Anterior** e **Próximo** para pôr o slide na mão; o automático segue dali.
+  - **Testar decretos** liga por 30 min, com o sistema ligado, em qualquer dia: diga "primeiro decreto" no microfone.
 
 ---
 
