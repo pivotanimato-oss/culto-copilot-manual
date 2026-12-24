@@ -238,6 +238,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - A arte já é feita enquanto a frase espera na fila: ao aprovar, ela vai ao telão na hora.
 - A arte se ajusta ao tamanho da frase: frase longa ganha mais linhas e letra maior para ler de longe, o texto nunca fica
   coberto pela foto, e o fundo escurece quando uma linha cai sobre uma parte clara da imagem.
+- A arte pronta recebe um acabamento de câmera (filme, digital antiga ou papel impresso) sobre a letra e o fundo juntos.
+  A prévia que se monta no painel aparece sem ele; a imagem final, a do telão e das redes, sai com ele.
 - **Fotos da igreja nas artes**: algumas artes (3 em cada 10) usam uma foto da igreja de fundo, só fotos da galera adorando. Na pasta das fotos da igreja (**Ajustes › Contagem e TV › Pasta das fotos**), dê a essas fotos um nome começando por **adoracao** (ex.: `adoracao-01.jpg`). Retratos e fotos de família ficam com outro nome: aparecem só nos slides da contagem e na TV da entrada.
 - **ARCA 57**: quando alguém chama para se inscrever na ARCA durante o culto ("já fez a sua inscrição na ARCA?") ou
   fala da ARCA junto com a data ("dia 18, 19 e 20 de dezembro"), o QR Code do link de inscrição vai ao telão por 40 s
@@ -662,6 +664,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Efeitos dos cortes:** com poucos efeitos na pasta, eles somam com os do programa, por tipo.
     Só entram os impacts com bastante grave e os risers de ruído (prato, uplifter): efeito com nota musical
     brigava com o tom da música de fundo. O riser ficou 3 dB mais baixo.
+    Todo whoosh da pasta passa por um filtro que tira o agudo.
   - **Edição (30/11):** cada take parado ganha um zoom leve (entrando ou saindo) e a última frase do vídeo um zoom in
     de ênfase; toda transição (troca de take e de B-roll) tem um whoosh grave, com sub e sem agudo (os whooshes são
     escolhidos pelo grave e passam por um filtro); o B-roll vem sempre em par (dois vídeos seguidos da mesma busca,
