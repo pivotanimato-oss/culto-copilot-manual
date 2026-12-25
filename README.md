@@ -14,6 +14,39 @@ Copilot parar.
 > trabalha com o Holyrics e o OBS). Responda só pelo que está aqui; se não estiver no manual, diga que não encontrou
 > e peça para a pessoa usar o botão **Relatar** do programa.
 
+## Comece por aqui: dúvidas rápidas
+
+**As palavras deste manual**
+
+| Palavra | O que é |
+|---|---|
+| **Telão** | A tela que a igreja vê no salão. |
+| **Live** | A transmissão que as pessoas veem no YouTube. |
+| **Holyrics** | O programa que mostra letras e versículos no telão. |
+| **OBS** | O programa que monta e envia a live. |
+| **Operação** | A primeira aba do Copilot, a que se usa durante o culto. |
+| **Automático / Sugerir** | Automático: o Copilot troca sozinho. Sugerir: ele propõe e você aceita. |
+| **Lower third** | A faixa com texto na parte de baixo da live. |
+| **B-roll** | Um vídeo de apoio que cobre a fala num corte. |
+| **Token ou chave** | Um código que liga o Copilot a outro programa. É como uma senha: não mostre a ninguém. |
+
+**O que eu faço quando…**
+
+| Situação | Faça isto |
+|---|---|
+| Vou começar o culto | Abra o Holyrics, abra o Copilot e clique em **▶ Ligar o sistema** ([seção 2](#2-domingo-passo-a-passo)). |
+| O culto vai atrasar | **Operação › Contagem › +2, +5 ou +10 min**, ou toque na contagem no celular. |
+| Entrou a letra errada | Ponha a certa no Holyrics ou toque duas vezes no bloco certo, na Operação. O Copilot segue dali. |
+| Quero tirar a letra ou o versículo do telão | **Esconder a letra**, no PC ou no celular. **Mostrar a letra** traz de volta. |
+| Quero que ele pare de mexer | No painel, **PARAR AUTOMAÇÃO** (tecla Esc). Siga pelo Holyrics. **RETOMAR AUTOMAÇÃO** liga de novo. |
+| A música não está na lista | Toque na **lupa** e escreva o título ou um trecho da letra. |
+| A live ficou presa na contagem | Segure por 1 segundo o botão do aviso, no PC ou no celular, e a câmera entra. |
+| Quero encerrar a live agora | Pare a transmissão no OBS. O Copilot não liga de novo uma live parada de propósito. |
+| Apareceu um aviso de 30 segundos | Ele vai consertar algo sozinho. Se não quiser, aperte o botão do aviso ([seção 18](#18-quando-algo-dá-errado)). |
+| Quero usar pelo celular | Ícone de celular na Operação, leia o QR no mesmo Wi-Fi ([seção 15](#15-celular-e-tablet)). |
+| O culto acabou | **Desligar**. Pode levar um pouco: ele fecha a gravação antes. |
+| Algo deu errado e não sei o quê | [Seção 18](#18-quando-algo-dá-errado). Se não resolver, **Relatar**. |
+
 ## Índice
 
 1. [Primeira vez](#1-primeira-vez)
@@ -180,10 +213,24 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 | Aba | Para que serve |
 |---|---|
 | **Operação** | Ligar/desligar o sistema, entrada de áudio, contagem +2/+5/+10, preparo do culto e, com o sistema ligado, o painel do operador: **Louvor**, **Bíblia** e **Frases** num painel só (música e slide, livro e versículo, aprovar frases), a legenda da fala e o que está no telão. |
-| **Fluxo** | O sistema por dentro, num menu com ícones: fluxo ao vivo, transcrição completa, computador (placa de vídeo, memória, energia), gravações e registro. |
-| **Escriba** | Anotações da pregação no jeito dos escribas da igreja (fidelidade, profética, principal, avisos), com quem ministra e o tema. |
-| **Ajustes** | Holyrics, Online, Bíblia, Automático, Músicas, OBS (contagem, TV, testes, câmeras, halation e bloom), YouTube, Fotos, tour, **Manual online**, **Relatar**, pastas e **Reparar instalação**. |
+| **Fluxo** | O sistema por dentro, num menu com ícones: fluxo ao vivo, transcrição completa, computador (placa de vídeo, memória, energia), gravações e registro. Para operar o culto não precisa abrir. |
+| **Escriba** | Anotações da pregação no jeito dos escribas da igreja ([veja abaixo](#escriba-as-anotações-da-pregação)). |
+| **Ajustes** | Um menu à esquerda: **Geral** (ajuda, tour, **Manual online**), **Computadores**, **Holyrics** (e Bíblia), **Automático**, **Transmissão** (OBS, câmeras, YouTube, Instagram, testes), **Contagem e TV** (horários, slides, TV e as opções dos cortes), **Cortes**, **Fotos**, **Músicas**, **Transcrição**, **Atualizações** e **Instalação** (pastas e **Reparar instalação**). |
 | **Relatar** | Contar um problema ou pedir uma melhoria ([seção 17](#17-relatar-um-problema-ou-pedir-uma-melhoria)). |
+
+### Escriba: as anotações da pregação
+
+- **Durante o culto** ele só guarda a transcrição. Assim a IA grátis fica livre para as letras, os versículos e as frases.
+- **Quando o culto acaba**, ele escreve sozinho as anotações: o que foi ensinado em frases curtas, as frases marcantes
+  entre aspas, os textos bíblicos e os decretos. Separa a ministração do louvor, a palavra da oferta e a pregação, com
+  quem ministra e o tema. Leva perto de meia hora: **deixe o programa aberto**. Se o computador for desligado antes, ele
+  continua na próxima vez que o programa ficar aberto por meia hora, sem culto (até 7 dias depois).
+- **Ministração do louvor** é quando a pessoa para, ensina algo à igreja e então decreta ou profetiza. Letra de música,
+  animação, oração e recado para o som não viram anotação.
+- Precisa da IA pela internet ([seção 16](#16-transcrição-e-ia-pela-internet)).
+- **Copiar** leva as anotações sem a transcrição. **Abrir pasta** mostra os arquivos de cada culto.
+- **Confira antes de publicar**: ele escreve a partir do que o programa ouviu, e uma palavra pode ter sido ouvida errado.
+  A transcrição fica no fim do arquivo para comparar.
 
 ---
 
@@ -218,7 +265,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Só o capítulo ("abram no Salmo 23"): espera o versículo ou uma pausa e abre no 1. Com a letra de uma música no telão,
   citar um versículo cantando não a cobre.
 - O Copilot percebe a **versão** que o pregador lê e acha os versículos dela. A versão do telão: **Ajustes ›
-  Bíblia**.
+  Holyrics › Versão no telão**.
 - Com uma passagem no telão, o pregador anda nela sem repetir livro e capítulo: *"próximo versículo"*, *"volta um
   versículo"*, *"versículo 12"*, *"versículos 5 a 7"*, *"próximo capítulo"*. Vale por 10 min.
 
@@ -254,7 +301,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - O primeiro quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
 - **Mostrar** põe o arquivo no telão e na live na hora; **Parar** (ou **Parar de exibir**) tira. O vídeo toca uma vez e
   fica no último quadro até parar. **✕** apaga da galeria.
-- No telão o vídeo sai com som pela **Saída de som da projeção** (Início, embaixo do áudio que o sistema ouve, e no
+- No telão o vídeo sai com som pela **Saída de som da projeção** (Operação, embaixo do áudio que o sistema ouve, e no
   tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
 - O telão precisa da página do fundo aberta na segunda tela (abre sozinha com o culto).
 
@@ -294,7 +341,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   médio de até meio segundo e nenhuma troca errada; versículos com 95% certos e nenhum errado no telão.
 - **Ligar mesmo assim**: na Operação (ou no painel), toque em **Automático**. O programa avisa que falta a meta e liga só
   naquele culto.
-- **PARAR AUTOMAÇÃO** (painel): para tudo na hora; o mesmo botão vira **RETOMAR**.
+- **PARAR AUTOMAÇÃO** (painel, tecla Esc): para tudo na hora; o mesmo botão vira **RETOMAR AUTOMAÇÃO**.
 - **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
   (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
   põe letra, versículo nem frase por cima, mesmo que reconheça a música de fundo que o PC está tocando. A sugestão
@@ -540,7 +587,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   ministração ficam de fora (sem IA, vale o trecho mais longo). O vídeo sai com a
   **thumbnail com a frase da pregação** (sem ela, a da live), uma **intro** de ~25 s com as frases fortes da
   pregação (se a palavra for cortada de novo, a intro é refeita com **o mesmo texto**: só o visual muda), título com o **tema e o nome do pregador** e, na descrição, o link do culto completo e os
-  tópicos com os mini tópicos. O fim do vídeo some no preto com o som abaixando (2,5 s), sem cortar seco. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › OBS: **"Corte da
+  tópicos com os mini tópicos. O fim do vídeo some no preto com o som abaixando (2,5 s), sem cortar seco. Na ARCA, o título sai como `{tema} | {pregador} - Arca 57`. Ajustes › Contagem e TV: **"Corte da
   palavra no YouTube"** (sim/não) e **"Título do corte"** (padrão `{tema} | {pregador}`; também `{data}`). Na
   primeira vez o programa baixa o ffmpeg (~140 MB). A gravação inteira fica na pasta de gravação do OBS.
 - **Intro do corte da palavra**: o corte começa com uns 20 s no estilo trailer. A IA lê a pregação e monta o
@@ -553,7 +600,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   devagar, B-roll em toda intro, só do que ele está dizendo e escurecido quando é claro, para o texto
   branco se ler (com a chave do Pexels ou da Pixabay), e um cartão final com o tema e o nome
   do pregador sobre a textura do tema. Antes de entrar no vídeo, o programa confere a intro pronta (duração, som, imagem
-  preta ou congelada). Ajustes › OBS: **"Intro no corte da palavra"** (sim/não). Sem nenhuma IA configurada, usa as
+  preta ou congelada). Ajustes › Contagem e TV: **"Intro no corte da palavra"** (sim/não). Sem nenhuma IA configurada, usa as
   frases fortes do telão (precisa de 2 ou mais inteiras).
   Se a intro falhar, o corte é feito de novo e tenta mais tarde; só sobe sem intro na última tentativa.
   Desde 21/12: uma música só na intro inteira (o cartão do título volta na mesma música, sem trocar de faixa);
@@ -590,7 +637,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     corte antes de postar: o que cair nisso é cancelado (no YouTube fica privado e sem data).
   - Corte que dá erro ao ser feito é pulado e os outros do culto continuam. Corte **sem vaga** na semana volta
     para a agenda quando abrir um horário.
-  - **Palavra, pelo Claude** (Pré-culto **"Cortes da palavra planejados pelo Claude"** = sim): no fim da live o
+  - **Palavra, pelo Claude** (Ajustes › Contagem e TV › **"Cortes da palavra planejados pelo Claude"** = sim): no fim da live o
     programa escreve um pedido (a pregação em frases numeradas e as instruções) em `data/reels/AAAA-MM-DD/claude/` e
     os cortes esperam o plano do Claude por até 2 h (depois, saem pelo LLM do programa: Groq ou IA local). O Claude escolhe os cortes,
     o gancho, a frase de efeito, o telefone e o B-roll, e **corrige a transcrição** das frases usadas (a legenda sai
@@ -633,8 +680,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Palavra, trilha** (dois de cada três cortes): a voz é separada do que estava tocando na igreja (modelo
     MDX-Net, baixado uma vez, ~65 MB), entra uma música de fundo calma, que **para seca na frase de efeito** (só a
     voz) e volta **outra música já num ponto animado** logo depois, com um riser antes e um boom (impact) na
-    entrada. As duas músicas já entram na parte forte. Riser, boom e whoosh são **efeitos de verdade que vêm com o programa** (18 sons CC0 do Freesound, em `arte\efeitos`, com a origem de cada um no LEIA-ME de lá), alinhados pelo pico: o riser chega ao auge onde a música para, o boom bate quando a outra música entra e o whoosh passa no corte do gancho para o começo do trecho. Para usar efeitos próprios: Pré-culto › **"Pasta dos efeitos sonoros dos cortes"** (o tipo sai do nome do arquivo ou da pasta: riser, boom, impact, hit, whoosh...). As músicas são **épicas e vêm com o programa** (8 trilhas CC0 do Freesound, em `arte\musicas`, com a origem de
-    cada uma no LEIA-ME de lá). Para usar músicas próprias: Pré-culto **"Pasta das músicas de fundo dos cortes"**
+    entrada. As duas músicas já entram na parte forte. Riser, boom e whoosh são **efeitos de verdade que vêm com o programa** (18 sons CC0 do Freesound, em `arte\efeitos`, com a origem de cada um no LEIA-ME de lá), alinhados pelo pico: o riser chega ao auge onde a música para, o boom bate quando a outra música entra e o whoosh passa no corte do gancho para o começo do trecho. Para usar efeitos próprios: Ajustes › Contagem e TV › **"Pasta dos efeitos sonoros dos cortes"** (o tipo sai do nome do arquivo ou da pasta: riser, boom, impact, hit, whoosh...). As músicas são **épicas e vêm com o programa** (8 trilhas CC0 do Freesound, em `arte\musicas`, com a origem de
+    cada uma no LEIA-ME de lá). Para usar músicas próprias: Ajustes › Contagem e TV › **"Pasta das músicas de fundo dos cortes"**
     (vazia = as do programa); arquivo que não abre fica de fora. Atenção: música com direitos autorais pode ser
     reclamada pelo YouTube (o vídeo fica sem som ou sem monetização); use músicas que a igreja pode usar.
   - **Palavra, B-roll**: quando ele fala de algo que dá imagem (tempestade, mar, família...), entram 1 ou 2 vídeos
@@ -652,7 +699,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     Onde a câmera estava no plano aberto, entra um plano de perto de outro minuto da mesma ministração. A frase é escrita
     pela IA (ou vem de uma lista) e não precisa ser da letra. Se não houver planos de perto que cheguem, o corte
     sai na faixa, com a letra. Como todo louvor, só vai ao ar com o seu sim.
-  - **Horizontais** (só com **"Também cortes horizontais no YouTube"** = sim no Pré-culto; padrão não): trechos de 1
+  - **Horizontais** (só com **"Também cortes horizontais no YouTube"** = sim em Ajustes › Contagem e TV; padrão não): trechos de 1
     a 5 min da palavra e as músicas inteiras (até 5 min), com thumbnail no modelo da live.
   - **Semana**: os cortes sobem **agendados** e o YouTube publica sozinho, um em cada horário a partir do dia seguinte (campo
     **"Horários das postagens"**, padrão `12:00, 19:00`), por 7 dias. A cota da API de cada igreja dá uns 5 envios
@@ -667,7 +714,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     cada rede. Clique num post para ver o vídeo e o texto; **Anterior** e **Próximo** passam a agenda inteira. Ali também:
     **Copiar texto**, **Baixar vídeo** e **Não postar** (tira da agenda; se já subiu, fica privado no YouTube). Embaixo
     ficam os que estão **Sem data**, os que **Já saíram** e os que **Não vão ao ar**. No Instagram, o @ do pregador entra no texto
-    na hora do envio. Pré-culto: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
+    na hora do envio. Ajustes › Contagem e TV: **"Cortes do culto"** (sim/não), **"Máximo de cortes por culto"** (padrão 12),
     **"Cortes do louvor"** (padrão não; até 6 momentos, 2 por música, fora do máximo;
     só vão ao ar os que você aprovar),
     **"Estilo dos reels"** (tela cheia, faixa ou os dois), **"Postar os cortes no YouTube ao longo da semana"**
@@ -678,7 +725,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Palavra que troca de fonte:** em todos os temas, quando a palavra de destaque do corte aparece, ela troca
     de fonte bem rápido (a cada 2 quadros, por ~0,8 s, passando pelas 9 fontes dos cortes, do mesmo tamanho) e
     depois assenta no estilo do tema.
-  - **Temas dos cortes da palavra** (Pré-culto › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
+  - **Temas dos cortes da palavra** (Ajustes › Contagem e TV › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
     ou escreva só os que quer, ex. `lab, película`; `clássico` deixa como antes):
     **clássico** (o de sempre, faixa ou tela cheia); **lab** (preto e branco, legenda condensada em caixa alta ao
     lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, um
@@ -771,10 +818,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Instagram** (**Ajustes › Transmissão › Instagram dos cortes**): com a conta conectada, os cortes verticais
     sobem no Instagram com o programa aberto (a API do Instagram não agenda: o que passou com o PC desligado sobe
     quando ele abrir). Como **reel de teste**, não esperam o horário do Shorts: saem no ritmo do Instagram, até
-    **4 por dia com 3 h entre um e outro** (Pré-culto › "Reels de teste por dia no Instagram" e "Horas entre um reel
+    **4 por dia com 3 h entre um e outro** (Ajustes › Contagem e TV › "Reels de teste por dia no Instagram" e "Horas entre um reel
     de teste e outro"; o Instagram não diz o limite, e passar dele trava os testes da conta por mais de um dia). O
     YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
-    segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Pré-culto
+    segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Ajustes › Contagem e TV ›
     **"Reel de teste que for bem vai sozinho para os seguidores"** = `manual` volta ao antigo: abrir o reel no app e tocar em **Compartilhar com
     seguidores**). Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
@@ -806,9 +853,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **Estender token de acesso** e cole o token novo na página que o botão do programa abre (ele troca pelo token da
     página, que não vence). Com portfólio empresarial, o token da "Configuração da API com login unificado" também
     serve. A Meta corta o acesso 90 dias depois de gerar o token: duas semanas antes, o celular
-    avisa e o botão em Ajustes vira **Reconectar** (gere um token novo e cole de novo). Pré-culto: **"Postar os cortes no
+    avisa e o botão em Ajustes vira **Reconectar** (gere um token novo e cole de novo). Ajustes › Contagem e TV: **"Postar os cortes no
     Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** e **"Teste A/B no Instagram"**
-    (padrão sim nos três). **Pregador como colaborador:** em **Contagem e pré-culto › "Instagram dos pregadores"**, um por linha
+    (padrão sim nos três). **Pregador como colaborador:** em **Ajustes › Contagem e TV › "Instagram dos pregadores"**, um por linha
     `Nome do pregador: @usuario` (o nome igual ao do pregador do culto; maiúsculas e acentos não importam). O corte da
     palavra sai com `Palavra: @usuario` na legenda e o pregador **marcado no vídeo** (também no reel de teste); o que
     vai direto para o feed leva também o **pedido de colaboração** (no teste não: o reel apareceria para os
@@ -898,7 +945,7 @@ oferta. Tirada no botão, a fala não põe de volta por 10 min.
 ### PA automático (mesa Soundcraft Ui24R)
 
 Na palavra, a **banda baixa no PA** e volta sozinha no louvor, pela rede, direto na mesa (sem outro programa).
-Ajustes › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0.50`) e **"Quanto a banda baixa"**
+Ajustes › Contagem e TV › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0.50`) e **"Quanto a banda baixa"**
 (padrão 6 dB). Vale a partir do próximo culto aberto.
 
 - Quem decide é o Copilot: com **30 s de palavra firme** (pregação ou leitura, sem música) a banda desce em 2 s;
@@ -911,7 +958,7 @@ Ajustes › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0
 - **O operador manda**: mexeu num fader com a banda baixa, aquele canal fica com ele. Trocou o snapshot, nada
   volta e o automático só age de novo depois de uma música.
 - O programa fecha com a banda baixa: devolve a mix antes de sair. Se ele cair, devolve ao abrir de novo.
-- Para desligar na hora: Ajustes › "PA automático" = não (ou fechar o programa: a banda volta).
+- Para desligar na hora: Ajustes › Contagem e TV › "PA automático" = não (ou fechar o programa: a banda volta).
 
 ### Celular como microfone (reserva se o som der problema)
 
@@ -919,7 +966,7 @@ Ajustes › **"PA automático"** = sim, **"Endereço da mesa"** (ex.: `192.168.0
    o celular já está mandando o áudio ao computador, pronto para a troca. Fica ligado até tocar de novo e volta
    sozinho ao reabrir o painel.
 2. Se o som da mesa der problema: no próprio celular, **segure para usar este celular como som** (ou, no programa,
-   **Início › entrada de áudio › Celular (microfone remoto)**). A troca é na hora, sem parar o culto. No celular o
+   **Operação › entrada de áudio › Celular (microfone remoto)**). A troca é na hora, sem parar o culto. No celular o
    microfone fica **vermelho** = é a entrada do culto.
 3. Som da mesa de volta: **Voltar para a mesa de som**, no celular, ou a entrada de antes no programa. O próximo culto
    sempre começa na mesa.
@@ -1022,6 +1069,12 @@ Ainda com problema? **Relatar** ([seção 17](#17-relatar-um-problema-ou-pedir-u
 | YouTube | **Ajustes › Transmissão › YouTube da live** |
 | Instagram dos cortes | **Ajustes › Transmissão › Instagram dos cortes** |
 | Fotos do culto | **Ajustes › Fotos** |
+| Opções dos cortes e do Instagram | **Ajustes › Contagem e TV** |
+| Ver, aprovar ou tirar um corte | **Ajustes › Cortes** |
+| Versão da Bíblia no telão | **Ajustes › Holyrics** |
+| Anotações da pregação | **Escriba** |
+| Ver a versão ou atualizar | **Ajustes › Atualizações** |
+| Painel e câmeras dentro do OBS | **Ajustes › Transmissão › Painéis dentro do OBS** |
 | Transcrição online | **Ajustes › Transcrição** |
 | Artes das frases | **Ajustes › Instalação › Artes das frases** |
 | Refazer o tour | **Ajustes › Geral › Tour de boas-vindas** |
