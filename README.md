@@ -309,25 +309,27 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 - Abaixo das frases (no celular, na aba **Arte**): **Enviar fotos ou vídeos** e a galeria com tudo o que foi enviado.
 - O primeiro quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
-- Tocar no quadro (▶) põe o arquivo no telão e na live na hora; tocar de novo (■) ou **Parar de exibir** tira. O vídeo toca uma vez e
-  fica no último quadro até parar. **✕** apaga da galeria.
+- Tocar no quadro (▶) põe o arquivo no telão e na live na hora; tocar de novo (■) ou **Parar de exibir** tira. **✕** apaga da galeria.
+- Os **vídeos ficam no mesmo lugar das fotos**, no celular e no PC: os enviados e os da pasta de vídeos do Holyrics
+  (os fundos de música, como adoração e fogo, ficam de fora). Ao pôr um vídeo no ar abre o **controle do vídeo**, igual
+  nos dois: barra de tempo, **−10 s**, **Pausar/Tocar**, **+10 s** e **Tirar**. Imagem só tem exibir e parar.
+- Enquanto um vídeo toca, o Copilot fica em **manual** (o som volta pela mesa e ele não deve "ouvir" o vídeo). Quando o
+  vídeo acaba ou é tirado, volta sozinho ao automático, se foi o vídeo que o pôs em manual.
+- O vídeo enviado toca uma vez e fica no último quadro até tirar.
 - No telão o vídeo sai com som pela **Saída de som da projeção** (Operação, embaixo do áudio que o sistema ouve, e no
   tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
 - O telão precisa da página do fundo aberta na segunda tela (abre sozinha com o culto).
 
 ### Exibição: vídeos do Holyrics no telão e na live
 
-- Na aba **Arte**, **embaixo das artes**: **Exibição de vídeo** fica fechada; um clique abre. Dentro, a lista dos
-  vídeos da pasta de vídeos do Holyrics, o mais novo em cima. Com a projeção no computador ajudante, vale a pasta do
-  ajudante (o Copilot copia para lá o que cai na pasta dele).
-- **Exibir no telão** pergunta antes ("Exibir no telão agora?") e, com **um botão só**, toca o vídeo **uma vez**:
+- São os vídeos da pasta de vídeos do Holyrics, dentro da galeria. Com a projeção no computador ajudante, vale a pasta
+  do ajudante (o Copilot copia para lá o que cai na pasta dele).
+- Um toque só põe o vídeo, **uma vez**:
   - no **telão**, pelo Holyrics do computador da projeção, do arquivo que já está lá;
   - na **live**, por cima da cena que está no ar, pelo OBS deste computador, da cópia que está aqui;
   - o **som** pela placa escolhida em **Som sai por**.
-  Nenhum vídeo passa pela rede, só os comandos: o som e a live partem do ponto em que o telão está, para ficarem juntos.
-- **Pausar**, **Continuar** e **Parar** valem para os três (Parar tira o vídeo da live). A **barra de tempo** e os
-  botões **−10 s** e **+10 s** avançam e voltam os três juntos. **Volume** (0 a 100) muda na hora e vale para o
-  próximo vídeo. No título aparece o que está tocando, o tempo que passou e quanto falta.
+  Nenhum vídeo passa pela rede, só os comandos. Pausar, voltar, avançar e tirar valem para os três juntos.
+- **Som dos vídeos** (na aba **Arte** do PC, embaixo das artes): **Volume** (0 a 100) vale também para os próximos vídeos.
 - **Som sai por**: com a projeção no ajudante (longe da mesa), escolha a placa **deste** computador que vai para a
   mesa (a Behringer, **USB Audio CODEC**, já vem escolhida quando está ligada). Aí o vídeo vai **mudo** ao telão e o
   som do mesmo arquivo sai aqui pela placa. Se a placa cair no meio, o som volta sozinho do ponto em que estava.
@@ -335,8 +337,6 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - O Copilot não mexe no som: o arquivo sai como está. Se a música sair alta e a voz baixa, confira o cabo da placa
   até a mesa: uma saída estéreo num canal mono balanceado (cabo P10 estéreo/TRS) cancela o que está no meio (a voz).
 - A arte da data (ARCA) sai do telão antes do vídeo entrar; o que o operador pôs (letra, versículo, imagem) fica.
-- Enquanto o vídeo toca o Copilot fica em **manual** (o som do vídeo volta pela mesa e ele não deve "ouvir" o vídeo).
-  Quando o vídeo acaba ou você aperta **Parar**, ele volta sozinho ao automático, se foi a Exibição que pôs em manual.
 
 ---
 
@@ -504,8 +504,10 @@ Uma TV na porta mostra convites, a contagem e o culto ao vivo, pela rede (sem HD
    chamadas grandes. Durante o culto: a câmera ao vivo com a frase fixa embaixo.
 4. Depois do culto (o **Encerrar** ou o fim automático da live): por 2 horas, frases de comunhão (editáveis em
    **TV da entrada · depois do culto**) e o QR Code da gravação do culto, para reassistir.
-5. Na virada do ano: a contagem aparece no canto 5 minutos antes, toma a tela nos 30 segundos finais e termina em fogos.
-   A TV não toca som.
+5. Na virada do ano: a contagem aparece no canto 5 minutos antes, toma a tela nos 30 segundos finais e termina em fogos,
+   com o som deles na TV. O navegador só libera o som depois de um **OK** no controle: nas 12 horas antes, a TV pede
+   esse OK se faltar. O volume é o da própria TV.
+6. As fotos aparecem enquadradas no rosto das pessoas (na contagem também).
 
 Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela não sobe.
 
