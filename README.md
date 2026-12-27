@@ -245,8 +245,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 ## 5. Louvor
 
-- Quando a banda canta a letra, o Copilot reconhece a música em poucos segundos e acompanha os slides; a troca vem
-  quando o canto chega à última linha. Slide repetido: ele volta e espera o próximo começar.
+- Quando a banda canta a letra, o Copilot reconhece a música em poucos segundos e acompanha os slides. Ele mede
+  quanto dura cada linha cantada e põe o próximo slide pouco antes de a banda chegar nele; se ainda não conhece o ritmo da
+  música, troca quando o canto chega à última linha. Slide repetido: ele volta e espera o próximo começar.
 - Se **você** puser a música pelo Holyrics, ele acompanha dali na hora.
 - Na Operação, a letra aparece em **blocos** (um por slide). O bloco que o Copilot quer exibir ganha uma **linha
   laranja completando a volta** enquanto ele decide; se a linha fechar sem troca, a sugestão expira. Toque duas vezes
