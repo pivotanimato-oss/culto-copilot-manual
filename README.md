@@ -528,9 +528,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   O nome da fonte (Aberta, Fechada, Móvel, Público) ajuda, mas não é preciso. **Ajustes › Transmissão › Câmeras no OBS** monta as
   cenas e já descobre os papéis; durante o culto o programa continua olhando e corrige sozinho. O Copilot corta no
   ritmo da música (na pregação, só aberta e fechada).
-- **Câmera sem fio** (ex.: Osmo Pocket 3 num notebook longe do PC, sem cabo): o notebook manda a imagem pelo Wi-Fi
-  com o **Osmo Link** (pasta `tools/osmo-link`, com um LEIA-ME). No OBS ela é uma **Fonte de mídia** que recebe
-  `srt://` (desmarque "Arquivo local"); o Copilot a trata como câmera, e como ela chega um pouco depois das câmeras
+- **Câmera sem fio** (ex.: Osmo Pocket 3 num notebook longe do PC, sem cabo): instale o Copilot no notebook, deixe-o
+  como **ajudante** (Ajustes › Computadores) e pareie. Ligue a Osmo no USB dele e escolha **Webcam** na tela dela: com o
+  OBS do principal aberto, a imagem vai sozinha pela rede e a fonte **Móvel · Osmo** aparece no OBS. Na primeira vez o
+  notebook precisa de internet. Se usava o **Osmo Link** antigo (`tools/osmo-link`) nesse notebook, feche-o: os dois
+  disputam a câmera. O Copilot a trata como câmera, e como ela chega um pouco depois das câmeras
   com cabo, as outras câmeras e o som esperam esse tanto. O quanto é ajustado em **Ajustes › Transmissão › Câmera
   sem fio** (de fábrica 300 ms): bata uma palma na frente dela e de outra câmera e ajuste até as mãos baterem juntas.
   Sem imagem dela (notebook desligado), o corte não vai nela. No mesmo lugar, **A câmera sem fio mostra**: *Descobrir
