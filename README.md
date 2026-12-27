@@ -124,10 +124,14 @@ o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copi
      lá (menu **Tema › Importação em lote**, arquivo `arte\temas\versiculo.thf` da pasta do Copilot de lá).
    - **Live (OBS)**: o OBS de lá recebe a letra, a contagem, as câmeras e o início e fim da live. Toque de novo em
      **Letra no OBS** e **Contagem no OBS** depois de mudar.
+   - **Transcrição (placa de vídeo)**: a placa NVIDIA de lá ouve o culto e a do principal sobra para a live. O modelo
+     continua carregado no principal: se o ajudante desligar, sair da rede ou ficar lento, a mesma fala é lida aqui na
+     hora, e volta para lá sozinha quando ele responder. Na primeira vez o ajudante baixa o modelo (~1,5 GB, precisa de
+     internet). O reconhecimento rápido dos versículos fica sempre no principal.
 4. Vale a partir do próximo culto ligado.
 
-A transcrição (a parte pesada) roda no principal. O quadro mostra a placa de vídeo de cada computador; se um ajudante
-for bem mais forte, ele sugere trocar (o mais forte como principal). Os computadores precisam estar na mesma rede.
+O quadro mostra a placa de vídeo de cada computador; se um ajudante for bem mais forte, ele sugere passar a transcrição
+para lá. Os computadores precisam estar na mesma rede.
 O ajudante não se atualiza enquanto o principal usa o som, o Holyrics ou o OBS dele. Fora do culto, o principal aberto confere a versão do ajudante de meia em meia hora e, se ela for mais velha, pede que ele se atualize e reabra sozinho.
 
 Notebook: deixe **no carregador** e num modo de energia **equilibrado** (com bateria gasta, o modo desempenho pode
@@ -631,9 +635,13 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   o recorte do pregador atrás do texto segue a borda dele na imagem (sem contorno em degrau nem halo) e acompanha
   a mão e o microfone; os zooms (B-roll, fundo do cartão) não tremem; e uma cena nunca termina numa palavra
   como "uma", "de", "para" (a pausa dramática do pregador não corta a palavra seguinte).
-  Repertório da intro (21/12, no estilo da intro da Dunamis CON 26): cada intro sorteia, pelo rodízio (o que está
-  há mais tempo sem sair; o novo primeiro), a letra de uma cena do meio (Anton, máquina de escrever pixelada em
-  verde, máquina de escrever ou a geométrica dos reels), o zoom de salto dentro da frase (12% ou 30%) e a cor (normal, fria com
+  Letra da intro (27/12): a mesma composição das artes do versículo, com uma linha pequena sem serifa e a palavra forte
+  enorme em serifa, em creme, com grão e um brilho leve. O destaque é só pelo tamanho, sem cor. O cartão do título segue igual.
+  A palavra forte pode ganhar uma **distorção na ponta** (a letra escorre como num prisma, sem mexer na imagem): nasce
+  fraca e cresce até a tela trocar. É sorteada por vídeo: em uns não aparece, em outros uma vez, no máximo duas. O grão
+  da letra é leve, só dentro dela, e se mexe.
+  Repertório da intro: cada uma sorteia, pelo rodízio (o que está
+  há mais tempo sem sair; o novo primeiro), o zoom de salto dentro da frase (12% ou 30%) e a cor (normal, fria com
   granulação, película ou preto e branco que volta à cor na última frase). O fundo
   do cartão do título chega mais perto sem tremer nada.
   Quando um corte é refeito, o vídeo que tinha subido antes fica **não listado** no canal (não é apagado).
@@ -698,7 +706,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     bloco fecha no fim da frase. Como nos cortes da Zion e da Poiema, o formato **muda ao longo do vídeo** (nunca 3
     vezes o mesmo seguido): a palavra forte **gigante** em caixa alta condensada (bege), a **pilha** pequena/grande/
     pequena, a **escada** (a primeira palavra grande, o resto deslocado), a palavra **solta** em lugares diferentes da
-    tela e o da Poiema (pequenas + a grande, o destaque na serifa colorida). As letras só se formam com animação na abertura e nas palavras grandes que
+    tela e o da Poiema (pequenas + a grande em serifa). As letras só se formam com animação na abertura e nas palavras grandes que
     ficam tempo na tela; o resto aparece seco. Blocos só de "querido", "entenda" ficam
     sem legenda, para respirar.
   - **Palavra, trilha** (dois de cada três cortes): a voz é separada do que estava tocando na igreja (modelo
@@ -755,7 +763,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, a
     ficha do pregador em letras pequenas nos cantos; o texto fica parado, ao lado da pessoa ou embaixo do queixo); **película** (legenda creme embaixo, em serifa nas
     palavras fortes, um trecho dentro de um quadro de filme Super 8, sem borda preta quando a página é branca, e film burns nas transições); **editorial**
-    (claro, legenda branca em minúsculas justificada, letra a letra, traço verde-limão sob a palavra forte, B-roll
+    (claro, legenda branca em minúsculas justificada, letra a letra, a palavra forte maior em serifa, B-roll
     num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça);
     **dividido** (como o @deniolarajr: legenda branca pequena no meio da tela, 1 a 3 palavras como foram ditas;
     o B-roll entra na metade de cima e o pregador desce para a de baixo, em preto e branco com brilho; num trecho o
@@ -847,12 +855,11 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
     segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Ajustes › Contagem e TV ›
     **"Reel de teste que for bem vai sozinho para os seguidores"** = `manual` volta ao antigo: abrir o reel no app e tocar em **Compartilhar com
-    seguidores**). **Depois de 4 dias, vai para o perfil:** o programa posta o mesmo vídeo como reel comum, **só na aba
-    Reels**, fora da grade principal, com o pedido de colaboração ao pregador (Ajustes › Contagem e TV › "Dias até o reel de
-    teste ir para o perfil do Instagram"; `0` desliga). O Instagram não deixa o programa liberar o próprio reel de teste:
-    o do perfil começa do zero em views, e o de teste continua visível só para quem não segue. Com isso ligado, o
-    Instagram não leva mais sozinho o que foi bem, porque ele o colocaria na grade. Vale para os testes postados a partir
-    desta versão. Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
+    seguidores**). É o mesmo post, então as views do
+    teste continuam, e ele aparece na grade do perfil. O programa não posta de novo. Quem preferir uma cópia só na aba
+    Reels, fora da grade e com o pedido de colaboração ao pregador, põe o número de dias em Ajustes › Contagem e TV ›
+    "Postar uma cópia do reel de teste no perfil depois de quantos dias" (padrão `0`, desligado): a cópia começa do zero
+    em views, e com ela ligada o Instagram não libera o teste sozinho. Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
     Instagram dos cortes, **Voltar a postar** retoma. **Teste A/B:** um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
@@ -1025,6 +1032,18 @@ endereço comum o celular não libera o microfone. Amarelo = microfone ligado, m
 (Wi-Fi ou sistema desligado); volta sozinho.
 
 ---
+
+### Versículo em PNG para a mídia
+
+Na aba **Cortes** do celular, o link **"Fazer um versículo em PNG"** abre uma página que também funciona com o culto
+fechado, na rede da igreja e com o computador ligado:
+
+1. Escolha livro, capítulo e verso (até 4 versos seguidos).
+2. Escolha a arte: **Altar** (linhas pequenas e a palavra forte enorme), **Cartaz** (tudo em caixa alta, cada linha de um
+   tamanho), **Número** (capítulo e verso gigantes) ou **Faixa** (embaixo, para pôr em cima de vídeo).
+3. Escolha o formato (**Vídeo** 1920×1080, **Story** 1080×1920 ou **Post** 1080×1350) e a letra clara ou escura.
+4. Toque nas palavras que devem sair maiores. Sem nenhuma marcada, a arte escolhe.
+5. **Baixar PNG**: sai sem fundo, pronto para pôr em cima de foto e vídeo. O texto é o da Bíblia Livre (Almeida atualizada).
 
 ## 16. Transcrição e IA pela internet
 
