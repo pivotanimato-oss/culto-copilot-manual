@@ -183,7 +183,8 @@ Como fica o domingo:
 4. **Saudação de abertura**: quando alguém sobe no altar e cumprimenta a igreja (*"Shalom, shalom"*, *"bom dia,
    igreja"*, *"vamos ficar de pé"*) ou chama para a oração inicial (*"vamos orar"*, *"feche os seus olhos"*), a contagem cobre a tela com uma cortina com a logo, o OBS troca para a **cena do
    culto** por baixo e a cortina sobe revelando a câmera, já com o som da mesa. Se ninguém for reconhecido, corta
-   sozinho 25 min depois da hora (mais os minutos dados no +2/+5/+10).
+   sozinho 25 min depois da hora (mais os minutos dados no +2/+5/+10). Culto que começa **sem saudação** também abre:
+   basta haver fala ou canto de verdade depois que a contagem zerou.
 5. **Fim da live**: a despedida (*"a graça do Senhor Jesus Cristo… comunhão"*, *"Deus abençoe, abraça a pessoa do
    seu lado"*, *"até amanhã"*, junto com *"shalom, shalom"*), só depois de **1h30 de culto**, **arma** o fim. A live
    termina (cena do fim e, 2 min depois, a transmissão para) quando o culto acabou mesmo:
@@ -192,8 +193,12 @@ Como fica o domingo:
      pregador desceu = o rosto dele sumiu da câmera por 1 min. O rosto dos músicos que ficam no palco não é parecido
      e não confunde. Sem o rosto (de costas, câmera longe), o programa usa a quantidade de pessoa na imagem: cai para
      menos da metade da pregação por 1 min. Pela câmera vale até a despedida sem "shalom";
-   - sem essa câmera, ou se ela não conseguir decidir: **3 min sem fala** depois de "shalom" + despedida (só música
-     ou silêncio).
+   - com a **bênção apostólica** (*"a graça do Senhor Jesus Cristo…"*) seguida de *"shalom"*: cerca de **1 min** depois,
+     se ninguém mais fala;
+   - nos outros casos, sem a câmera decidir: **3 min sem fala** depois de "shalom" + despedida (só música ou silêncio).
+
+   Alguém voltou a falar já na cena do fim: a câmera volta e a live continua até a fala parar de novo. Pode **encerrar
+   o sistema** durante a cena do fim: o programa para a transmissão assim mesmo, desde que continue aberto.
 
    Se depois da despedida continuam orando ou falando, a live segue; sem nada disso em 10 min, desarma. Nas lives de
    janeiro a abril de 2026 a despedida veio por volta das **12:30** (de 12:21 a 12:55).
@@ -257,6 +262,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 ## 6. Leitura bíblica
 
+- O versículo que está no telão aparece **já escolhido** na aba Bíblia (livro, capítulo e versículo), no programa e no
+  celular. Se você estiver escolhendo outra passagem na mão, a aba espera 8 s sem toque.
 - O pregador fala **livro, capítulo e versículo** ("João 3.16"): no **Automático** o versículo vai ao telão na hora, cerca
   de 1 segundo depois, mesmo sem "abram em" e antes de começar a leitura. Em **Sugerir** aparece em **Bíblia** e fica
   pronto para **Aceitar** quando ele começa a ler. Conforme ele lê, vêm os seguintes.
@@ -293,6 +300,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   (não cobre letra de música; depois, 10 min sem repetir). O nome e as datas vêm da configuração da igreja. Na Manancial o link já vem preenchido
   (arca57-conference.vercel.app); muda em **Ajustes › Contagem e TV › Link de inscrição da conferência** (vazio = não mostra). Para mostrar na hora:
   **Ajustes › Transmissão › Testar › QR da conferência**.
+- **Baixar a arte**: deitada (16x9), em pé (9x16) ou **sem fundo** (em pé, só com as letras, em PNG transparente, para pôr
+  por cima de uma foto ou de um vídeo). A sem fundo é feita na hora e leva alguns segundos.
+- **Descartadas** continuam à vista, apagadas, no fim da lista. **Recuperar** devolve a frase para as aprovadas.
 - Ao **Aprovar** ou **Descartar**, a decisão vale na hora; depois aparece "por quê?" (opcional: **Enviar** ou **Pular**).
 
 ### Galeria do telão e da live
@@ -340,7 +350,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   certas, atraso, versículos errados e quantas vezes você corrigiu. A meta: músicas com 95% das trocas certas, atraso
   médio de até meio segundo e nenhuma troca errada; versículos com 95% certos e nenhum errado no telão.
 - **Ligar mesmo assim**: na Operação (ou no painel), toque em **Automático**. O programa avisa que falta a meta e liga só
-  naquele culto.
+  naquele culto. Para todo culto já abrir assim, ligue **Ajustes › Automático › Começar mesmo sem a meta**.
 - **PARAR AUTOMAÇÃO** (painel, tecla Esc): para tudo na hora; o mesmo botão vira **RETOMAR AUTOMAÇÃO**.
 - **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
   (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
@@ -370,7 +380,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   **Direto no OBS**: Ferramentas › Scripts › **+** › `tools\obs\som_atrasado.lua` (na pasta do programa). Escolha a
   fonte do som (ou "Todas"), arraste o atraso em ms; atalhos **+10 / −10 ms** em Configurações › Atalhos para acertar
   com a live rodando. Com o script ligado, o valor dele vale (o ajuste do programa não mexe mais nessa fonte).
-- **Painéis do Copilot dentro do OBS** (só mostram, não mudam nada). **Entram sozinhos**: depois da atualização, com o
+- **Painéis do Copilot dentro do OBS** (só mostram, menos as setas de voltar e avançar). **Entram sozinhos**: depois da atualização, com o
   **OBS fechado** e o Copilot aberto, o programa cadastra os painéis. Na próxima vez que o OBS abrir, o painel
   **Copilot** aparece encaixado à direita, já numa largura boa.
 
@@ -381,6 +391,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   | Copilot · Versículo e frase | Só o que ainda vai entrar | Escondido, no menu **Painéis** |
   | Copilot · Saúde | Avisos e falhas do sistema | Escondido, no menu **Painéis** |
 
+  - **Voltar e avançar**: as setas embaixo dos painéis **Copilot** e **Copilot · Versículo e frase** passam o versículo
+    (na Bíblia) ou a parte da letra (na música) no telão.
   - **Mudou de lugar, de tamanho ou fechou?** Fica do seu jeito: o programa só coloca uma vez. Para trazer de volta:
     menu **Painéis**, ou **Ajustes › Transmissão › Painéis dentro do OBS › Colocar de novo** (feche e abra o OBS).
   - **Se o OBS já estava aberto** na atualização, nada muda na hora: feche o OBS, espere uns segundos e abra.
@@ -534,8 +546,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   ou percebido pela IA), o programa monta uma **arte com o tema**, sobre uma foto buscada para ele (fotos de licença
   livre). Sempre que não há nada no telão, aparece essa arte em vez da área de trabalho. Trocou o nome da pregação:
   a arte é refeita. Antes da arte ficar pronta (e se o vídeo de uma música não tocar), vai uma foto escura de culto, nunca o preto.
-  Na palavra, com o telão vazio, a **câmera** entra em alguns momentos **por trás da arte** (a arte por cima, a
-  pessoa aparecendo nas partes escuras dela), devagar e presa no mesmo rosto. As fotos
+  A arte fica pronta por trás dos versículos e das frases: quando eles saem, ela já está lá, sem passar pelo preto. A
+  **câmera** por trás só entra no louvor. **Fundo de um dia só** (ex.: a virada): salve a imagem 16:9 na pasta `data` do
+  programa como `telao_vazio_2026-12-31.png` (ou `.jpg`); ela vale até as 6h do dia seguinte, no lugar da arte do tema. As fotos
   achadas também aparecem com mais frequência no fundo das artes das frases.
 
 ---
@@ -728,9 +741,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   - **Temas dos cortes da palavra** (Ajustes › Contagem e TV › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
     ou escreva só os que quer, ex. `lab, película`; `clássico` deixa como antes):
     **clássico** (o de sempre, faixa ou tela cheia); **lab** (preto e branco, legenda condensada em caixa alta ao
-    lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, um
-    cartão de pontos com o título e a ficha do pregador); **película** (legenda creme embaixo, em serifa nas
-    palavras fortes, um trecho dentro de um quadro de filme Super 8 e film burns nas transições); **editorial**
+    lado da pessoa com a palavra forte em vermelho, a frase de efeito gigante em vermelho e, na saída do gancho, a
+    ficha do pregador em letras pequenas nos cantos; o texto fica parado, ao lado da pessoa ou embaixo do queixo); **película** (legenda creme embaixo, em serifa nas
+    palavras fortes, um trecho dentro de um quadro de filme Super 8, sem borda preta quando a página é branca, e film burns nas transições); **editorial**
     (claro, legenda branca em minúsculas justificada, letra a letra, traço verde-limão sob a palavra forte, B-roll
     num quadro sobre o branco); **palavra** (uma palavra por vez, grande e com brilho, acima da cabeça);
     **dividido** (como o @deniolarajr: legenda branca pequena no meio da tela, 1 a 3 palavras como foram ditas;
@@ -823,7 +836,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
     segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Ajustes › Contagem e TV ›
     **"Reel de teste que for bem vai sozinho para os seguidores"** = `manual` volta ao antigo: abrir o reel no app e tocar em **Compartilhar com
-    seguidores**). Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
+    seguidores**). **Depois de 4 dias, vai para o perfil:** o programa posta o mesmo vídeo como reel comum, **só na aba
+    Reels**, fora da grade principal, com o pedido de colaboração ao pregador (Ajustes › Contagem e TV › "Dias até o reel de
+    teste ir para o perfil do Instagram"; `0` desliga). O Instagram não deixa o programa liberar o próprio reel de teste:
+    o do perfil começa do zero em views, e o de teste continua visível só para quem não segue. Com isso ligado, o
+    Instagram não leva mais sozinho o que foi bem, porque ele o colocaria na grade. Vale para os testes postados a partir
+    desta versão. Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
     Instagram dos cortes, **Voltar a postar** retoma. **Teste A/B:** um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
@@ -917,13 +935,22 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 
 Os avisos chegam mesmo com o painel fechado.
 
+**Aba Arte:** as aprovadas e as já exibidas ficam sempre à vista, dois quadros por linha, com o **Exibir** em laranja.
+A arte que está no telão ganha a borda vermelha **NO AR**, e o botão vira **Tirar do telão**. Embaixo: baixar, editar e
+descartar. As descartadas vêm logo depois.
+
+**Aba Cortes:** os vídeos que **vão sair** e os que **já saíram**. Toque em um para ver, **Baixar vídeo** ou **Copiar
+legenda**. Os cortes ficam prontos depois do culto, com o painel já fechado: no fim da aba, toque em **Abrir a página só
+dos cortes** e guarde essa página na tela de início. Ela abre a qualquer hora na rede da igreja, com o computador ligado e
+o Copilot aberto (pode estar minimizado). Os cortes que esperam aprovação não aparecem ali.
+
 **O que dá para fazer pelo celular durante o culto:**
 
 - **Contagem**: a faixa em cima mostra quanto falta. Toque nela para **+2**, **+5**, **+10** ou voltar ao horário.
 - **Esconder a letra** (ou o versículo): fica só o fundo no telão. O botão vira **Mostrar a letra**, que traz de volta.
   O mesmo botão está no PC, em Louvor e em Bíblia.
-- **Vídeo no telão**: com um vídeo tocando, aparecem o tempo e os botões de voltar 10 s, pausar, avançar 10 s e parar
-  (o de parar é de segurar).
+- **Vídeo no telão** (aba **Arte**): com um vídeo tocando, aparecem o tempo, os botões de voltar 10 s, pausar e avançar
+  10 s, e **Tirar do telão**. A **Playlist do Holyrics** também fica nessa aba.
 - **Buscar frases agora** (aba **Arte**): procura frases na pregação sem esperar.
 - **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
   fotos e dos stories. O código que controla o culto só aparece no PC.
@@ -941,6 +968,15 @@ Os avisos chegam mesmo com o painel fechado.
 **Oferta** a põe no telão e a barra na live (OBS). No ar, o quadro fica com a borda vermelha e o botão vira **Tirar
 oferta**, que tira dos dois na hora. Ela **sai sozinha**, como na automática, depois de 5 min sem ninguém falar de
 oferta. Tirada no botão, a fala não põe de volta por 10 min.
+**Letra ou versículo com a oferta no ar:** no telão, a arte do QR diminui e sobe, e a letra ou o versículo entra embaixo
+(precisa do fundo com câmera ligado). Na live, a barra vai para o canto de baixo; com versículo, fica só o QR.
+**Artes prontas e decretos da virada:** ao lado da oferta, na galeria, ficam as artes feitas por pessoas (pasta
+`data/artes_prontas`) e o botão **Decretos da virada**, com um quadro para cada decreto e o do tema do ano (borrado, para
+não estragar a surpresa). Servem para pôr na mão se o automático falhar; **Tirar** tira do telão. Slides de exemplo só
+aparecem no teste.
+**Som dos vídeos pela mesa:** nas duas listas de saída de som (Exibição e "Saída de som da projeção"), as saídas da mesa
+ligada neste computador aparecem primeiro, como "Mesa de som · USB 21/22". Na mesa, os canais do vídeo precisam receber
+essa volta USB. Os fogos da virada saem pela saída escolhida na Exibição.
 
 ### PA automático (mesa Soundcraft Ui24R)
 
@@ -1042,7 +1078,7 @@ Três consertos interrompem alguma coisa, então avisam **30 segundos antes**, c
 | A live não começou sozinha | Veja o aviso no celular: sem sinal de câmera, OBS fechado ou o programa não estava aberto às 8h. Comece pelo OBS normalmente. |
 | A câmera não entrou na saudação | Troque a cena no OBS à mão; o programa não desfaz. |
 | A contagem está na hora errada | **Ajustes › Contagem e TV › Início do culto** e os **dias**; para hoje, use +2/+5/+10. |
-| A versão nova não chegou neste computador | A versão pode estar em teste em outro computador antes de ser liberada. De sábado à noite até o fim do culto de domingo nada novo é liberado. |
+| A versão nova não chegou neste computador | A versão pode estar em teste em outro computador antes de ser liberada. |
 | TV da entrada com barras coloridas | Câmera sem sinal fica fora da TV (ficam as fotos). Se aparecer, confira a versão em Ajustes › Atualizações. |
 | Painel não abre no tablet | Mesmo Wi-Fi e sistema ligado. |
 | Som da mesa parou | Microfone no celular ligado (verde) e segure **para usar este celular como som** ([seção 15](#15-celular-e-tablet)). |
