@@ -309,7 +309,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 - Abaixo das frases (no celular, na aba **Arte**): **Enviar fotos ou vídeos** e a galeria com tudo o que foi enviado.
 - O primeiro quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
-- **Mostrar** põe o arquivo no telão e na live na hora; **Parar** (ou **Parar de exibir**) tira. O vídeo toca uma vez e
+- Tocar no quadro (▶) põe o arquivo no telão e na live na hora; tocar de novo (■) ou **Parar de exibir** tira. O vídeo toca uma vez e
   fica no último quadro até parar. **✕** apaga da galeria.
 - No telão o vídeo sai com som pela **Saída de som da projeção** (Operação, embaixo do áudio que o sistema ouve, e no
   tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
@@ -502,6 +502,10 @@ Uma TV na porta mostra convites, a contagem e o culto ao vivo, pela rede (sem HD
 2. Aperte **OK** no controle (ou clique) para tela cheia.
 3. Antes do culto: as câmeras com convites para entrar (editáveis em **TV da entrada · convites**). Na contagem:
    chamadas grandes. Durante o culto: a câmera ao vivo com a frase fixa embaixo.
+4. Depois do culto (o **Encerrar** ou o fim automático da live): por 2 horas, frases de comunhão (editáveis em
+   **TV da entrada · depois do culto**) e o QR Code da gravação do culto, para reassistir.
+5. Na virada do ano: a contagem aparece no canto 5 minutos antes, toma a tela nos 30 segundos finais e termina em fogos.
+   A TV não toca som.
 
 Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela não sobe.
 
@@ -935,8 +939,8 @@ Um QR só (ícone de celular na Operação › **Celular: painel e avisos**), co
 
 Os avisos chegam mesmo com o painel fechado.
 
-**Aba Arte:** as aprovadas e as já exibidas ficam sempre à vista, dois quadros por linha, com o **Exibir** em laranja.
-A arte que está no telão ganha a borda vermelha **NO AR**, e o botão vira **Tirar do telão**. Embaixo: baixar, editar e
+**Aba Arte:** as aprovadas e as já exibidas ficam sempre à vista, dois quadros por linha. Tocar na imagem (▶ laranja) exibe.
+A arte que está no telão ganha a borda vermelha **NO AR**, e o sinal vira ■: tocar de novo tira do telão. Embaixo: baixar, editar e
 descartar. As descartadas vêm logo depois.
 
 **Aba Cortes:** os vídeos que **vão sair** e os que **já saíram**. Toque em um para ver, **Baixar vídeo** ou **Copiar
@@ -970,9 +974,10 @@ oferta**, que tira dos dois na hora. Ela **sai sozinha**, como na automática, d
 oferta. Tirada no botão, a fala não põe de volta por 10 min.
 **Letra ou versículo com a oferta no ar:** no telão, a arte do QR diminui e sobe, e a letra ou o versículo entra embaixo
 (precisa do fundo com câmera ligado). Na live, a barra vai para o canto de baixo; com versículo, fica só o QR.
+**Galeria:** o quadro inteiro é o botão: o sinal laranja (▶) mostra no telão e na live, o vermelho (■) tira.
 **Artes prontas e decretos da virada:** ao lado da oferta, na galeria, ficam as artes feitas por pessoas (pasta
 `data/artes_prontas`) e o botão **Decretos da virada**, com um quadro para cada decreto e o do tema do ano (borrado, para
-não estragar a surpresa). Servem para pôr na mão se o automático falhar; **Tirar** tira do telão. Slides de exemplo só
+não estragar a surpresa). Servem para pôr na mão se o automático falhar. Slides de exemplo só
 aparecem no teste.
 **Som dos vídeos pela mesa:** nas duas listas de saída de som (Exibição e "Saída de som da projeção"), as saídas da mesa
 ligada neste computador aparecem primeiro, como "Mesa de som · USB 21/22". Na mesa, os canais do vídeo precisam receber
