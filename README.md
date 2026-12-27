@@ -264,6 +264,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 - O versículo que está no telão aparece **já escolhido** na aba Bíblia (livro, capítulo e versículo), no programa e no
   celular. Se você estiver escolhendo outra passagem na mão, a aba espera 8 s sem toque.
+- Versículo que **você** abriu ou aceitou fica no telão até 3 minutos enquanto o pregador explica. O que entrou sozinho
+  sai depois de uns 45 segundos sem leitura.
 - O pregador fala **livro, capítulo e versículo** ("João 3.16"): no **Automático** o versículo vai ao telão na hora, cerca
   de 1 segundo depois, mesmo sem "abram em" e antes de começar a leitura. Em **Sugerir** aparece em **Bíblia** e fica
   pronto para **Aceitar** quando ele começa a ler. Conforme ele lê, vêm os seguintes.
@@ -377,6 +379,7 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - **Faixas pretas** de cinema por cima: a letra e o QR ficam dentro da área visível.
 - **Som da mesa atrasado** (Ajustes › Transmissão): o programa já atrasa o som o mesmo que a imagem das câmeras;
   se ainda não bater, bata uma palma na frente da câmera e mexa no ajuste até o som cair junto com as mãos.
+  Quando o buffer do REAPER muda, o programa corrige esse atraso sozinho (no computador que tem o REAPER).
   **Direto no OBS**: Ferramentas › Scripts › **+** › `tools\obs\som_atrasado.lua` (na pasta do programa). Escolha a
   fonte do som (ou "Todas"), arraste o atraso em ms; atalhos **+10 / −10 ms** em Configurações › Atalhos para acertar
   com a live rodando. Com o script ligado, o valor dele vale (o ajuste do programa não mexe mais nessa fonte).
