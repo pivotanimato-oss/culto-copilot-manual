@@ -636,8 +636,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   preta ou congelada). Ajustes › Contagem e TV: **"Intro no corte da palavra"** (sim/não). Sem nenhuma IA configurada, usa as
   frases fortes do telão (precisa de 2 ou mais inteiras).
   Se a intro falhar, o corte é feito de novo e tenta mais tarde; só sobe sem intro na última tentativa.
-  Desde 28/12: a música da intro é sempre uma das mais fortes da pasta (a que tem mais grave e batida), sem repetir a do
-  vídeo anterior; a descrição leva um resumo curto da palavra e os links da igreja (`links` no arquivo da igreja), e os
+  Desde 28/12: as músicas que vêm com o programa têm lugar marcado (intro, corte forte, corte calmo); as da pasta da
+  igreja, a intro escolhe pelas que têm mais grave e batida. Não repete a do vídeo anterior; a descrição leva um resumo curto da palavra e os links da igreja (`links` no arquivo da igreja), e os
   capítulos cobrem a pregação inteira.
   Desde 21/12: uma música só na intro inteira (o cartão do título volta na mesma música, sem trocar de faixa);
   o recorte do pregador atrás do texto segue a borda dele na imagem (sem contorno em degrau nem halo) e acompanha
