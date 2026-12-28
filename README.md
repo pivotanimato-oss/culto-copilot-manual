@@ -358,6 +358,10 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   médio de até meio segundo e nenhuma troca errada; versículos com 95% certos e nenhum errado no telão.
 - **Ligar mesmo assim**: na Operação (ou no painel), toque em **Automático**. O programa avisa que falta a meta e liga só
   naquele culto. Para todo culto já abrir assim, ligue **Ajustes › Automático › Começar mesmo sem a meta**.
+- **Ajustes › Automático › Adiantar a letra** (vem desligado): uma segunda escuta, só para o louvor, ouve as últimas palavras
+  cantadas cerca de 1 s antes da transcrição normal, e o slide troca mais cedo. A transcrição normal continua mandando e
+  corrige se preciso. Usa cerca de 1 núcleo do processador enquanto há letra no telão; se o PC não der conta, ela descansa
+  sozinha. Na primeira vez baixa 790 MB. Vale a partir do próximo culto iniciado.
 - **PARAR AUTOMAÇÃO** (painel, tecla Esc): para tudo na hora; o mesmo botão vira **RETOMAR AUTOMAÇÃO**.
 - **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
   (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
