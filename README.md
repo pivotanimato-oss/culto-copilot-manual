@@ -783,7 +783,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     **"Cortes da palavra planejados pelo Claude"** (padrão não), **"Música de fundo em parte dos cortes da
     palavra"** (padrão sim), **"Pasta das músicas de fundo dos cortes"** e
     **"B-roll do Pexels nos cortes da palavra"** (padrão sim). Arquivos em `data/reels/AAAA-MM-DD/`.
-  - **Palavra que troca de fonte:** em todos os temas, quando a palavra de destaque do corte aparece, ela troca
+  - **Palavra que troca de fonte:** em todos os temas (menos o documentário), quando a palavra de destaque do corte aparece, ela troca
     de fonte bem rápido (a cada 2 quadros, por ~0,8 s, passando pelas 9 fontes dos cortes, do mesmo tamanho) e
     depois assenta no estilo do tema.
   - **Temas dos cortes da palavra** (Ajustes › Contagem e TV › **"Temas dos cortes da palavra"**, padrão `todos`: revezam;
@@ -800,7 +800,19 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     dele passa por cima do B-roll**, recortada do fundo, com a legenda no peito); **monocromo** (como o @nohnohman: preto e branco de
     contraste alto, legenda em CAIXA ALTA no meio, as palavras entrando uma a uma, empilhadas, a forte maior);
     **colunas** (como o @gustavocpaiva: cor natural, as palavras entram uma a uma alternando nas duas laterais,
-    em volta do pregador).
+    em volta do pregador); **documentário** (cor quente e escura; linhas pequenas em volta de uma palavra enorme, de vez em
+    quando a linha pequena que já passou fica desfocada em cima da nova (nunca a palavra enorme), aspas grandes nos cantos da fala de alguém, a câmera sempre
+    chegando devagar e três transições que pegam a legenda junto: a imagem corre de lado, estoura em luz quente ou passa
+    como um rolo de filme cor de brasa). Cada palavra entra com um clique curtinho, bem abaixo da voz, e só algumas
+    transições têm som. A **intro** também reveza entre o visual das artes do versículo e o documentário.
+  - **Aspas e reticências na legenda** (todos os temas e a intro): quando o pregador conta o que alguém disse, a fala vai
+    entre aspas (“não, precisa cortar”); as reticências só entram quando ele segura a frase de propósito e há mesmo uma
+    pausa na voz (no máximo 2 por corte). Sem internet, as aspas saem por uma regra mais simples ("ele falou, ...").
+  - **O corte acaba onde a frase acaba** (todos os temas): antes de cortar, o programa ouve de novo os segundos em volta do
+    fim e confere o texto, a pausa, a última palavra esticada e o tom da voz. Se o pregador ia continuar ("é pra gerar...
+    fruto"), o corte vai até o fim da frase; se ela não fecha por perto, volta para a última que fechou.
+  - **Palavra ouvida errado na legenda** (todos os temas): quando a escuta ao vivo e a precisa discordam numa palavra
+    parecida ("gerir" e "gerar"), fica a que faz sentido na frase.
   - **Música de cada tema:** dentro da "Pasta das músicas de fundo dos cortes" (ou de `arte/musicas`), uma
     subpasta com o nome do tema (`monocromo`, `dividido`, `colunas`, `lab`...) vale só para os cortes daquele tema;
     sem ela, o tema usa as músicas de sempre. Use só músicas que a igreja pode usar (compradas ou livres).
