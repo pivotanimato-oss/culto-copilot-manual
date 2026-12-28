@@ -520,6 +520,10 @@ Uma TV na porta mostra convites, a contagem e o culto ao vivo, pela rede (sem HD
    com o som deles na TV. O navegador só libera o som depois de um **OK** no controle: nas 12 horas antes, a TV pede
    esse OK se faltar. O volume é o da própria TV.
 6. As fotos aparecem enquadradas no rosto das pessoas (na contagem também).
+7. A imagem das câmeras vai em Full HD, a 30 quadros por segundo. Se a TV ou o Wi-Fi não acompanhar, o programa baixa a
+   nitidez sozinho para não travar; se o OBS começar a perder quadros, ele alivia primeiro a TV e o telão.
+8. Um **celular como câmera** (seção 12) também aparece aqui: escolha **Aberta** ou **Público** no celular para ele
+   entrar antes do culto. Se já houver uma câmera de cabo no mesmo papel, vale a de cabo.
 
 Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela não sobe.
 
@@ -572,7 +576,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   a câmera **desce** devagar; se a cabeça fica baixa, perto do meio da tela, ela **sobe**. Nunca passa da altura das
   barras (a borda da imagem fica escondida atrás delas) e anda sem tranco, em uns 5 segundos.
 - **Fundo com câmera no telão**: o fundo das músicas vira uma página por trás do Holyrics, com a câmera entrando
-  misturada em alguns momentos. A imagem vem da câmera no ar sem o atraso da live, com no máximo 1,8x de zoom; com
+  misturada em alguns momentos. A imagem vem da câmera no ar (celular como câmera também), em Full HD
+  e sem o atraso da live, com no máximo 1,8x de zoom; com
   uma câmera só, quando ela já está fechada (zoom no pregador) aparece inteira.
 - **QR da oferta com música**: com a arte do QR da oferta no telão, se começar uma música, a arte sobe e diminui e a
   letra vai embaixo, sobre o fundo da própria arte (precisa do Fundo com câmera ligado).
