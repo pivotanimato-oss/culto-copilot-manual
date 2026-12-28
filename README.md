@@ -702,6 +702,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     entendendo?" saem sozinhos do vídeo. A IA lê a pregação inteira, monta o roteiro só com o que o
     pregador disse e depois relê cada um como quem nunca ouviu a mensagem: o que não fecha é refeito uma vez ou não sai.
     Por isso os cortes levam alguns minutos a mais para ficar prontos, e num culto fraco podem sair menos.
+  - **Tempo da montagem**: com placa NVIDIA, o recorte, o zoom e a cor são feitos nela, e renderizar leva
+    cerca de metade do tempo (ouvir as palavras e separar a voz continuam no processador). Sem a placa, ou se ela falhar no meio, a montagem segue no processador, com a mesma imagem.
   - **Palavra, câmera**: de perto, a imagem acompanha o rosto com mais força, e a cabeça fica inteira no quadro (também
     na tela dividida). Quem fala sem pausa por mais de 6 s ganha uma troca de zoom. A plateia fica coberta por
     **B-roll do que está sendo dito**, um vídeo para cada coisa citada. Com o fundo escuro, a moldura é branca.
