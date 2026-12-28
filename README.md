@@ -537,6 +537,20 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   O nome da fonte (Aberta, Fechada, Móvel, Público) ajuda, mas não é preciso. **Ajustes › Transmissão › Câmeras no OBS** monta as
   cenas e já descobre os papéis; durante o culto o programa continua olhando e corrige sozinho. O Copilot corta no
   ritmo da música (na pregação, só aberta e fechada).
+- **Celular como câmera** (iPhone ou Android, sem instalar nada): com o sistema ligado e o OBS aberto, mostre o QR Code
+  em **Usar celular como câmera**, no painel do Copilot dentro do OBS, ou na aba **Câmera** da janela do QR Code. No
+  celular, no **mesmo Wi-Fi** do computador, leia o código e toque no que ele vai mostrar: **Aberta**, **Fechada**,
+  **Móvel** ou **Público** (só entra nas músicas). Deite o celular.
+  - A fonte “Celular · Fechada” aparece sozinha no OBS e, com as câmeras do Copilot montadas (botão **Câmeras no OBS**),
+    entra no corte automático. Celular que some por 45 segundos sai do corte. Cabem 4 ao mesmo tempo.
+  - A borda vermelha no celular quer dizer **No ar**. O zoom é pelos botões ou com dois dedos.
+  - **O atraso é medido sozinho**: as outras câmeras e o som da live esperam pelo celular. Quando ele entra ou a medida
+    muda, a live pode dar um pulinho; por isso, conecte os celulares **antes de a live começar**.
+  - Deixe o celular no carregador: filmar o culto inteiro gasta a bateria e esquenta.
+  - A internet só é usada para o celular achar o computador; a imagem anda direto pelo Wi-Fi. Se ele ficar em “O computador
+    não respondeu”, confira se está no mesmo Wi-Fi (rede de visitantes costuma separar os aparelhos).
+  - **Trocar o código** tira o acesso de quem tinha o QR Code antigo; **Desligar os celulares** desliga tudo. Vem
+    desligado e liga quando alguém abre o QR Code.
 - **Câmera sem fio** (ex.: Osmo Pocket 3 num notebook longe do PC, sem cabo): instale o Copilot no notebook, deixe-o
   como **ajudante** (Ajustes › Computadores) e pareie. Ligue a Osmo no USB dele e escolha **Webcam** na tela dela: com o
   OBS do principal aberto, a imagem vai sozinha pela rede e a fonte **Móvel · Osmo** aparece no OBS. Na primeira vez o
@@ -981,7 +995,7 @@ o Copilot aberto (pode estar minimizado). Os cortes que esperam aprovação não
   10 s, e **Tirar do telão**. A **Playlist do Holyrics** também fica nessa aba.
 - **Buscar frases agora** (aba **Arte**): procura frases na pregação sem esperar.
 - **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
-  fotos e dos stories. O código que controla o culto só aparece no PC.
+  fotos e dos stories ([Gravar stories](#gravar-stories-com-o-som-da-mesa)). O código que controla o culto só aparece no PC.
 - **Lupa** (buscar outra música): fica ao lado de **Próximo**, mesmo sem nenhuma letra no telão
   (sem nada no telão, **Anterior** e **Próximo** somem). Escreva o título ou **um trecho da letra**; erro de
   escrita não atrapalha, e também dá para descrever a música. Se a música não estiver aí, o programa **pesquisa na internet** sozinho (rodinha
@@ -1042,6 +1056,20 @@ endereço comum o celular não libera o microfone. Amarelo = microfone ligado, m
 (Wi-Fi ou sistema desligado); volta sozinho.
 
 ---
+
+### Gravar stories com o som da mesa
+
+Para a equipe de mídia, sem instalar nada. Na janela do QR Code, aba **Stories** (ou nos QR Codes do painel do celular):
+
+1. Leia o código no Wi-Fi da igreja, com o sistema ligado, e toque em **Abrir a câmera** (permita câmera e microfone).
+2. Espere aparecer **Som da mesa** em cima e grave em pé, até 3 minutos. Sem a mesa, vai o som do próprio celular. Quando
+   a mesa entra pelo REAPER, o som é o que o OBS usa na live.
+3. Ao parar, aparece o texto do que foi dito. Toque na primeira e na última palavra de um trecho e escolha **Tirar** ou
+   **Deixar só isto**. Palavra riscada volta com um toque. O botão no meio do vídeo toca já com os cortes.
+4. **Mesa** ou **Celular** escolhe o som. **Gerar vídeo** leva o tempo do próprio vídeo: deixe a tela aberta. Depois,
+   **Compartilhar** (Instagram, WhatsApp) ou **Salvar no celular**.
+
+**Cortar um vídeo da galeria** faz o mesmo corte pelo texto com um vídeo já gravado.
 
 ### Versículo em PNG para a mídia
 
