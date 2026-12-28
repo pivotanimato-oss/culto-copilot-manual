@@ -902,7 +902,12 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     "Postar uma cópia do reel de teste no perfil depois de quantos dias" (padrão `0`, desligado): a cópia começa do zero
     em views, e com ela ligada o Instagram não libera o teste sozinho. Reel de teste só sai **das 9 às 22 h**. Se um reel sair para os seguidores em vez de
     teste, o programa **para de postar** no Instagram, avisa no celular e o botão vira **Ver aviso**; na página do
-    Instagram dos cortes, **Voltar a postar** retoma. **Teste A/B:** um corte da palavra
+    Instagram dos cortes, **Voltar a postar** retoma. **Nada repetido:** o Instagram corta o alcance do reel de teste que
+    se parece com outro já postado. Ao cortar, um corte não leva a fala que outro já tem; e o que ainda assim repetir
+    mais de 1 segundo de um reel já postado **não vai ao Instagram** (a lista dos cortes diz qual ele repete). Os
+    **pregadores alternam**: vai primeiro o corte de quem saiu há mais tempo, depois o do culto e o do visual que saíram
+    há mais tempo. **Teste A/B** (desligado de fábrica desde 28/12/2026, porque a segunda versão é o mesmo vídeo; liga em
+    Ajustes › Contagem e TV › "Teste A/B no Instagram"): um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
     como teste (a B só aparece no Instagram, não no Shorts). Ganha quem perde menos gente nos 3 primeiros segundos;
     com 3 testes medidos e o gancho perdendo em 2 de cada 3, os outros cortes da palavra passam a **começar direto**
@@ -931,8 +936,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     página, que não vence). Com portfólio empresarial, o token da "Configuração da API com login unificado" também
     serve. A Meta corta o acesso 90 dias depois de gerar o token: duas semanas antes, o celular
     avisa e o botão em Ajustes vira **Reconectar** (gere um token novo e cole de novo). Ajustes › Contagem e TV: **"Postar os cortes no
-    Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** e **"Teste A/B no Instagram"**
-    (padrão sim nos três). **Pregador como colaborador:** em **Ajustes › Contagem e TV › "Instagram dos pregadores"**, um por linha
+    Instagram ao longo da semana"**, **"Postar no Instagram como reel de teste"** (padrão sim nos dois) e **"Teste A/B no Instagram"** (padrão não). **Pregador como colaborador:** em **Ajustes › Contagem e TV › "Instagram dos pregadores"**, um por linha
     `Nome do pregador: @usuario` (o nome igual ao do pregador do culto; maiúsculas e acentos não importam). O corte da
     palavra sai com `Palavra: @usuario` na legenda e o pregador **marcado no vídeo** (também no reel de teste); o que
     vai direto para o feed leva também o **pedido de colaboração** (no teste não: o reel apareceria para os
