@@ -593,7 +593,15 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Letra animada no telão** (ligada de fábrica; precisa de duas telas): o Copilot desenha a letra das músicas por trás do
   Holyrics, sobre os seus fundos, com um visual próprio para cada música (cor, fontes e entrada da letra), o mesmo em
   todos os cultos. Quase todas são **dinâmicas**: o fundo anda, a letra entra de uma vez, o refrão abre devagar e o
-  bumbo dá um leve impulso na luz. Ceia, cura, românticas e músicas muito lentas ficam **mais paradas**: uma foto
+  bumbo dá um leve impulso na luz. Cada **tipo de música** tem o seu estilo: as **animadas** usam quatro visuais só
+  delas, **cartaz dobrado**, **rastro de luz**, **listras** e **tela de tubo** (CRT), e o programa escolhe um para cada
+  música; as **proféticas** têm fundo escuro que se mexe e letra grande; as de **adoração**, letra com serifa e tudo
+  mais devagar. Nas proféticas e nas de adoração entram todos os seus vídeos de fundo e as fotos do programa (sem gente
+  nem texto), cada um ao natural, desfocado, nas cores da música ou derretido: duas músicas da lista do mesmo tipo
+  nunca ficam com o mesmo fundo tratado do mesmo jeito. O programa mede cada fundo e acerta a luz: os escuros sobem
+  e os fortes descem, todos para a mesma exposição. O tipo muda no **Repertório**, ao lado de cada música, e serve também para a mixagem da
+  live saber qual caixa usar (precisa do MixCopilot atualizado). Se o slide repete a mesma frase em seguida, ela aparece
+  uma vez só (o slide do Holyrics não muda). Ceia, cura, românticas e músicas muito lentas ficam **mais paradas**: uma foto
   escura, uma fonte só, sem reagir ao bumbo. Para mudar uma música, vá ao **Repertório** e escolha **Dinâmica**, **Mais
   parada** ou **Do Holyrics** (essa volta à letra normal). Os slides continuam a ser os do Holyrics: trocar, voltar e
   esconder a letra é igual, e o retorno do palco não muda. Se a página do telão fechar ou travar, a letra do Holyrics
