@@ -127,7 +127,9 @@ o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copi
    - **Transcrição (placa de vídeo)**: a placa NVIDIA de lá ouve o culto e a do principal sobra para a live. O modelo
      continua carregado no principal: se o ajudante desligar, sair da rede ou ficar lento, a mesma fala é lida aqui na
      hora, e volta para lá sozinha quando ele responder. Na primeira vez o ajudante baixa o modelo (~1,5 GB, precisa de
-     internet). O reconhecimento rápido dos versículos fica sempre no principal.
+     internet). O reconhecimento rápido dos versículos fica sempre no principal. De fábrica está em **Automático**: usa
+     sozinho a placa de um ajudante ligado que tenha placa NVIDIA (menos a do PC da live, que é do OBS). Para não usar,
+     escolha **Este computador**.
 4. Vale a partir do próximo culto ligado.
 
 O quadro mostra a placa de vídeo de cada computador; se um ajudante for bem mais forte, ele sugere passar a transcrição
@@ -239,7 +241,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 - Precisa da IA pela internet ([seção 16](#16-transcrição-e-ia-pela-internet)).
 - **Copiar** leva as anotações sem a transcrição. **Abrir pasta** mostra os arquivos de cada culto.
 - **Confira antes de publicar**: ele escreve a partir do que o programa ouviu, e uma palavra pode ter sido ouvida errado.
-  A transcrição fica no fim do arquivo para comparar.
+  A transcrição fica no fim do arquivo para comparar. Nela a IA já troca o que foi mal ouvido por uma palavra parecida
+  ("selo" por "zelo"), e a oração em línguas aparece como **[oração em línguas]**. O que foi ouvido, sem mexer, está no
+  arquivo que termina em `_bruto.txt`.
 
 ---
 
@@ -276,6 +280,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   pronto para **Aceitar** quando ele começa a ler. Conforme ele lê, vêm os seguintes.
 - Quem ouve é uma segunda escuta, só para os versículos, em paralelo à transcrição. Precisa da placa de vídeo no
   principal; sem ela, o versículo vem pela transcrição normal, uns 2 a 3 segundos depois.
+- **A versão que o pregador disser** ("João 3.16, **na NTLH**", "na Nova Versão Transformadora"): o versículo vai ao telão
+  nessa versão, se ela estiver instalada no Holyrics, e os dos 10 minutos seguintes também. Se ele não disser, vai na
+  versão dos Ajustes: só pela leitura não dá para saber, porque NVI, NAA e NVT dizem quase o mesmo.
 - Só o capítulo ("abram no Salmo 23"): espera o versículo ou uma pausa e abre no 1. Com a letra de uma música no telão,
   citar um versículo cantando não a cobre.
 - O Copilot percebe a **versão** que o pregador lê e acha os versículos dela. A versão do telão: **Ajustes ›
@@ -1183,7 +1190,8 @@ Três consertos interrompem alguma coisa, então avisam **30 segundos antes**, c
 | Situação | O que fazer |
 |---|---|
 | Sugestão errada | **Recusar**. Se insistir, ponha o módulo em **Desligado** ou use **PARAR AUTOMAÇÃO**. |
-| Transcrição "lenta" ou "manual" | As sugestões atrasam ou param; siga pelo Holyrics. Volta sozinho. |
+| Transcrição "lenta" | O computador está cheio: ela lê mais depressa e, se passar de 10 s de atraso, salta para o que está sendo dito agora. As artes novas esperam um pouco. Não precisa fazer nada. |
+| Transcrição "manual" | Parou (placa de vídeo travada); siga pelo Holyrics. Tenta voltar sozinha a cada 10 segundos. |
 | Holyrics fechou ou travou | O programa tenta reabrir sozinho. Se avisar que não deu, reabra na mão; o Copilot reconecta. |
 | A letra não aparece no OBS | **Ajustes › Transmissão › Letra no OBS** com o OBS aberto (o programa liga o websocket; se pedir, feche e abra o OBS). |
 | A live não começou sozinha | Veja o aviso no celular: sem sinal de câmera, OBS fechado ou o programa não estava aberto às 8h. Comece pelo OBS normalmente. |
