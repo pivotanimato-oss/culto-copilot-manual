@@ -360,10 +360,12 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   naquele culto. Para todo culto já abrir assim, ligue **Ajustes › Automático › Começar mesmo sem a meta**.
 - **Troca de slide pela letra**: o programa já sabe a letra que está no telão e acompanha em que ponto dela o canto está,
   linha por linha. Seguir a ordem é fácil para ele; pular ou voltar só com certeza. Se a equipe repetir partes, ele aprende
-  a ordem daquele dia. Quando alguém troca o slide na mão, ele parte dali.
-- **Ajustes › Automático › Adiantar a letra** (vem desligado, recomendado ligar): além da transcrição, compara o próprio som
+  a ordem daquele dia e lembra a dos cultos anteriores: numa música já tocada umas três vezes ou mais, ele sabe qual parte
+  a banda costuma voltar a cantar. Mudar os slides da música no Holyrics faz ele aprender essa ordem de novo.
+  Quando alguém troca o slide na mão, ele parte dali.
+- **Ajustes › Automático › Adiantar a letra** (ligado de fábrica): além da transcrição, compara o próprio som
   do louvor com a letra do telão, a cada meio segundo. É o que faz a letra trocar melhor: menos slides que nunca aparecem. Usa cerca de 1 núcleo do processador enquanto há letra no telão; se o PC não der conta, ela descansa
-  sozinha. Na primeira vez baixa 790 MB. Vale a partir do próximo culto iniciado.
+  sozinha. Na primeira vez baixa 790 MB, com o programa aberto e fora do culto. Vale a partir do próximo culto iniciado.
 - **PARAR AUTOMAÇÃO** (painel, tecla Esc): para tudo na hora; o mesmo botão vira **RETOMAR AUTOMAÇÃO**.
 - **Na contagem nada entra sozinho no telão.** Enquanto a contagem e os slides do pré-culto estão no telão
   (Holyrics vazio, até 3 h antes da hora e, depois da hora, até a primeira coisa entrar no Holyrics), o automático não
@@ -581,6 +583,14 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   misturada em alguns momentos. A imagem vem da câmera no ar (celular como câmera também), em Full HD
   e sem o atraso da live, com no máximo 1,8x de zoom; com
   uma câmera só, quando ela já está fechada (zoom no pregador) aparece inteira.
+- **Letra animada no telão** (ligada de fábrica; precisa de duas telas): o Copilot desenha a letra das músicas por trás do
+  Holyrics, sobre os seus fundos, com um visual próprio para cada música (cor, fontes e entrada da letra), o mesmo em
+  todos os cultos. Quase todas são **dinâmicas**: o fundo anda, a letra entra de uma vez, o refrão abre devagar e o
+  bumbo dá um leve impulso na luz. Ceia, cura, românticas e músicas muito lentas ficam **mais paradas**: uma foto
+  escura, uma fonte só, sem reagir ao bumbo. Para mudar uma música, vá ao **Repertório** e escolha **Dinâmica**, **Mais
+  parada** ou **Do Holyrics** (essa volta à letra normal). Os slides continuam a ser os do Holyrics: trocar, voltar e
+  esconder a letra é igual, e o retorno do palco não muda. Se a página do telão fechar ou travar, a letra do Holyrics
+  volta sozinha em cerca de 3 segundos. Para voltar de vez à letra do Holyrics, desligue em **Ajustes › Imagem**.
 - **QR da oferta com música**: com a arte do QR da oferta no telão, se começar uma música, a arte sobe e diminui e a
   letra vai embaixo, sobre o fundo da própria arte (precisa do Fundo com câmera ligado).
 - **Telão vazio na palavra** (ligado de fábrica, precisa de duas telas): quando a pregação tem tema (dado em Frases
