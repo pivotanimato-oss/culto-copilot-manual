@@ -134,6 +134,10 @@ o Copilot trabalha com eles do jeito que estão, sem trocar cabo. Instale o Copi
 
 O quadro mostra a placa de vídeo de cada computador; se um ajudante for bem mais forte, ele sugere passar a transcrição
 para lá. Os computadores precisam estar na mesma rede.
+A janela do Copilot fica sempre no monitor principal do ajudante: se for parar à segunda tela (a das TVs), volta sozinha
+em uns 2 segundos. Quando o ajudante se atualiza com a janela fechada ou minimizada, ele reabre só no ícone perto do
+relógio, sem saltar para a frente. Num computador que não é ajudante, o mesmo vale enquanto o Holyrics estiver aberto nele.
+
 O ajudante não se atualiza enquanto o principal usa o som, o Holyrics ou o OBS dele. Fora do culto, o principal aberto confere a versão do ajudante de meia em meia hora e, se ela for mais velha, pede que ele se atualize e reabra sozinho.
 
 Notebook: deixe **no carregador** e num modo de energia **equilibrado** (com bateria gasta, o modo desempenho pode
@@ -593,9 +597,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Letra animada no telão** (ligada de fábrica; precisa de duas telas): o Copilot desenha a letra das músicas por trás do
   Holyrics, sobre os seus fundos, com um visual próprio para cada música (cor, fontes e entrada da letra), o mesmo em
   todos os cultos. Quase todas são **dinâmicas**: o fundo anda, a letra entra de uma vez, o refrão abre devagar e o
-  bumbo dá um leve impulso na luz. Cada **tipo de música** tem o seu estilo: as **animadas** usam quatro visuais só
-  delas, **cartaz dobrado**, **rastro de luz**, **listras** e **tela de tubo** (CRT), e o programa escolhe um para cada
-  música; as **proféticas** têm fundo escuro que se mexe e letra grande; as de **adoração**, letra com serifa e tudo
+  bumbo dá um leve impulso na luz. Cada **tipo de música** tem o seu estilo: as **animadas** usam sete visuais só
+  delas, **cartaz dobrado**, **rastro de luz**, **listras**, **tela de tubo** (CRT), **lambe-lambe** (cartaz de rua),
+  **serigrafia** (pontos de tinta) e **painel de LED** (a letra acesa em pontos), e o programa escolhe um para cada música; as **proféticas** têm fundo escuro que se mexe e letra grande; as de **adoração**, letra com serifa e tudo
   mais devagar. Nas proféticas e nas de adoração entram todos os seus vídeos de fundo e as fotos do programa (sem gente
   nem texto), cada um ao natural, desfocado, nas cores da música ou derretido: duas músicas da lista do mesmo tipo
   nunca ficam com o mesmo fundo tratado do mesmo jeito. O programa mede cada fundo e acerta a luz: os escuros sobem
