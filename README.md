@@ -603,6 +603,13 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
 - **Thumbnail da live**: o **nome do evento** (a linha do dia no modelo do título da live: *Manhã de Glória*, a
   conferência...) com a foto, assim que a foto existir. Na **ARCA 57** é o mesmo texto do título da live. A **frase de efeito da pregação** fica para a thumbnail do
   **corte da palavra**. A foto tirada da live perde as faixas pretas de cinema (não vira uma caixa).
+- **Capa da live que varia sozinha**: se a igreja tem fotos em `data/capas_live`, a live já abre com uma capa feita
+  delas, com o nome do culto e "Culto ao vivo, domingo 10h". São três estilos em rodízio (igreja em azul, igreja
+  no escuro e dois momentos do pregador) e a foto usada descansa antes de voltar. Quando a mídia manda a
+  foto pelo QR **"Foto da thumbnail"**, a capa é refeita com ela. Depois do culto, os dois melhores quadros da
+  pregação entram no banco sozinhos (ficam os dos últimos 12 cultos). Para pôr fotos à mão: `pessoas` (uma pessoa,
+  rosto visível) e `igreja` (o povo, deitada). Sem fotos, ou se a capa falhar, fica a
+  thumbnail de sempre. Conferência e live preparada antes não mudam.
 - **Thumbnail do corte**: frase de efeito da pregação + a foto que a mídia manda pelo QR **"Foto da thumbnail"**, no estilo
   das artes da igreja. Os olhos de quem está na foto ficam na linha de um terço de cima; quem olha para a direita
   fica do lado esquerdo (olhando para o texto) e vice-versa. O texto nunca passa da margem nem cobre o rosto.
@@ -807,6 +814,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     chegando devagar e três transições que pegam a legenda junto: a imagem corre de lado, estoura em luz quente ou passa
     como um rolo de filme cor de brasa). Cada palavra entra com um clique curtinho, bem abaixo da voz, e só algumas
     transições têm som. A **intro** também reveza entre o visual das artes do versículo e o documentário.
+  - **Margem segura** (todos os temas): nenhuma legenda chega a menos de 130 px dos lados do vídeo, porque em celular alto o
+    Instagram amplia o reel e corta um pedaço de cada lado. Texto que não cabe encolhe ou passa para a linha de baixo.
   - **Aspas e reticências na legenda** (todos os temas e a intro): quando o pregador conta o que alguém disse, a fala vai
     entre aspas (“não, precisa cortar”); as reticências só entram quando ele segura a frase de propósito e há mesmo uma
     pausa na voz (no máximo 2 por corte). Sem internet, as aspas saem por uma regra mais simples ("ele falou, ...").
