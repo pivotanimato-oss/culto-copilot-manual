@@ -508,6 +508,9 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
     Entra uma vez, no anúncio ("tem por tema o ano da Profundidade"). O nome dito solto, ou antes de falarem em "tema",
     não abre o slide, para não estragar a surpresa. Sem o nome no `textos.txt`, ele só entra pelo botão **Tema do ano**,
     ao lado de **Anterior** e **Próximo**, que serve também para mostrar de novo.
+  - **Quando os títulos contam o tema** (a maioria tem o nome dele, como "Colheita espiritual" no ano da Colheita), os decretos ficam
+    escondidos: não entram no telão, nem pelo botão, e os títulos e as imagens não aparecem no painel. São liberados quando o
+    tema é anunciado ("o ano de..." já basta), quando alguém toca em **Tema do ano**, ou em **Já foi anunciado: mostrar decretos** (para quando ele é anunciado por um vídeo). Liberar no ensaio vale 30 minutos e nunca passa das 18h.
   - Se a noite atrasar, tudo isto volta a valer das 0h03 às 3h, do decreto em que parou.
   - **Testar decretos** liga por 30 min, com o sistema ligado, em qualquer dia: diga "primeiro decreto" no microfone.
 
