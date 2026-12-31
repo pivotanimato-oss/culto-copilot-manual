@@ -325,18 +325,34 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
 
 ### Galeria do telão e da live
 
-- Abaixo das frases (no celular, na aba **Arte**): **Enviar fotos ou vídeos** e a galeria com tudo o que foi enviado.
-- O primeiro quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
+- Abaixo das frases (no celular, na aba **Arte**) fica a galeria com tudo o que foi enviado. O primeiro quadro, vazio, de
+  linhas cinza e com o **símbolo de envio**, abre as fotos e os vídeos do aparelho.
+- Serve qualquer foto ou vídeo de celular ou câmera (HEIC, HDR, câmera lenta, 4K, MOV, MKV...). O Copilot converte
+  sozinho para o formato do telão: o quadro mostra **Preparando** com a porcentagem e depois fica pronto.
+- **Outra pessoa pode enviar do celular dela**: no ícone do QR, escolha **Telão** e mostre o código. Ela escolhe os
+  arquivos e põe o nome; eles chegam à galeria com **De (nome)** e só vão ao telão quando a equipe tocar neles. O celular
+  precisa estar no Wi-Fi da igreja. Esse código não abre mais nada do sistema.
+- O segundo quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
 - Tocar no quadro (▶) põe o arquivo no telão e na live na hora; tocar de novo (■) ou **Parar de exibir** tira. **✕** apaga da galeria.
 - Os **vídeos ficam no mesmo lugar das fotos**, no celular e no PC: os enviados e os da pasta de vídeos do Holyrics
-  (os fundos de música, como adoração e fogo, ficam de fora). Ao pôr um vídeo no ar abre o **controle do vídeo**, igual
-  nos dois: barra de tempo, **−10 s**, **Pausar/Tocar**, **+10 s** e **Tirar**. Imagem só tem exibir e parar.
+  (os fundos de música, como adoração e fogo, ficam de fora). Ao tocar num vídeo, o quadro cresce e vira o
+  **player**: barra de tempo (arraste para ir a um ponto), voltar e avançar 10 s, pausar, **volume** com botão de mudo,
+  engrenagem (acertar o som com a TV) e **✕** para tirar. No computador a imagem anda no player; no celular fica a capa,
+  para não gastar o Wi-Fi. Imagem só tem exibir e parar.
 - Enquanto um vídeo toca, o Copilot fica em **manual** (o som volta pela mesa e ele não deve "ouvir" o vídeo). Quando o
   vídeo acaba ou é tirado, volta sozinho ao automático, se foi o vídeo que o pôs em manual.
 - O vídeo enviado toca uma vez e fica no último quadro até tirar.
-- No telão o vídeo sai com som pela **Saída de som da projeção** (Operação, embaixo do áudio que o sistema ouve, e no
-  tutorial): escolha a saída do computador ligada na mesa por cabo. Na live o vídeo entra sem som (o som chega pela mesa).
+- No telão o vídeo enviado sai com som pela **Saída de som da projeção** (Operação, embaixo do áudio que o sistema ouve, e no
+  tutorial); sem escolha ali, vai pela placa de **Som sai por**, a mesma dos vídeos do Holyrics. Na live o vídeo entra sem som (o som chega pela mesa).
 - O telão precisa da página do fundo aberta na segunda tela (abre sozinha com o culto).
+- **O som acompanha a imagem sozinho**: em cada vídeo, o computador da projeção olha 2 segundos da própria tela do telão, o
+  Copilot vê que ponto do vídeo está mesmo no ar e junta o som. Repete de minuto em minuto e lembra o acerto para o próximo
+  vídeo já começar certo. Ninguém precisa ajustar nem filmar. Precisa do som saindo por uma placa deste computador e da
+  segunda tela na projeção; com imagem parada ou outra coisa por cima ele não mexe. Nada da tela é gravado.
+- **Acertar o som com a TV** (embaixo da galeria, ou na engrenagem do player) serve só para afinar a demora da própria TV, que
+  nenhum programa vê: com um vídeo tocando, **+100** e **+10** seguram o som, **−100** e **−10** adiantam (em milissegundos). Ou
+  toque em **Mostrar o teste na TV**, filme a TV inteira com o celular até o fim (21 s) e envie: ele mede. O teste faz bipes
+  na mesa: comece com o volume baixo.
 
 ### Exibição: vídeos do Holyrics no telão e na live
 
@@ -1055,7 +1071,7 @@ o Copilot aberto (pode estar minimizado). Os cortes que esperam aprovação não
 - **Vídeo no telão** (aba **Arte**): com um vídeo tocando, aparecem o tempo, os botões de voltar 10 s, pausar e avançar
   10 s, e **Tirar do telão**. A **Playlist do Holyrics** também fica nessa aba.
 - **Buscar frases agora** (aba **Arte**): procura frases na pregação sem esperar.
-- **QR Codes para outras pessoas**: o ícone ao lado de **Enviar fotos ou vídeos** mostra os códigos da thumbnail, das
+- **QR Codes para outras pessoas**: o ícone no alto da galeria mostra os códigos do telão (enviar fotos e vídeos), da thumbnail, das
   fotos e dos stories ([Gravar stories](#gravar-stories-com-o-som-da-mesa)). O código que controla o culto só aparece no PC.
 - **Lupa** (buscar outra música): fica ao lado de **Próximo**, mesmo sem nenhuma letra no telão
   (sem nada no telão, **Anterior** e **Próximo** somem). Escreva o título ou **um trecho da letra**; erro de
@@ -1067,7 +1083,7 @@ o Copilot aberto (pode estar minimizado). Os cortes que esperam aprovação não
 **Aparelhos conectados**: na janela do QR Code, no PC, a lista mostra cada aparelho e a última coisa que ele fez.
 **Desconectar** tira o aparelho na hora; ele só volta lendo o QR Code de novo.
 
-**Oferta na mão** (na galeria da aba **Arte**, no celular e no PC): o primeiro quadro é a arte da oferta, e o botão
+**Oferta na mão** (na galeria da aba **Arte**, no celular e no PC): o segundo quadro é a arte da oferta, e o botão
 **Oferta** a põe no telão e a barra na live (OBS). No ar, o quadro fica com a borda vermelha e o botão vira **Tirar
 oferta**, que tira dos dois na hora. Ela **sai sozinha**, como na automática, depois de 5 min sem ninguém falar de
 oferta. Tirada no botão, a fala não põe de volta por 10 min.
