@@ -969,7 +969,9 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     sobem no Instagram com o programa aberto (a API do Instagram não agenda: o que passou com o PC desligado sobe
     quando ele abrir). Como **reel de teste**, não esperam o horário do Shorts: saem no ritmo do Instagram, até
     **4 por dia com 3 h entre um e outro** (Ajustes › Contagem e TV › "Reels de teste por dia no Instagram" e "Horas entre um reel
-    de teste e outro"; o Instagram não diz o limite, e passar dele trava os testes da conta por mais de um dia). O
+    de teste e outro"; o Instagram não diz o limite, e passar dele trava os testes da conta por mais de um dia). Para ter
+    hora marcada, preencher **"Horários dos reels de teste no Instagram"** (ex.: `9:30, 12:30, 17:30, 20:30`): sai um em cada
+    horário, ou quando o PC ligar; vazio, vale só o intervalo. O
     YouTube continua aos poucos, nos horários dele. Fora do teste, o Instagram segue o horário do Shorts. Saem como **reel de teste**: primeiro só para quem não
     segue; o que **for bem no teste o Instagram leva sozinho para os seguidores** (desde a 0.3.195; Ajustes › Contagem e TV ›
     **"Reel de teste que for bem vai sozinho para os seguidores"** = `manual` volta ao antigo: abrir o reel no app e tocar em **Compartilhar com
