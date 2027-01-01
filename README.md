@@ -173,7 +173,7 @@ a contagem, a TV da entrada e o resto começam sozinhos; **sem nenhum dia marcad
 | **Cena do pré-live** | `PRE-LIVE` | Onde a live começa (vídeo e música do pré-live, sem o som da mesa). |
 | **Cena do culto** | `AO VIVO – CULTO` | Entra na saudação de abertura: câmera e som da mesa. É a cena que mantém a live (era `CAMERA`: o programa troca o nome no OBS e no ajuste sozinho, com o OBS aberto). |
 | **Cena do fim** | `FINALIZAR` | Entra na bênção final; a transmissão termina 2 min depois. |
-| **Título da live** | `domingo: 🔴MANHÃ DE GLÓRIA - {data} \| {tema} \| CAMNCL` | O título no YouTube; `{data}` vira 15-11 e `{tema}` o tema da pregação. Uma linha sem dia vale para os outros dias. |
+| **Título da live** | `domingo: 🔴MANHÃ DE GLÓRIA - {data} \| {tema} \| CAMNCL` | O título no YouTube; `{data}` vira 15-11 e `{tema}` o tema da pregação. Uma linha sem dia vale para os outros dias. Título que você escrever na live (no YouTube Studio) fica como está. |
 
 Vários horários: separe com `;` (ex.: `domingo 10:00; quarta 19h30`). Vazio = não faz.
 
@@ -264,7 +264,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   pergunta some sozinha quando o canto volta para a música confirmada.
 - Oração, fala do ministro ou improviso no meio: ele espera a letra voltar. Ninguém canta há 20 s com a letra no
   telão: o Holyrics volta ao fundo padrão.
-- Música fora da playlist: procura na biblioteca inteira. Fora do Holyrics: com internet, procura a letra pelo que
+- Música fora da playlist: procura na biblioteca inteira e entra com cerca de 3 versos bem reconhecidos (na playlist é
+  mais rápido, porque a lista é curta). Fora do Holyrics: com internet, procura a letra pelo que
   foi cantado e põe como apresentação rápida; a letra fica guardada e vai para as outras igrejas (**Ajustes ›
   Músicas › Achadas na internet**, com os arquivos para importar no Holyrics).
 - **Músicas de todas as igrejas**: ao abrir o programa (com o Holyrics fechado) as músicas novas desta igreja sobem
@@ -333,7 +334,8 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   arquivos e põe o nome; eles chegam à galeria com **De (nome)** e só vão ao telão quando a equipe tocar neles. O celular
   precisa estar no Wi-Fi da igreja. Esse código não abre mais nada do sistema.
 - O segundo quadro é sempre a **arte da oferta**, com o QR Code à vista ([seção 15](#15-celular-e-tablet)).
-- Tocar no quadro (▶) põe o arquivo no telão e na live na hora; tocar de novo (■) ou **Parar de exibir** tira. **✕** apaga da galeria.
+- Tocar no quadro (▶) põe o arquivo no telão na hora. **Vídeo aparece também na live; foto fica só no telão**, para não
+  cobrir a câmera. Tocar de novo (■) ou **Parar de exibir** tira. **✕** apaga da galeria.
 - Os **vídeos ficam no mesmo lugar das fotos**, no celular e no PC: os enviados e os da pasta de vídeos do Holyrics
   (os fundos de música, como adoração e fogo, ficam de fora). Ao tocar num vídeo, o quadro cresce e vira o
   **player**: barra de tempo (arraste para ir a um ponto), voltar e avançar 10 s, pausar, **volume** com botão de mudo,
@@ -514,7 +516,6 @@ Agendador de Tarefas do Windows ("Culto Copilot - abrir para a live").
   - **O tema anunciado por um vídeo**: a linha `tema na mão: sim` no `textos.txt` impede o slide do tema de entrar sozinho
     por cima do vídeo. Ouvir o nome do tema só libera os decretos; o slide fica no botão **Tema do ano**.
   - Se a noite atrasar, tudo isto volta a valer das 0h03 às 3h, do decreto em que parou.
-  - Se a noite atrasar, tudo isto volta a valer das 0h03 às 3h, do decreto em que parou.
   - **Testar decretos** liga por 30 min, com o sistema ligado, em qualquer dia: diga "primeiro decreto" no microfone.
 
 ---
@@ -668,7 +669,10 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
   pregador aparece bem; se a foto chegar depois, ela substitui.
   Na página do QR **"Foto da thumbnail"**: **Tirar foto com guia** abre a câmera com os terços e o círculo onde
   ficam os olhos (⇄ troca o lado); **Modo retrato** deixa o fundo desfocado e a pessoa nítida. A foto ganha um
-  leve RGB split e um canto com efeito de prisma (igual às artes com fotos da igreja).
+  leve RGB split e um dos **efeitos das fotos do culto** (rastro de luz, lente vintage, prisma) ou o
+  **eco do rosto** (o rosto de novo, enorme e apagado, atrás do título), sorteado entre os que combinam com ela; se
+  nenhum combina, um canto com prisma. No modo retrato, o fundo desfoca com a lente vintage. Vale também para a
+  thumbnail dos cortes horizontais.
   A foto é **enquadrada no pregador** (sem as faixas pretas; plano aberto aproxima até 2x, com ele à esquerda,
   olhando para o texto) e **clareada pela curva**: o preto continua preto, o branco não estoura e só o terço de
   cima sobe, na medida do rosto. Na ARCA, a luz vermelha e verde do palco da arte cai sobre a pessoa.
@@ -831,6 +835,17 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     dia**, meia hora depois de prontos e com meia hora entre eles, no YouTube e no teste do Instagram (que nesses
     dias vai até meia-noite, com 1 h entre um reel e outro); os outros seguem nos horários de sempre. Com
     "Cortes planejados pelo Claude", o plano é esperado só 40 min (fora da Arca, 2 h).
+  - **Calendário da equipe** (página na internet, de qualquer lugar): em **Vão sair**, **Copiar link do calendário**. Mostra o
+    que vai sair, o que passou da hora e o que já saiu, e tem botões para pôr no Google Agenda e no iPhone. Atualiza sozinho com o
+    computador da igreja ligado; se ele ficar 12 h sem mandar notícia, a página avisa. Quem tem o link vê a agenda.
+    Tocar na capa de um post que ainda vai sair abre o vídeo ali mesmo (uma cópia leve, apagada quando ele sai); os que já saíram
+    abrem no Instagram ou no YouTube.
+    **Copiar link de quem aprova** dá outro link, com os momentos do louvor que esperam e os botões **Aprovar** e **Recusar**. Mande
+    só para quem decide. Dá para desfazer no primeiro minuto; depois o computador da igreja cumpre, como nos botões do programa.
+  - **Artes no Pinterest** (desligado de fábrica; Ajustes › Contagem e TV › "Artes das frases aprovadas no Pinterest"): uma
+    hora depois do fim do culto, a arte em pé de cada frase aprovada entra num RSS, e o Pinterest da igreja publica sozinho. Na conta
+    comercial do Pinterest, uma vez: reivindicar o site e ligar o RSS a uma pasta. Frase descartada depois sai do RSS; o Pin já
+    publicado se apaga no Pinterest.
   - Ajustes › **Cortes** › **Vão sair**: a agenda dos posts, por dia e em ordem, com a hora do YouTube e a situação em
     cada rede. Clique num post para ver o vídeo e o texto; **Anterior** e **Próximo** passam a agenda inteira. Ali também:
     **Copiar texto**, **Baixar vídeo** e **Não postar** (tira da agenda; se já subiu, fica privado no YouTube). Embaixo
@@ -858,7 +873,7 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     o B-roll entra na metade de cima e o pregador desce para a de baixo, em preto e branco com brilho; num trecho o
     vídeo vira um cartão de cantos redondos, com a câmera seguindo o rosto para a borda não cortar a cabeça; em metade desses cortes o pregador sobe um pouco e **a cabeça
     dele passa por cima do B-roll**, recortada do fundo, com a legenda no peito); **monocromo** (como o @nohnohman: preto e branco de
-    contraste alto, legenda em CAIXA ALTA no meio, as palavras entrando uma a uma, empilhadas, a forte maior);
+    contraste suave, legenda em CAIXA ALTA no meio, as palavras entrando uma a uma, empilhadas, a forte maior);
     **colunas** (como o @gustavocpaiva: cor natural, as palavras entram uma a uma alternando nas duas laterais,
     em volta do pregador); **documentário** (cor quente e escura; linhas pequenas em volta de uma palavra enorme, de vez em
     quando a linha pequena que já passou fica desfocada em cima da nova (nunca a palavra enorme), aspas grandes nos cantos da fala de alguém, a câmera sempre
@@ -969,7 +984,8 @@ Sem TV na porta: responda "Não temos" no tour (ou desligue em Ajustes) e ela n�
     mais de 1 segundo de um reel já postado **não vai ao Instagram** (a lista dos cortes diz qual ele repete). Os
     **pregadores alternam**: vai primeiro o corte de quem saiu há mais tempo, depois o do culto e o do visual que saíram
     há mais tempo. **Teste A/B** (desligado de fábrica desde 28/12/2026, porque a segunda versão é o mesmo vídeo; liga em
-    Ajustes › Contagem e TV › "Teste A/B no Instagram"): um corte da palavra
+    Ajustes › Contagem e TV › "Teste A/B no Instagram"; a versão B sai espelhada quando a câmera
+    está de lado e não há texto na imagem): um corte da palavra
     por culto sai em duas versões, a A abrindo no gancho e a B começando direto (o resto igual); as duas sobem juntas
     como teste (a B só aparece no Instagram, não no Shorts). Ganha quem perde menos gente nos 3 primeiros segundos;
     com 3 testes medidos e o gancho perdendo em 2 de cada 3, os outros cortes da palavra passam a **começar direto**
@@ -1037,10 +1053,13 @@ selfie e recebe as fotos em que aparece.
   fundo saiu borrado, a foto fica. As que saem continuam guardadas nos originais.
 - **Fotos com efeito**: o Copilot escolhe sozinho as fotos que combinam (no máximo 1 em cada 3, sem repetir a mesma cena).
   A foto escolhida ganha também uma versão extra na pasta
-  **"Com efeito"**, dentro da pasta do dia: **lente vintage** (o fundo desfoca e gira em volta da pessoa, como na Helios 44)
+  **"Com efeito"**, dentro da pasta do dia. Os efeitos se revezam, e cada um só entra em foto que combina com ele:
+  **rastro de luz** (as lâmpadas do fundo viram riscos soltos, por trás das pessoas, como em longa exposição com a câmera na mão),
+  **lente vintage** (o fundo desfoca e gira em volta da pessoa, como na Helios 44)
   quando há luzes ou cores atrás (ele mede a **distância** de cada coisa: quem está atrás da pessoa principal também desfoca), ou **prisma**: anéis de luz em volta da pessoa, ou só num canto da foto,
-  que entorta de leve e abre as cores (só em canto escuro e vazio, nunca em cima de gente). A foto normal continua lá, e essas não vão para a
-  galeria do QR.
+  que entorta de leve e abre as cores (só em canto escuro e vazio, nunca em cima de gente). Todas levam um **brilho de filme** em volta do branco e das luzes. A cada 12 fotos, no
+  máximo, sai também uma **dupla exposição**: um close em cima e uma cena aberta do mesmo culto entrando por baixo.
+  A foto normal continua lá, e as cópias com efeito também vão para a galeria do QR; quem procura pela selfie recebe as duas.
 
 ---
 
@@ -1095,7 +1114,7 @@ oferta**, que tira dos dois na hora. Ela **sai sozinha**, como na automática, d
 oferta. Tirada no botão, a fala não põe de volta por 10 min.
 **Letra ou versículo com a oferta no ar:** no telão, a arte do QR diminui e sobe, e a letra ou o versículo entra embaixo
 (precisa do fundo com câmera ligado). Na live, a barra vai para o canto de baixo; com versículo, fica só o QR.
-**Galeria:** o quadro inteiro é o botão: o sinal laranja (▶) mostra no telão e na live, o vermelho (■) tira.
+**Galeria:** o quadro inteiro é o botão: o sinal laranja (▶) mostra no telão (vídeo, também na live), o vermelho (■) tira.
 **Artes prontas e decretos da virada:** ao lado da oferta, na galeria, ficam as artes feitas por pessoas (pasta
 `data/artes_prontas`) e o botão **Decretos da virada**, com um quadro para cada decreto e o do tema do ano (borrado, para
 não estragar a surpresa). Servem para pôr na mão se o automático falhar. Slides de exemplo só
@@ -1173,7 +1192,11 @@ de reserva (sem internet, volta sozinho para o local).
 
 1. Chave do **Groq** (grátis): **Abrir o site do Groq** › entre › **API Keys › Create API Key** › copie (começa com
    `gsk_`) › cole em **Chave do Groq** › **Salvar** (fica "configurada ✓").
-2. Opcional: chave do **Deepgram** (crédito grátis): transcrição em tempo real, melhor para os slides.
+2. Opcional: chave do **Deepgram** (crédito grátis). Em computador com placa de vídeo liga o **modo misto**: a
+   pregação vai para o Deepgram (o texto e os versículos chegam antes) e o louvor fica na placa, que ouve melhor o
+   canto. Precisa do microfone da pregação num canal próprio da mesa, separado do louvor. Se a internet ou o Deepgram
+   falharem, a placa assume a pregação na hora e relê o que faltou. Em computador sem placa, ele é a transcrição
+   principal. Com o modo online desligado nos Ajustes, nada vai para a internet.
 
 As chaves ficam só neste computador.
 
@@ -1212,6 +1235,7 @@ Durante o culto o programa tenta consertar sozinho o que parou. O que ele está 
 | OBS fechou antes da live | Abre de novo, até 2 vezes. |
 | O sistema parou sozinho | Liga de novo no mesmo culto, até 2 vezes em 10 min. |
 | Internet caiu | Só avisa. |
+| Disco com menos de 15 GB livres, ou memória com menos de 3 GB | Só avisa, no PC e no celular. |
 
 Três consertos interrompem alguma coisa, então avisam **30 segundos antes**, com um botão para não fazer:
 
@@ -1228,6 +1252,9 @@ Três consertos interrompem alguma coisa, então avisam **30 segundos antes**, c
 | Transcrição "manual" | Parou (placa de vídeo travada); siga pelo Holyrics. Tenta voltar sozinha a cada 10 segundos. |
 | Holyrics fechou ou travou | O programa tenta reabrir sozinho. Se avisar que não deu, reabra na mão; o Copilot reconecta. |
 | A letra não aparece no OBS | **Ajustes › Transmissão › Letra no OBS** com o OBS aberto (o programa liga o websocket; se pedir, feche e abra o OBS). |
+| A luz caiu no meio do culto | Ligue o computador e entre no Windows. O programa abre, liga o sistema e, se a live estava no ar, põe ela de volta (até 1 h depois da queda). Se alguém tinha encerrado o culto, nada liga sozinho. |
+| A arte do telão sumiu da live quando o culto abriu | É assim mesmo: arte posta antes do culto sai da live para não cobrir a câmera e continua no telão. Para pôr na live, mostre de novo. |
+| Câmera "sem sinal" no painel | Ela fica fora da live até a imagem voltar, e chega um aviso no celular. Confira se está ligada e o cabo dela. |
 | A live não começou sozinha | Veja o aviso no celular: sem sinal de câmera, OBS fechado ou o programa não estava aberto às 8h. Comece pelo OBS normalmente. |
 | A câmera não entrou na saudação | Troque a cena no OBS à mão; o programa não desfaz. |
 | A contagem está na hora errada | **Ajustes › Contagem e TV › Início do culto** e os **dias**; para hoje, use +2/+5/+10. |
